@@ -7,7 +7,6 @@
         "ref"
     ],
     "moreFields": [
-        "label",
         "{man_made}"
     ],
     "geometry": [
