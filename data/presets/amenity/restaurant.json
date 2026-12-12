@@ -31,7 +31,7 @@
         {"type": "field", "field": "operator", "visibleWhenEmpty": false},
         {"type": "field", "field": "organic", "visibleWhenEmpty": false},
         {"type": "field", "field": "reservation", "visibleWhenEmpty": false},
-        {"type": "field", "field": "self_service", "visibleWhenEmpty": false},
+        {"type": "field", "field": "self_service", "visibleWhenEmpty": false, "searchable": false},
         {"type": "field", "field": "smoking", "visibleWhenEmpty": false},
         {"type": "field", "field": "sport/sport_pub", "visibleWhenEmpty": false},
         {"type": "field", "field": "stroller", "visibleWhenEmpty": false},

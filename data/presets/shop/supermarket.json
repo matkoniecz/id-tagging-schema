@@ -6,7 +6,8 @@
         {"type": "field", "field": "self_checkout", "visibleWhenEmpty": false},
         {"type": "field", "field": "diet_multi", "visibleWhenEmpty": false},
         {"type": "field", "field": "fhrs/id-GB", "visibleWhenEmpty": false},
-        {"type": "field", "field": "organic", "visibleWhenEmpty": false}
+        {"type": "field", "field": "organic", "visibleWhenEmpty": false},
+        {"type": "field", "field": "cuisine", "visibleWhenEmpty": false, "searchable": false}
     ],
     "geometry": [
         "point",

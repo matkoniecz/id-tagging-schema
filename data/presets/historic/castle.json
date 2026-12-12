@@ -8,7 +8,8 @@
         {"type": "field", "field": "access_simple", "visibleWhenEmpty": true},
         {"type": "field", "field": "start_date", "visibleWhenEmpty": true},
         {"type": "inherit", "preset": "historic", "visibleWhenEmpty": false},
-        {"type": "field", "field": "address", "visibleWhenEmpty": false}
+        {"type": "field", "field": "address", "visibleWhenEmpty": false},
+        {"type": "field", "field": "inscription", "visibleWhenEmpty": false, "searchable": false}
     ],
     "geometry": [
         "point",

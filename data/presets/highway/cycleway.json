@@ -19,7 +19,10 @@
         {"type": "field", "field": "maxweight_bridge", "visibleWhenEmpty": false},
         {"type": "field", "field": "not/name", "visibleWhenEmpty": false},
         {"type": "field", "field": "stroller", "visibleWhenEmpty": false},
-        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": false}
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": false},
+        {"type": "field", "field": "destination_oneway", "visibleWhenEmpty": false, "searchable": false},
+        {"type": "field", "field": "destination/ref_oneway", "visibleWhenEmpty": false, "searchable": false},
+        {"type": "field", "field": "destination/symbol_oneway", "visibleWhenEmpty": false, "searchable": false}
     ],
     "geometry": [
         "line"

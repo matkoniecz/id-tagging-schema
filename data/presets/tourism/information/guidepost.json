@@ -7,7 +7,7 @@
         {"type": "field", "field": "ref", "visibleWhenEmpty": true},
         {"type": "field", "field": "activity", "visibleWhenEmpty": true},
         {"type": "field", "field": "material", "visibleWhenEmpty": false},
-        {"type": "field", "field": "support", "visibleWhenEmpty": false}
+        {"type": "field", "field": "support", "visibleWhenEmpty": false, "searchable": false}
     ],
     "geometry": [
         "point",

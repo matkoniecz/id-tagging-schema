@@ -26,7 +26,7 @@
         {"type": "field", "field": "maxlength", "visibleWhenEmpty": false},
         {"type": "field", "field": "maxspeed", "visibleWhenEmpty": false},
         {"type": "field", "field": "maxweight_bridge", "visibleWhenEmpty": false},
-        {"type": "field", "field": "maxweightrating", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxweightrating", "visibleWhenEmpty": false, "searchable": false},
         {"type": "field", "field": "maxwidth", "visibleWhenEmpty": false},
         {"type": "field", "field": "oneway/bicycle", "visibleWhenEmpty": false},
         {"type": "field", "field": "ref_road_number", "visibleWhenEmpty": false},

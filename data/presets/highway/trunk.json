@@ -30,7 +30,7 @@
         {"type": "field", "field": "maxspeed/advisory", "visibleWhenEmpty": false},
         {"type": "field", "field": "maxspeed/hgv", "visibleWhenEmpty": false},
         {"type": "field", "field": "maxweight_bridge", "visibleWhenEmpty": false},
-        {"type": "field", "field": "maxweightrating", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxweightrating", "visibleWhenEmpty": false, "searchable": false},
         {"type": "field", "field": "maxwidth", "visibleWhenEmpty": false},
         {"type": "field", "field": "minspeed", "visibleWhenEmpty": false},
         {"type": "field", "field": "not/name", "visibleWhenEmpty": false},

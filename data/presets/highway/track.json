@@ -16,13 +16,16 @@
         {"type": "field", "field": "flood_prone", "visibleWhenEmpty": false},
         {"type": "field", "field": "horse_scale", "visibleWhenEmpty": false},
         {"type": "field", "field": "maxweight_bridge", "visibleWhenEmpty": false},
-        {"type": "field", "field": "maxweightrating", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxweightrating", "visibleWhenEmpty": false, "searchable": false},
         {"type": "field", "field": "mtb/scale", "visibleWhenEmpty": false},
         {"type": "field", "field": "mtb/scale/imba", "visibleWhenEmpty": false},
         {"type": "field", "field": "mtb/scale/uphill", "visibleWhenEmpty": false},
         {"type": "field", "field": "oneway", "visibleWhenEmpty": false},
         {"type": "field", "field": "stroller", "visibleWhenEmpty": false},
-        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": false}
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": false},
+        {"type": "field", "field": "informal", "visibleWhenEmpty": false, "searchable": false},
+        {"type": "field", "field": "sac_scale", "visibleWhenEmpty": false, "searchable": false},
+        {"type": "field", "field": "trail_visibility", "visibleWhenEmpty": false, "searchable": false}
     ],
     "geometry": [
         "line"

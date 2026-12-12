@@ -26,7 +26,8 @@
         {"type": "field", "field": "stroller", "visibleWhenEmpty": false},
         {"type": "field", "field": "toilets", "visibleWhenEmpty": false},
         {"type": "field", "field": "toilets/wheelchair", "visibleWhenEmpty": false},
-        {"type": "field", "field": "toilets/menstrual_products_poi", "visibleWhenEmpty": false}
+        {"type": "field", "field": "toilets/menstrual_products_poi", "visibleWhenEmpty": false},
+        {"type": "field", "field": "ele", "visibleWhenEmpty": false, "searchable": false}
     ],
     "geometry": [
         "point",

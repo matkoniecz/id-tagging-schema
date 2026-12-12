@@ -18,7 +18,7 @@
         {"type": "field", "field": "interval", "visibleWhenEmpty": false},
         {"type": "field", "field": "maxheight", "visibleWhenEmpty": false},
         {"type": "field", "field": "maxweight", "visibleWhenEmpty": false},
-        {"type": "field", "field": "maxweightrating", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxweightrating", "visibleWhenEmpty": false, "searchable": false},
         {"type": "field", "field": "maxwidth", "visibleWhenEmpty": false},
         {"type": "field", "field": "network", "visibleWhenEmpty": false},
         {"type": "field", "field": "oneway", "visibleWhenEmpty": false},

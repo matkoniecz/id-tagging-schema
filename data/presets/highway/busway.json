@@ -18,7 +18,7 @@
         {"type": "field", "field": "maxlength", "visibleWhenEmpty": false},
         {"type": "field", "field": "maxspeed/advisory", "visibleWhenEmpty": false},
         {"type": "field", "field": "maxweight_bridge", "visibleWhenEmpty": false},
-        {"type": "field", "field": "maxweightrating", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxweightrating", "visibleWhenEmpty": false, "searchable": false},
         {"type": "field", "field": "maxwidth", "visibleWhenEmpty": false},
         {"type": "field", "field": "trolley_wire", "visibleWhenEmpty": false}
     ],

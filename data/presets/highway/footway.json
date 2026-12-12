@@ -20,7 +20,8 @@
         {"type": "field", "field": "smoothness", "visibleWhenEmpty": false},
         {"type": "field", "field": "stroller", "visibleWhenEmpty": false},
         {"type": "field", "field": "tactile_paving", "visibleWhenEmpty": false},
-        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": false}
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": false},
+        {"type": "field", "field": "sac_scale", "visibleWhenEmpty": false, "searchable": false}
     ],
     "geometry": [
         "line"
