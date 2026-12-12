@@ -1,41 +1,13 @@
 {
     "icon": "temaki-wind_turbine",
     "fields": [
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "generator/type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "generator/output/electricity",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "power/generator",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "height/hub",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "rotor/diameter",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "ref", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "generator/type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "generator/output/electricity", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "power/generator", "visibleWhenEmpty": false},
+        {"type": "field", "field": "height/hub", "visibleWhenEmpty": false},
+        {"type": "field", "field": "rotor/diameter", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

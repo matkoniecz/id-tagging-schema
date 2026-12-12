@@ -1,76 +1,20 @@
 {
     "icon": "temaki-tools",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "craft",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "building_area_yes",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "opening_hours",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "phone",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "website",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/internet_access",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/poi",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "air_conditioning",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "building/levels_building",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "height_building",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "product",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "craft", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "address", "visibleWhenEmpty": true},
+        {"type": "field", "field": "building_area_yes", "visibleWhenEmpty": true},
+        {"type": "field", "field": "opening_hours", "visibleWhenEmpty": true},
+        {"type": "field", "field": "phone", "visibleWhenEmpty": true},
+        {"type": "field", "field": "website", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/internet_access", "visibleWhenEmpty": false},
+        {"type": "inherit", "preset": "@templates/poi", "visibleWhenEmpty": false},
+        {"type": "field", "field": "air_conditioning", "visibleWhenEmpty": false},
+        {"type": "field", "field": "building/levels_building", "visibleWhenEmpty": false},
+        {"type": "field", "field": "height_building", "visibleWhenEmpty": false},
+        {"type": "field", "field": "product", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

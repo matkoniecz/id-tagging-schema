@@ -1,16 +1,8 @@
 {
     "icon": "temaki-room",
     "fields": [
-        {
-            "type": "field",
-            "field": "level",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "indoor_type",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "level", "visibleWhenEmpty": true},
+        {"type": "field", "field": "indoor_type", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "point",

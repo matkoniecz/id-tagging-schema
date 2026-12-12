@@ -1,56 +1,16 @@
 {
     "icon": "temaki-elevator",
     "fields": [
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "level_semi",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "wheelchair",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "maxweight_general",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "dog",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "manufacturer",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "maxheight",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "opening_hours",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "ref", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "level_semi", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": true},
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": true},
+        {"type": "field", "field": "maxweight_general", "visibleWhenEmpty": true},
+        {"type": "field", "field": "dog", "visibleWhenEmpty": false},
+        {"type": "field", "field": "manufacturer", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxheight", "visibleWhenEmpty": false},
+        {"type": "field", "field": "opening_hours", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "vertex",

@@ -1,21 +1,9 @@
 {
     "icon": "temaki-vending_cigarettes",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "amenity/vending_machine",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/vending_machine",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "min_age",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "amenity/vending_machine", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/vending_machine", "visibleWhenEmpty": false},
+        {"type": "field", "field": "min_age", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

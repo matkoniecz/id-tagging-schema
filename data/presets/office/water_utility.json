@@ -1,21 +1,9 @@
 {
     "icon": "maki-suitcase",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "office",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "office",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "office", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "office", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

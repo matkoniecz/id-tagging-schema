@@ -4,11 +4,7 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true}
     ],
     "tags": {
         "landuse": "brownfield"

@@ -1,116 +1,28 @@
 {
     "icon": "fas-truck-monster",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "tracktype",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "surface",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "width",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "structure",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "tunnel/name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "incline",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "smoothness",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "bridge/name",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "bridge/ref",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "covered_no",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "flood_prone",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "horse_scale",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "maxweight_bridge",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "maxweightrating",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "mtb/scale",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "mtb/scale/imba",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "mtb/scale/uphill",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "oneway",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "stroller",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "wheelchair",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "tracktype", "visibleWhenEmpty": true},
+        {"type": "field", "field": "surface", "visibleWhenEmpty": true},
+        {"type": "field", "field": "width", "visibleWhenEmpty": true},
+        {"type": "field", "field": "structure", "visibleWhenEmpty": true},
+        {"type": "field", "field": "tunnel/name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access", "visibleWhenEmpty": true},
+        {"type": "field", "field": "incline", "visibleWhenEmpty": true},
+        {"type": "field", "field": "smoothness", "visibleWhenEmpty": true},
+        {"type": "field", "field": "bridge/name", "visibleWhenEmpty": false},
+        {"type": "field", "field": "bridge/ref", "visibleWhenEmpty": false},
+        {"type": "field", "field": "covered_no", "visibleWhenEmpty": false},
+        {"type": "field", "field": "flood_prone", "visibleWhenEmpty": false},
+        {"type": "field", "field": "horse_scale", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxweight_bridge", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxweightrating", "visibleWhenEmpty": false},
+        {"type": "field", "field": "mtb/scale", "visibleWhenEmpty": false},
+        {"type": "field", "field": "mtb/scale/imba", "visibleWhenEmpty": false},
+        {"type": "field", "field": "mtb/scale/uphill", "visibleWhenEmpty": false},
+        {"type": "field", "field": "oneway", "visibleWhenEmpty": false},
+        {"type": "field", "field": "stroller", "visibleWhenEmpty": false},
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

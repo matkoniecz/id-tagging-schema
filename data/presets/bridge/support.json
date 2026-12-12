@@ -1,36 +1,12 @@
 {
     "icon": "fas-archway",
     "fields": [
-        {
-            "type": "field",
-            "field": "bridge/support",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "height",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "layer",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "material",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "colour",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "seamark/type",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "bridge/support", "visibleWhenEmpty": true},
+        {"type": "field", "field": "height", "visibleWhenEmpty": true},
+        {"type": "field", "field": "layer", "visibleWhenEmpty": true},
+        {"type": "field", "field": "material", "visibleWhenEmpty": true},
+        {"type": "field", "field": "colour", "visibleWhenEmpty": false},
+        {"type": "field", "field": "seamark/type", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

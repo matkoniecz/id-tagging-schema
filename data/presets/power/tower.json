@@ -1,51 +1,15 @@
 {
     "icon": "temaki-power_tower",
     "fields": [
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "structure_power",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "design_power_tower",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "height",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "material",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "line_attachment",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "line_management",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "manufacturer",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "ref", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "structure_power", "visibleWhenEmpty": true},
+        {"type": "field", "field": "design_power_tower", "visibleWhenEmpty": true},
+        {"type": "field", "field": "height", "visibleWhenEmpty": true},
+        {"type": "field", "field": "material", "visibleWhenEmpty": true},
+        {"type": "field", "field": "line_attachment", "visibleWhenEmpty": true},
+        {"type": "field", "field": "line_management", "visibleWhenEmpty": false},
+        {"type": "field", "field": "manufacturer", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

@@ -1,21 +1,9 @@
 {
     "icon": "temaki-diamond",
     "fields": [
-        {
-            "type": "field",
-            "field": "traffic_calming",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "surface",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "direction_vertex",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "traffic_calming", "visibleWhenEmpty": true},
+        {"type": "field", "field": "surface", "visibleWhenEmpty": true},
+        {"type": "field", "field": "direction_vertex", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "vertex"

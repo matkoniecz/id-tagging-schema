@@ -1,16 +1,8 @@
 {
     "icon": "temaki-elevator",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "highway/elevator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "highway/elevator",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "highway/elevator", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "highway/elevator", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

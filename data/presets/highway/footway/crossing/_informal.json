@@ -1,21 +1,9 @@
 {
     "icon": "temaki-pedestrian",
     "fields": [
-        {
-            "type": "field",
-            "field": "crossing",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "surface",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/crossing/geometry_way_more",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "crossing", "visibleWhenEmpty": true},
+        {"type": "field", "field": "surface", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/crossing/geometry_way_more", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

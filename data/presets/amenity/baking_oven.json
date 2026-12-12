@@ -8,21 +8,9 @@
         "amenity": "baking_oven"
     },
     "fields": [
-        {
-            "type": "field",
-            "field": "covered",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "lit",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "covered", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": true},
+        {"type": "field", "field": "lit", "visibleWhenEmpty": false}
     ],
     "terms": [
         "bakehouse",

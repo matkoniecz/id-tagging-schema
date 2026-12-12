@@ -1,41 +1,13 @@
 {
     "icon": "maki-golf",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "surface",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "width",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "structure",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "incline",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "bridge/ref",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "surface", "visibleWhenEmpty": true},
+        {"type": "field", "field": "width", "visibleWhenEmpty": true},
+        {"type": "field", "field": "structure", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access", "visibleWhenEmpty": true},
+        {"type": "field", "field": "incline", "visibleWhenEmpty": true},
+        {"type": "field", "field": "bridge/ref", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

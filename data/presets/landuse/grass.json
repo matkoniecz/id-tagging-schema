@@ -4,11 +4,7 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "landuse",
-            "visibleWhenEmpty": true
-        }
+        {"type": "inherit", "preset": "landuse", "visibleWhenEmpty": true}
     ],
     "tags": {
         "landuse": "grass"

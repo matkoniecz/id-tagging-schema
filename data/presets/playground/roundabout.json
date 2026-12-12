@@ -1,21 +1,9 @@
 {
     "icon": "maki-stadium",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "playground",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "bench",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "playground",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "playground", "visibleWhenEmpty": true},
+        {"type": "field", "field": "bench", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "playground", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

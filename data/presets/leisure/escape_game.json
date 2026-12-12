@@ -1,76 +1,20 @@
 {
     "icon": "fas-puzzle-piece",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "building_area_yes",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "opening_hours",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "website",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "fee",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "payment_multi_fee",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "charge_fee",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/internet_access",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/internet_access",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/poi",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "air_conditioning",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "min_age",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "smoking",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "address", "visibleWhenEmpty": true},
+        {"type": "field", "field": "building_area_yes", "visibleWhenEmpty": true},
+        {"type": "field", "field": "opening_hours", "visibleWhenEmpty": true},
+        {"type": "field", "field": "website", "visibleWhenEmpty": true},
+        {"type": "field", "field": "fee", "visibleWhenEmpty": true},
+        {"type": "field", "field": "payment_multi_fee", "visibleWhenEmpty": true},
+        {"type": "field", "field": "charge_fee", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/internet_access", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/internet_access", "visibleWhenEmpty": false},
+        {"type": "inherit", "preset": "@templates/poi", "visibleWhenEmpty": false},
+        {"type": "field", "field": "air_conditioning", "visibleWhenEmpty": false},
+        {"type": "field", "field": "min_age", "visibleWhenEmpty": false},
+        {"type": "field", "field": "smoking", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

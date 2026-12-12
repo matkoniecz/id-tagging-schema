@@ -1,71 +1,19 @@
 {
     "icon": "temaki-vacuum_station",
     "fields": [
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "fee",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "payment_multi_fee",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "charge_fee",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "covered",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "lit",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "branch_brand",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "brand",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "manufacturer",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "opening_hours",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "ref/FR/siret-FR",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": true},
+        {"type": "field", "field": "fee", "visibleWhenEmpty": true},
+        {"type": "field", "field": "payment_multi_fee", "visibleWhenEmpty": true},
+        {"type": "field", "field": "charge_fee", "visibleWhenEmpty": true},
+        {"type": "field", "field": "covered", "visibleWhenEmpty": true},
+        {"type": "field", "field": "lit", "visibleWhenEmpty": true},
+        {"type": "field", "field": "branch_brand", "visibleWhenEmpty": false},
+        {"type": "field", "field": "brand", "visibleWhenEmpty": false},
+        {"type": "field", "field": "manufacturer", "visibleWhenEmpty": false},
+        {"type": "field", "field": "opening_hours", "visibleWhenEmpty": false},
+        {"type": "field", "field": "ref/FR/siret-FR", "visibleWhenEmpty": false},
+        {"type": "field", "field": "ref", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point"

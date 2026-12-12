@@ -1,36 +1,12 @@
 {
     "icon": "temaki-plaque",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "inscription",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "subject/wikidata",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "direction",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "image",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "wikimedia_commons",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "inscription", "visibleWhenEmpty": true},
+        {"type": "field", "field": "subject/wikidata", "visibleWhenEmpty": true},
+        {"type": "field", "field": "direction", "visibleWhenEmpty": false},
+        {"type": "field", "field": "image", "visibleWhenEmpty": false},
+        {"type": "field", "field": "wikimedia_commons", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

@@ -2,16 +2,8 @@
     "name": "Tertiary Link",
     "icon": "iD-highway-tertiary-link",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "highway/primary_link",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "highway/primary_link",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "highway/primary_link", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "highway/primary_link", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

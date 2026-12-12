@@ -1,20 +1,8 @@
 {
     "fields": [
-        {
-            "type": "field",
-            "field": "button_operated",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "traffic_signals/sound",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "traffic_signals/vibration",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "button_operated", "visibleWhenEmpty": true},
+        {"type": "field", "field": "traffic_signals/sound", "visibleWhenEmpty": true},
+        {"type": "field", "field": "traffic_signals/vibration", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "point",

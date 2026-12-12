@@ -1,16 +1,8 @@
 {
     "icon": "temaki-casino",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "amenity/casino",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/casino",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "amenity/casino", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/casino", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

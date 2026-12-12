@@ -1,26 +1,10 @@
 {
     "icon": "temaki-bunker",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "bunker_type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "building_area",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "gnis/feature_id-US",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "bunker_type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "building_area", "visibleWhenEmpty": true},
+        {"type": "field", "field": "gnis/feature_id-US", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

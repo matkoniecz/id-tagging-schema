@@ -1,30 +1,10 @@
 {
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "description",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "man_made",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "wikipedia",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "wikidata",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "description", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "man_made", "visibleWhenEmpty": false},
+        {"type": "field", "field": "wikipedia", "visibleWhenEmpty": false},
+        {"type": "field", "field": "wikidata", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

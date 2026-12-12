@@ -1,21 +1,9 @@
 {
     "icon": "iD-other-line",
     "fields": [
-        {
-            "type": "field",
-            "field": "highway",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "highway/residential",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "highway/residential",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "highway", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "highway/residential", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "highway/residential", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

@@ -1,56 +1,16 @@
 {
     "icon": "maki-industry",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "plant/source",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "plant/method",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "plant/output",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "plant/output/electricity",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "start_date",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "gnis/feature_id-US",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "ref/mastr-DE",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "plant/source", "visibleWhenEmpty": true},
+        {"type": "field", "field": "plant/method", "visibleWhenEmpty": true},
+        {"type": "field", "field": "plant/output", "visibleWhenEmpty": true},
+        {"type": "field", "field": "plant/output/electricity", "visibleWhenEmpty": true},
+        {"type": "field", "field": "address", "visibleWhenEmpty": true},
+        {"type": "field", "field": "start_date", "visibleWhenEmpty": true},
+        {"type": "field", "field": "gnis/feature_id-US", "visibleWhenEmpty": false},
+        {"type": "field", "field": "ref/mastr-DE", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area"

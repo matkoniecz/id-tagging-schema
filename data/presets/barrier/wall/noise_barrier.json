@@ -5,16 +5,8 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "barrier/wall",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "barrier/wall",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "barrier/wall", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "barrier/wall", "visibleWhenEmpty": false}
     ],
     "tags": {
         "barrier": "wall",

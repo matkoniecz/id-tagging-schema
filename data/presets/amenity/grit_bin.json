@@ -1,41 +1,13 @@
 {
     "icon": "fas-box",
     "fields": [
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "material",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "collection_times",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "colour",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "height",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "lit",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": true},
+        {"type": "field", "field": "material", "visibleWhenEmpty": true},
+        {"type": "field", "field": "collection_times", "visibleWhenEmpty": true},
+        {"type": "field", "field": "colour", "visibleWhenEmpty": false},
+        {"type": "field", "field": "height", "visibleWhenEmpty": false},
+        {"type": "field", "field": "lit", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

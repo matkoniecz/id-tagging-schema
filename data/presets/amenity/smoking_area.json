@@ -1,51 +1,15 @@
 {
     "icon": "fas-smoking",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "shelter",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "bin",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "bench",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "opening_hours",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "covered",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "level",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "lit",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "wheelchair",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "shelter", "visibleWhenEmpty": true},
+        {"type": "field", "field": "bin", "visibleWhenEmpty": true},
+        {"type": "field", "field": "bench", "visibleWhenEmpty": true},
+        {"type": "field", "field": "opening_hours", "visibleWhenEmpty": true},
+        {"type": "field", "field": "covered", "visibleWhenEmpty": false},
+        {"type": "field", "field": "level", "visibleWhenEmpty": false},
+        {"type": "field", "field": "lit", "visibleWhenEmpty": false},
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

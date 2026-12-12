@@ -1,21 +1,9 @@
 {
     "icon": "temaki-power_switch",
     "fields": [
-        {
-            "type": "field",
-            "field": "voltage",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "location",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "power",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "voltage", "visibleWhenEmpty": true},
+        {"type": "field", "field": "location", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "power", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "area"

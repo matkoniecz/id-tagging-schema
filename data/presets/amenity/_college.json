@@ -1,16 +1,8 @@
 {
     "icon": "maki-college",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "education/college",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "education/college",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "education/college", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "education/college", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area",

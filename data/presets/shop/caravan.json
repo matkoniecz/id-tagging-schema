@@ -1,36 +1,12 @@
 {
     "icon": "temaki-camper_trailer",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "brand",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "shop",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "second_hand",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "service/vehicle",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "shop",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "brand", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "shop", "visibleWhenEmpty": true},
+        {"type": "field", "field": "second_hand", "visibleWhenEmpty": true},
+        {"type": "field", "field": "service/vehicle", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "shop", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

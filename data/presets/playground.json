@@ -1,66 +1,18 @@
 {
     "icon": "maki-playground",
     "fields": [
-        {
-            "type": "field",
-            "field": "playground",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "playground/theme",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "min_age",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "max_age",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "wheelchair",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "blind",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "height",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "colour",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "manufacturer",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "material",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "playground", "visibleWhenEmpty": true},
+        {"type": "field", "field": "playground/theme", "visibleWhenEmpty": true},
+        {"type": "field", "field": "min_age", "visibleWhenEmpty": true},
+        {"type": "field", "field": "max_age", "visibleWhenEmpty": true},
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": true},
+        {"type": "field", "field": "blind", "visibleWhenEmpty": true},
+        {"type": "field", "field": "height", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": false},
+        {"type": "field", "field": "colour", "visibleWhenEmpty": false},
+        {"type": "field", "field": "manufacturer", "visibleWhenEmpty": false},
+        {"type": "field", "field": "material", "visibleWhenEmpty": false},
+        {"type": "field", "field": "ref", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

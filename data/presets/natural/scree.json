@@ -3,16 +3,8 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "natural",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "natural",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "natural", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "natural", "visibleWhenEmpty": false}
     ],
     "tags": {
         "natural": "scree"

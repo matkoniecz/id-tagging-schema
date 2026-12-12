@@ -1,26 +1,10 @@
 {
     "icon": "maki-pitch",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "boules",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "leisure/pitch",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "leisure/pitch",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "boules", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "leisure/pitch", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "leisure/pitch", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area",

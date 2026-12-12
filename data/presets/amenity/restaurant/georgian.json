@@ -16,16 +16,8 @@
         "table"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "amenity/restaurant",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/restaurant",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "amenity/restaurant", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/restaurant", "visibleWhenEmpty": false}
     ],
     "tags": {
         "amenity": "restaurant",

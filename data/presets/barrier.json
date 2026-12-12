@@ -10,16 +10,8 @@
         "barrier": "*"
     },
     "fields": [
-        {
-            "type": "field",
-            "field": "barrier",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "level",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "barrier", "visibleWhenEmpty": true},
+        {"type": "field", "field": "level", "visibleWhenEmpty": false}
     ],
     "name": "Barrier",
     "related": {

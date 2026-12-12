@@ -4,26 +4,10 @@
         "line"
     ],
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "aerialway/capacity",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "aerialway/duration",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "aerialway",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "aerialway/capacity", "visibleWhenEmpty": true},
+        {"type": "field", "field": "aerialway/duration", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "aerialway", "visibleWhenEmpty": false}
     ],
     "tags": {
         "aerialway": "t-bar"

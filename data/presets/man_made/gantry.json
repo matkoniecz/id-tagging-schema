@@ -1,31 +1,11 @@
 {
     "icon": "temaki-toll_gantry",
     "fields": [
-        {
-            "type": "field",
-            "field": "layer",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "material",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "maxheight",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "layer", "visibleWhenEmpty": true},
+        {"type": "field", "field": "material", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxheight", "visibleWhenEmpty": false},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": false},
+        {"type": "field", "field": "ref", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

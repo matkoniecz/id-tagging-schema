@@ -1,26 +1,10 @@
 {
     "icon": "maki-fence",
     "fields": [
-        {
-            "type": "field",
-            "field": "fence_type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "height",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "material",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "barrier",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "fence_type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "height", "visibleWhenEmpty": true},
+        {"type": "field", "field": "material", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "barrier", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

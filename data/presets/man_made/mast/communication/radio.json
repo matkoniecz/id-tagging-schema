@@ -16,16 +16,8 @@
         "transmission tower"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "man_made/mast/communication",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "man_made/mast/communication",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "man_made/mast/communication", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "man_made/mast/communication", "visibleWhenEmpty": false}
     ],
     "tags": {
         "man_made": "mast",

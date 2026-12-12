@@ -4,16 +4,8 @@
         "line"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "barrier/fence",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "barrier/fence",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "barrier/fence", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "barrier/fence", "visibleWhenEmpty": false}
     ],
     "tags": {
         "barrier": "fence",

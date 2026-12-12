@@ -5,16 +5,8 @@
         "point"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "leisure/pitch",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "leisure/pitch",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "leisure/pitch", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "leisure/pitch", "visibleWhenEmpty": false}
     ],
     "tags": {
         "leisure": "pitch",

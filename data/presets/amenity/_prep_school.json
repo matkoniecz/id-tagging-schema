@@ -1,16 +1,8 @@
 {
     "icon": "temaki-school",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "education/prep_school",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "education/prep_school",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "education/prep_school", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "education/prep_school", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

@@ -1,21 +1,9 @@
 {
     "icon": "temaki-swamp",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "natural",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "natural/wetland",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "tidal",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "natural", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "natural/wetland", "visibleWhenEmpty": false},
+        {"type": "field", "field": "tidal", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area"

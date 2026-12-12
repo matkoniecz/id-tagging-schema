@@ -1,26 +1,10 @@
 {
     "icon": "fas-solar-panel",
     "fields": [
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "location",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "power/generator",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "ref", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "location", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "power/generator", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area",

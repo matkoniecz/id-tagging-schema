@@ -1,16 +1,8 @@
 {
     "icon": "temaki-gate",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "barrier/gate",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "barrier/gate",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "barrier/gate", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "barrier/gate", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "vertex"

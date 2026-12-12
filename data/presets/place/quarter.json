@@ -1,31 +1,11 @@
 {
     "icon": "maki-triangle-stroked",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "population",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "population/date",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "source/population",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "place",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "population", "visibleWhenEmpty": true},
+        {"type": "field", "field": "population/date", "visibleWhenEmpty": true},
+        {"type": "field", "field": "source/population", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "place", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

@@ -1,36 +1,12 @@
 {
     "icon": "temaki-horizontal_bar",
     "fields": [
-        {
-            "type": "field",
-            "field": "fitness_station",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "wheelchair",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "blind",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "opening_hours",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "fitness_station", "visibleWhenEmpty": true},
+        {"type": "field", "field": "ref", "visibleWhenEmpty": true},
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": true},
+        {"type": "field", "field": "blind", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": false},
+        {"type": "field", "field": "opening_hours", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

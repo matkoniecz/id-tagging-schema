@@ -10,16 +10,8 @@
         "barrier": "yes"
     },
     "fields": [
-        {
-            "type": "field",
-            "field": "barrier",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "barrier",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "barrier", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "barrier", "visibleWhenEmpty": false}
     ],
     "name": "Barrier (Unspecified Type)",
     "searchable": false,

@@ -1,36 +1,12 @@
 {
     "icon": "maki-grocery",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "shop",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "shop",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "self_checkout",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "diet_multi",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "fhrs/id-GB",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "organic",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "shop", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "shop", "visibleWhenEmpty": false},
+        {"type": "field", "field": "self_checkout", "visibleWhenEmpty": false},
+        {"type": "field", "field": "diet_multi", "visibleWhenEmpty": false},
+        {"type": "field", "field": "fhrs/id-GB", "visibleWhenEmpty": false},
+        {"type": "field", "field": "organic", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

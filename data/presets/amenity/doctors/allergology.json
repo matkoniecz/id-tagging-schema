@@ -9,16 +9,8 @@
         "asthma"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "amenity/doctors",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/doctors",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "amenity/doctors", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/doctors", "visibleWhenEmpty": false}
     ],
     "tags": {
         "amenity": "doctors",

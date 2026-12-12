@@ -1,16 +1,8 @@
 {
     "icon": "fas-fish",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "landuse/aquaculture",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "landuse/aquaculture",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "landuse/aquaculture", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "landuse/aquaculture", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

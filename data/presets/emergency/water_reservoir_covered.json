@@ -1,36 +1,12 @@
 {
     "icon": "fas-house-flood-water",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "capacity_volume",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "layer",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "water_tank/volume",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "ref", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "capacity_volume", "visibleWhenEmpty": true},
+        {"type": "field", "field": "layer", "visibleWhenEmpty": true},
+        {"type": "field", "field": "water_tank/volume", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

@@ -12,16 +12,8 @@
         "video studio"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "amenity/studio",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/studio",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "amenity/studio", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/studio", "visibleWhenEmpty": false}
     ],
     "tags": {
         "amenity": "studio",

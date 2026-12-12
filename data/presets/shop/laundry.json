@@ -1,21 +1,9 @@
 {
     "icon": "temaki-laundry",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "shop",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "self_service",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "shop",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "shop", "visibleWhenEmpty": true},
+        {"type": "field", "field": "self_service", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "shop", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

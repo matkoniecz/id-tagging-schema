@@ -1,31 +1,11 @@
 {
     "icon": "iD-waterway-stream",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "waterway_relation",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "destination_waterway",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "gnis/feature_id-US",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "waterway_relation", "visibleWhenEmpty": true},
+        {"type": "field", "field": "destination_waterway", "visibleWhenEmpty": true},
+        {"type": "field", "field": "ref", "visibleWhenEmpty": true},
+        {"type": "field", "field": "gnis/feature_id-US", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "relation"

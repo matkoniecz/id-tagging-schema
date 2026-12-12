@@ -5,16 +5,8 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "office/lawyer",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "office/lawyer",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "office/lawyer", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "office/lawyer", "visibleWhenEmpty": false}
     ],
     "tags": {
         "office": "lawyer",

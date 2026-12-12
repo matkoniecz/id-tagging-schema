@@ -1,56 +1,16 @@
 {
     "icon": "maki-garden",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "garden/type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator/type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "fee",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "payment_multi_fee",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "charge_fee",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/contact",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "gnis/feature_id-US",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "garden/type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator/type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": true},
+        {"type": "field", "field": "fee", "visibleWhenEmpty": true},
+        {"type": "field", "field": "payment_multi_fee", "visibleWhenEmpty": true},
+        {"type": "field", "field": "charge_fee", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/contact", "visibleWhenEmpty": false},
+        {"type": "field", "field": "gnis/feature_id-US", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

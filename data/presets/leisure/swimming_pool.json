@@ -1,61 +1,17 @@
 {
     "icon": "fas-swimming-pool",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "lit",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "location_pool",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "length",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "swimming_pool",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "level",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "gnis/feature_id-US",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "opening_hours",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": true},
+        {"type": "field", "field": "lit", "visibleWhenEmpty": true},
+        {"type": "field", "field": "location_pool", "visibleWhenEmpty": true},
+        {"type": "field", "field": "length", "visibleWhenEmpty": true},
+        {"type": "field", "field": "swimming_pool", "visibleWhenEmpty": true},
+        {"type": "field", "field": "address", "visibleWhenEmpty": false},
+        {"type": "field", "field": "level", "visibleWhenEmpty": false},
+        {"type": "field", "field": "gnis/feature_id-US", "visibleWhenEmpty": false},
+        {"type": "field", "field": "opening_hours", "visibleWhenEmpty": false},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area",

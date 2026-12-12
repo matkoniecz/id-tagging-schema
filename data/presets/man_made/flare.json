@@ -1,21 +1,9 @@
 {
     "icon": "temaki-chimney",
     "fields": [
-        {
-            "type": "field",
-            "field": "height",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "visibility",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "height", "visibleWhenEmpty": true},
+        {"type": "field", "field": "ref", "visibleWhenEmpty": false},
+        {"type": "field", "field": "visibility", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

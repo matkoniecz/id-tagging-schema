@@ -1,46 +1,14 @@
 {
     "icon": "maki-hospital",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator/type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "healthcare/speciality",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "emergency",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/internet_access",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/poi",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator/type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "healthcare/speciality", "visibleWhenEmpty": true},
+        {"type": "field", "field": "address", "visibleWhenEmpty": true},
+        {"type": "field", "field": "emergency", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/internet_access", "visibleWhenEmpty": false},
+        {"type": "inherit", "preset": "@templates/poi", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area",

@@ -10,16 +10,8 @@
         "pedicure"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "shop/beauty",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "shop/beauty",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "shop/beauty", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "shop/beauty", "visibleWhenEmpty": false}
     ],
     "tags": {
         "shop": "beauty",

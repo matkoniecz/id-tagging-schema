@@ -1,41 +1,13 @@
 {
     "icon": "roentgen-cannon",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "start_date",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "direction",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "description",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "wikipedia",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "wikidata",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "start_date", "visibleWhenEmpty": true},
+        {"type": "field", "field": "direction", "visibleWhenEmpty": true},
+        {"type": "field", "field": "description", "visibleWhenEmpty": false},
+        {"type": "field", "field": "wikipedia", "visibleWhenEmpty": false},
+        {"type": "field", "field": "wikidata", "visibleWhenEmpty": false},
+        {"type": "field", "field": "ref", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point"

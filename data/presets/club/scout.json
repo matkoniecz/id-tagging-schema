@@ -1,21 +1,9 @@
 {
     "icon": "fas-handshake",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "club",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "club",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "brand",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "club", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "club", "visibleWhenEmpty": false},
+        {"type": "field", "field": "brand", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

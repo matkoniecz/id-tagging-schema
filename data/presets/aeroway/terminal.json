@@ -1,41 +1,13 @@
 {
     "icon": "pinhead-airport_terminal",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "building_area_yes",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "wheelchair",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "baby_feeding",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "air_conditioning",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "smoking",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "building_area_yes", "visibleWhenEmpty": true},
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": true},
+        {"type": "field", "field": "baby_feeding", "visibleWhenEmpty": true},
+        {"type": "field", "field": "air_conditioning", "visibleWhenEmpty": false},
+        {"type": "field", "field": "smoking", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

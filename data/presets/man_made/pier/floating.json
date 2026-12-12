@@ -13,16 +13,8 @@
         "wharf"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "man_made/pier",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "man_made/pier",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "man_made/pier", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "man_made/pier", "visibleWhenEmpty": false}
     ],
     "tags": {
         "man_made": "pier",

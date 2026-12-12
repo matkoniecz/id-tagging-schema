@@ -1,21 +1,9 @@
 {
     "icon": "roentgen-barrier_jersey",
     "fields": [
-        {
-            "type": "field",
-            "field": "height",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "material",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "height", "visibleWhenEmpty": true},
+        {"type": "field", "field": "material", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "vertex",

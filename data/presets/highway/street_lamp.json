@@ -8,41 +8,13 @@
         "highway": "street_lamp"
     },
     "fields": [
-        {
-            "type": "field",
-            "field": "lamp_type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "support",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "lamp_mount",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "direction",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "height",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "lamp_type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "support", "visibleWhenEmpty": true},
+        {"type": "field", "field": "lamp_mount", "visibleWhenEmpty": true},
+        {"type": "field", "field": "direction", "visibleWhenEmpty": true},
+        {"type": "field", "field": "height", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "ref", "visibleWhenEmpty": true}
     ],
     "terms": [
         "gaslight",

@@ -1,31 +1,11 @@
 {
     "icon": "fas-users",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "office",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/internet_access",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/internet_access",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/poi",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "air_conditioning",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "office", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/internet_access", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/internet_access", "visibleWhenEmpty": false},
+        {"type": "inherit", "preset": "@templates/poi", "visibleWhenEmpty": false},
+        {"type": "field", "field": "air_conditioning", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

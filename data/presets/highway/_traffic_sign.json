@@ -1,11 +1,7 @@
 {
     "icon": "fas-directions",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "traffic_sign",
-            "visibleWhenEmpty": true
-        }
+        {"type": "inherit", "preset": "traffic_sign", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "point",

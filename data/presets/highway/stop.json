@@ -1,16 +1,8 @@
 {
     "icon": "temaki-stop",
     "fields": [
-        {
-            "type": "field",
-            "field": "stop",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "direction_vertex",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "stop", "visibleWhenEmpty": true},
+        {"type": "field", "field": "direction_vertex", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "vertex"

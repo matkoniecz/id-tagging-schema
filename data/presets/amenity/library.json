@@ -1,101 +1,25 @@
 {
     "icon": "maki-library",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator/type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "building_area_yes",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "opening_hours",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "ref/isil",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/internet_access",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/internet_access",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/poi",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "air_conditioning",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "baby_feeding",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "books",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "changing_table",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "indoor_seating",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "polling_station",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "self_service",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "toilets",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator/type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "building_area_yes", "visibleWhenEmpty": true},
+        {"type": "field", "field": "opening_hours", "visibleWhenEmpty": true},
+        {"type": "field", "field": "address", "visibleWhenEmpty": true},
+        {"type": "field", "field": "ref/isil", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/internet_access", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/internet_access", "visibleWhenEmpty": false},
+        {"type": "inherit", "preset": "@templates/poi", "visibleWhenEmpty": false},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": false},
+        {"type": "field", "field": "air_conditioning", "visibleWhenEmpty": false},
+        {"type": "field", "field": "baby_feeding", "visibleWhenEmpty": false},
+        {"type": "field", "field": "books", "visibleWhenEmpty": false},
+        {"type": "field", "field": "changing_table", "visibleWhenEmpty": false},
+        {"type": "field", "field": "indoor_seating", "visibleWhenEmpty": false},
+        {"type": "field", "field": "polling_station", "visibleWhenEmpty": false},
+        {"type": "field", "field": "self_service", "visibleWhenEmpty": false},
+        {"type": "field", "field": "toilets", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

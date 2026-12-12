@@ -5,16 +5,8 @@
         "point"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "leisure/pitch/athletics",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "leisure/pitch/athletics",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "leisure/pitch/athletics", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "leisure/pitch/athletics", "visibleWhenEmpty": false}
     ],
     "tags": {
         "leisure": "pitch",

@@ -1,81 +1,21 @@
 {
     "icon": "temaki-sailboat",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "capacity",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "fee",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "payment_multi_fee",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "charge_fee",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "sanitary_dump_station",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "power_supply",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/internet_access",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/contact",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "gnis/feature_id-US",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "seamark/harbour/category_marina",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "seamark/type",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "vhf",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "capacity", "visibleWhenEmpty": true},
+        {"type": "field", "field": "fee", "visibleWhenEmpty": true},
+        {"type": "field", "field": "payment_multi_fee", "visibleWhenEmpty": true},
+        {"type": "field", "field": "charge_fee", "visibleWhenEmpty": true},
+        {"type": "field", "field": "sanitary_dump_station", "visibleWhenEmpty": true},
+        {"type": "field", "field": "power_supply", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/internet_access", "visibleWhenEmpty": false},
+        {"type": "inherit", "preset": "@templates/contact", "visibleWhenEmpty": false},
+        {"type": "field", "field": "address", "visibleWhenEmpty": false},
+        {"type": "field", "field": "gnis/feature_id-US", "visibleWhenEmpty": false},
+        {"type": "field", "field": "seamark/harbour/category_marina", "visibleWhenEmpty": false},
+        {"type": "field", "field": "seamark/type", "visibleWhenEmpty": false},
+        {"type": "field", "field": "vhf", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area",

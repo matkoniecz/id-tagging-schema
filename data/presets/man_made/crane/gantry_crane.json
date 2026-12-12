@@ -6,16 +6,8 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "man_made/crane",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "man_made/crane",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "man_made/crane", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "man_made/crane", "visibleWhenEmpty": false}
     ],
     "tags": {
         "man_made": "crane",

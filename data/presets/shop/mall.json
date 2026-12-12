@@ -1,21 +1,9 @@
 {
     "icon": "temaki-shopping_mall",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "shop",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "shop",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "baby_feeding",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "shop", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "shop", "visibleWhenEmpty": false},
+        {"type": "field", "field": "baby_feeding", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

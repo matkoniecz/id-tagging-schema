@@ -1,11 +1,7 @@
 {
     "icon": "maki-airport",
     "fields": [
-        {
-            "type": "field",
-            "field": "disused/aeroway",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "disused/aeroway", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "point",

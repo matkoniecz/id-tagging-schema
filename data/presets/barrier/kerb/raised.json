@@ -1,21 +1,9 @@
 {
     "icon": "temaki-kerb-raised",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "barrier/kerb",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "kerb/height",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "barrier/kerb",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "barrier/kerb", "visibleWhenEmpty": true},
+        {"type": "field", "field": "kerb/height", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "barrier/kerb", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "vertex",

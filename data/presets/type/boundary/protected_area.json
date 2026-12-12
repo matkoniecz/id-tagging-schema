@@ -1,31 +1,11 @@
 {
     "icon": "maki-park",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "protect_class",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "protection_title",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "gnis/feature_id-US",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "protect_class", "visibleWhenEmpty": true},
+        {"type": "field", "field": "protection_title", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "gnis/feature_id-US", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "relation"

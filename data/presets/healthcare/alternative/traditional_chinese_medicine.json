@@ -13,16 +13,8 @@
         "tui na"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "healthcare/alternative",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "healthcare/alternative",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "healthcare/alternative", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "healthcare/alternative", "visibleWhenEmpty": false}
     ],
     "tags": {
         "healthcare": "alternative",

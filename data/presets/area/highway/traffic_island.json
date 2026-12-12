@@ -7,11 +7,7 @@
         "traffic island"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "area/highway",
-            "visibleWhenEmpty": true
-        }
+        {"type": "inherit", "preset": "area/highway", "visibleWhenEmpty": true}
     ],
     "tags": {
         "area:highway": "traffic_island"

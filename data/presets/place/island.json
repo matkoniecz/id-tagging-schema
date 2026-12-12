@@ -15,16 +15,8 @@
         "reef"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "place",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "place",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "place", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "place", "visibleWhenEmpty": false}
     ],
     "tags": {
         "place": "island"

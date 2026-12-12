@@ -1,16 +1,8 @@
 {
     "icon": "temaki-car_parked",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "amenity/parking",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/parking",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "amenity/parking", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/parking", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area",

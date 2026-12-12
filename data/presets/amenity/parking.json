@@ -1,101 +1,25 @@
 {
     "icon": "temaki-car_parked",
     "fields": [
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator/type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "parking",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "capacity_parking",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "capacity/disabled_parking",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "fee",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "payment_multi_fee",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "charge_fee",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "surface",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/contact",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "covered",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "maxstay",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "opening_hours",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "park_ride",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "supervised",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "wheelchair",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator/type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "parking", "visibleWhenEmpty": true},
+        {"type": "field", "field": "capacity_parking", "visibleWhenEmpty": true},
+        {"type": "field", "field": "capacity/disabled_parking", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": true},
+        {"type": "field", "field": "fee", "visibleWhenEmpty": true},
+        {"type": "field", "field": "payment_multi_fee", "visibleWhenEmpty": true},
+        {"type": "field", "field": "charge_fee", "visibleWhenEmpty": true},
+        {"type": "field", "field": "surface", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/contact", "visibleWhenEmpty": false},
+        {"type": "field", "field": "address", "visibleWhenEmpty": false},
+        {"type": "field", "field": "covered", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxstay", "visibleWhenEmpty": false},
+        {"type": "field", "field": "opening_hours", "visibleWhenEmpty": false},
+        {"type": "field", "field": "park_ride", "visibleWhenEmpty": false},
+        {"type": "field", "field": "ref", "visibleWhenEmpty": false},
+        {"type": "field", "field": "supervised", "visibleWhenEmpty": false},
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area",

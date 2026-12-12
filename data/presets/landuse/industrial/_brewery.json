@@ -1,21 +1,9 @@
 {
     "icon": "temaki-storage_fermenter",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "man_made/works/brewery",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "product",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "man_made/works/brewery",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "man_made/works/brewery", "visibleWhenEmpty": true},
+        {"type": "field", "field": "product", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "man_made/works/brewery", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

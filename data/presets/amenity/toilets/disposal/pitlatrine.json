@@ -1,26 +1,10 @@
 {
     "icon": "temaki-latrine",
     "fields": [
-        {
-            "type": "field",
-            "field": "toilets/disposal",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/toilets",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "toilets/handwashing",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/toilets",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "toilets/disposal", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/toilets", "visibleWhenEmpty": true},
+        {"type": "field", "field": "toilets/handwashing", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/toilets", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

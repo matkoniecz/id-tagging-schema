@@ -5,16 +5,8 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "amenity/clinic",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/clinic",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "amenity/clinic", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/clinic", "visibleWhenEmpty": false}
     ],
     "tags": {
         "healthcare": "dialysis"

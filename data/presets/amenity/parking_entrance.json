@@ -1,36 +1,12 @@
 {
     "icon": "maki-entrance-alt1",
     "fields": [
-        {
-            "type": "field",
-            "field": "parking_entrance",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "level",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "maxheight",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "parking_entrance", "visibleWhenEmpty": true},
+        {"type": "field", "field": "ref", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": true},
+        {"type": "field", "field": "address", "visibleWhenEmpty": true},
+        {"type": "field", "field": "level", "visibleWhenEmpty": true},
+        {"type": "field", "field": "maxheight", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "vertex"

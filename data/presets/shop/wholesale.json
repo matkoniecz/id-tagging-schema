@@ -1,21 +1,9 @@
 {
     "icon": "maki-warehouse",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "shop",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "wholesale",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "shop",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "shop", "visibleWhenEmpty": true},
+        {"type": "field", "field": "wholesale", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "shop", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

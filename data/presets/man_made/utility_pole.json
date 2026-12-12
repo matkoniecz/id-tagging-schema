@@ -1,51 +1,15 @@
 {
     "icon": "temaki-utility_pole",
     "fields": [
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "utility_semi",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "height",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "material",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "line_attachment",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "colour",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "manufacturer",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "line_management",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "ref", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "utility_semi", "visibleWhenEmpty": true},
+        {"type": "field", "field": "height", "visibleWhenEmpty": true},
+        {"type": "field", "field": "material", "visibleWhenEmpty": true},
+        {"type": "field", "field": "line_attachment", "visibleWhenEmpty": true},
+        {"type": "field", "field": "colour", "visibleWhenEmpty": false},
+        {"type": "field", "field": "manufacturer", "visibleWhenEmpty": false},
+        {"type": "field", "field": "line_management", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

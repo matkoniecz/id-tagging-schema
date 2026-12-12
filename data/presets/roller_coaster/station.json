@@ -1,11 +1,7 @@
 {
     "icon": "temaki-roller_coaster",
     "fields": [
-        {
-            "type": "field",
-            "field": "building_area_yes",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "building_area_yes", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "vertex",

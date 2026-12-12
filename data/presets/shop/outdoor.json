@@ -1,26 +1,10 @@
 {
     "icon": "temaki-compass",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "shop",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "shop",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "clothes",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "service/bicycle",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "shop", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "shop", "visibleWhenEmpty": false},
+        {"type": "field", "field": "clothes", "visibleWhenEmpty": false},
+        {"type": "field", "field": "service/bicycle", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

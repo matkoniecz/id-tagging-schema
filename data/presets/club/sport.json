@@ -1,31 +1,11 @@
 {
     "icon": "maki-pitch",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "sport",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "club",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "club",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "sport", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "club", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "club", "visibleWhenEmpty": false},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

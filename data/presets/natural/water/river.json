@@ -1,26 +1,10 @@
 {
     "icon": "iD-waterway-river",
     "fields": [
-        {
-            "type": "field",
-            "field": "water",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "intermittent",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "tidal",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "natural/water",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "water", "visibleWhenEmpty": true},
+        {"type": "field", "field": "intermittent", "visibleWhenEmpty": true},
+        {"type": "field", "field": "tidal", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "natural/water", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area"

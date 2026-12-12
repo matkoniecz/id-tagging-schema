@@ -1,16 +1,8 @@
 {
     "icon": "temaki-shrub",
     "fields": [
-        {
-            "type": "field",
-            "field": "height",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "species/wikidata",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "height", "visibleWhenEmpty": true},
+        {"type": "field", "field": "species/wikidata", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

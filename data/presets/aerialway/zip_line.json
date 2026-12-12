@@ -3,36 +3,12 @@
         "line"
     ],
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "oneway_yes",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "aerialway/duration",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "maxweight_general",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "aerialway",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "oneway_yes", "visibleWhenEmpty": true},
+        {"type": "field", "field": "aerialway/duration", "visibleWhenEmpty": true},
+        {"type": "field", "field": "maxweight_general", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "aerialway", "visibleWhenEmpty": false}
     ],
     "tags": {
         "aerialway": "zip_line"

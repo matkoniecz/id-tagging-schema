@@ -1,81 +1,21 @@
 {
     "icon": "fas-phone-alt",
     "fields": [
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "phone",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "payment_multi",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "covered",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/internet_access",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "booth",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "fee",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "indoor",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "level",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "lit",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "model",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "sms",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "video_calls",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "wheelchair",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "phone", "visibleWhenEmpty": true},
+        {"type": "field", "field": "payment_multi", "visibleWhenEmpty": true},
+        {"type": "field", "field": "covered", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/internet_access", "visibleWhenEmpty": false},
+        {"type": "field", "field": "booth", "visibleWhenEmpty": false},
+        {"type": "field", "field": "fee", "visibleWhenEmpty": false},
+        {"type": "field", "field": "indoor", "visibleWhenEmpty": false},
+        {"type": "field", "field": "level", "visibleWhenEmpty": false},
+        {"type": "field", "field": "lit", "visibleWhenEmpty": false},
+        {"type": "field", "field": "model", "visibleWhenEmpty": false},
+        {"type": "field", "field": "ref", "visibleWhenEmpty": false},
+        {"type": "field", "field": "sms", "visibleWhenEmpty": false},
+        {"type": "field", "field": "video_calls", "visibleWhenEmpty": false},
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

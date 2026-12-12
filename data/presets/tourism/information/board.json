@@ -1,36 +1,12 @@
 {
     "icon": "temaki-info_board",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "board_type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "direction",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "subject/wikidata",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "tourism/information",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "board_type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "direction", "visibleWhenEmpty": true},
+        {"type": "field", "field": "subject/wikidata", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "tourism/information", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

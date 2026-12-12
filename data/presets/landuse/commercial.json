@@ -1,21 +1,9 @@
 {
     "icon": "maki-suitcase",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/contact",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/contact", "visibleWhenEmpty": false},
+        {"type": "field", "field": "address", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area"

@@ -1,16 +1,8 @@
 {
     "icon": "temaki-pedestrian",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "type/route/hiking",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "type/route/hiking",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "type/route/hiking", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "type/route/hiking", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "relation"

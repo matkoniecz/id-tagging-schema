@@ -1,16 +1,8 @@
 {
     "icon": "iD-highway-secondary",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "highway/primary",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "highway/primary",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "highway/primary", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "highway/primary", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

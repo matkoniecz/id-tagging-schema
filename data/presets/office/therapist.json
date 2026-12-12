@@ -8,26 +8,10 @@
         "office": "therapist"
     },
     "fields": [
-        {
-            "type": "field",
-            "field": "healthcare_therapist",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "healthcare/speciality",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "office",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "office",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "healthcare_therapist", "visibleWhenEmpty": true},
+        {"type": "field", "field": "healthcare/speciality", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "office", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "office", "visibleWhenEmpty": false}
     ],
     "terms": [
         "therapy"

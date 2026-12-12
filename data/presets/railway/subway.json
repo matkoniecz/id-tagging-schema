@@ -1,16 +1,8 @@
 {
     "icon": "temaki-subway",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "railway/light_rail",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "railway/light_rail",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "railway/light_rail", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "railway/light_rail", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

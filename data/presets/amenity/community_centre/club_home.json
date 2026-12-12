@@ -1,26 +1,10 @@
 {
     "icon": "maki-town-hall",
     "fields": [
-        {
-            "type": "field",
-            "field": "community_centre",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "club",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/community_centre",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/community_centre",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "community_centre", "visibleWhenEmpty": true},
+        {"type": "field", "field": "club", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/community_centre", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/community_centre", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

@@ -5,16 +5,8 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "man_made/telescope",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "man_made/telescope",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "man_made/telescope", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "man_made/telescope", "visibleWhenEmpty": false}
     ],
     "tags": {
         "man_made": "telescope",

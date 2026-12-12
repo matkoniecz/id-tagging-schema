@@ -19,21 +19,9 @@
         "value": "cafeteria"
     },
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "amenity/fast_food",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/fast_food",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "amenity/fast_food", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/fast_food", "visibleWhenEmpty": false}
     ],
     "name": "Cafeteria"
 }

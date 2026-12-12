@@ -6,26 +6,10 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "field",
-            "field": "monitoring_multi",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "manufacturer",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "monitoring_multi", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "manufacturer", "visibleWhenEmpty": true},
+        {"type": "field", "field": "ref", "visibleWhenEmpty": false}
     ],
     "terms": [
         "air",

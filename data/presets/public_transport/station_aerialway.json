@@ -1,26 +1,10 @@
 {
     "icon": "temaki-board_gondola_lift",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "public_transport/station",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "aerialway/access",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "aerialway/summer/access",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "public_transport/station",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "public_transport/station", "visibleWhenEmpty": true},
+        {"type": "field", "field": "aerialway/access", "visibleWhenEmpty": true},
+        {"type": "field", "field": "aerialway/summer/access", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "public_transport/station", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

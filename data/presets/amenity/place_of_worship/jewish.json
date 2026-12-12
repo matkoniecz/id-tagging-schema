@@ -1,31 +1,11 @@
 {
     "icon": "maki-religious-jewish",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "religion",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "denomination",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/place_of_worship",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/place_of_worship",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "religion", "visibleWhenEmpty": true},
+        {"type": "field", "field": "denomination", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/place_of_worship", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/place_of_worship", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

@@ -1,16 +1,8 @@
 {
     "icon": "temaki-pedestrian",
     "fields": [
-        {
-            "type": "field",
-            "field": "crossing",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "highway/crossing",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "crossing", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "highway/crossing", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "vertex"

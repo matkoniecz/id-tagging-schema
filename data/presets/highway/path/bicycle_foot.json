@@ -11,16 +11,8 @@
     },
     "icon": "temaki-pedestrian_and_cyclist",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "highway/cycleway/bicycle_foot",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "highway/path",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "highway/cycleway/bicycle_foot", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "highway/path", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

@@ -1,26 +1,10 @@
 {
     "icon": "maki-park",
     "fields": [
-        {
-            "type": "field",
-            "field": "leaf_type_singular",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "leaf_cycle_singular",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "natural/tree/broadleaved",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "natural/tree/broadleaved",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "leaf_type_singular", "visibleWhenEmpty": true},
+        {"type": "field", "field": "leaf_cycle_singular", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "natural/tree/broadleaved", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "natural/tree/broadleaved", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

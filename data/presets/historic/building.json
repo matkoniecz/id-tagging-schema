@@ -1,31 +1,11 @@
 {
     "icon": "maki-home",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "building",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "start_date",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "building",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "inscription",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "building", "visibleWhenEmpty": true},
+        {"type": "field", "field": "start_date", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "building", "visibleWhenEmpty": false},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": false},
+        {"type": "field", "field": "inscription", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area"

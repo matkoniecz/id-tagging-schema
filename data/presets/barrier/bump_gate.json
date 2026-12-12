@@ -1,16 +1,8 @@
 {
     "icon": "maki-roadblock",
     "fields": [
-        {
-            "type": "field",
-            "field": "access",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "barrier",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "access", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "barrier", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "vertex"

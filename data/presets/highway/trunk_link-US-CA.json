@@ -2,26 +2,10 @@
     "name": "{highway/trunk_link}",
     "icon": "iD-highway-trunk-link",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "highway/motorway_link-US-CA",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "highway/motorway_link-US-CA",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "cycleway",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "sidewalk",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "highway/motorway_link-US-CA", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "highway/motorway_link-US-CA", "visibleWhenEmpty": false},
+        {"type": "field", "field": "cycleway", "visibleWhenEmpty": false},
+        {"type": "field", "field": "sidewalk", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

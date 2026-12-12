@@ -1,41 +1,13 @@
 {
     "icon": "temaki-amusement_park",
     "fields": [
-        {
-            "type": "field",
-            "field": "building_area",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "covered",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "lit",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "indoor",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "capacity",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "building_area", "visibleWhenEmpty": true},
+        {"type": "field", "field": "covered", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": false},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": false},
+        {"type": "field", "field": "lit", "visibleWhenEmpty": false},
+        {"type": "field", "field": "indoor", "visibleWhenEmpty": false},
+        {"type": "field", "field": "capacity", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area",

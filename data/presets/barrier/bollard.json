@@ -1,41 +1,13 @@
 {
     "icon": "temaki-bollard",
     "fields": [
-        {
-            "type": "field",
-            "field": "access",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "bollard",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "height",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "width",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "material",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "colour",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "barrier",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "access", "visibleWhenEmpty": true},
+        {"type": "field", "field": "bollard", "visibleWhenEmpty": true},
+        {"type": "field", "field": "height", "visibleWhenEmpty": true},
+        {"type": "field", "field": "width", "visibleWhenEmpty": true},
+        {"type": "field", "field": "material", "visibleWhenEmpty": true},
+        {"type": "field", "field": "colour", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "barrier", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

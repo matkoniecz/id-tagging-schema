@@ -1,16 +1,8 @@
 {
     "icon": "iD-boundary",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "boundary",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "boundary", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "relation"

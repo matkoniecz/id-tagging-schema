@@ -1,31 +1,11 @@
 {
     "icon": "temaki-bulletin_board",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "advertising",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "support",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "advertising",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "direction",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "advertising", "visibleWhenEmpty": true},
+        {"type": "field", "field": "support", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "advertising", "visibleWhenEmpty": false},
+        {"type": "field", "field": "direction", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

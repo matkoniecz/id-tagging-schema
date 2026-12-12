@@ -1,21 +1,9 @@
 {
     "icon": "fas-school",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "building",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "building",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "polling_station",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "building", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "building", "visibleWhenEmpty": false},
+        {"type": "field", "field": "polling_station", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area"

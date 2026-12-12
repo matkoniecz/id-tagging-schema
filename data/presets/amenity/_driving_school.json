@@ -1,16 +1,8 @@
 {
     "icon": "temaki-car_pool",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "education/driving_school",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "education/driving_school",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "education/driving_school", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "education/driving_school", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

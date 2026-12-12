@@ -1,46 +1,14 @@
 {
     "icon": "temaki-railway_signals",
     "fields": [
-        {
-            "type": "field",
-            "field": "crossing",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/crossing/traffic_signal",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/crossing/markings",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/crossing/defaults",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "surface",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/crossing/traffic_signal_more",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/crossing/geometry_way_more",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "flashing_lights",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "crossing", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/crossing/traffic_signal", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/crossing/markings", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/crossing/defaults", "visibleWhenEmpty": true},
+        {"type": "field", "field": "surface", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/crossing/traffic_signal_more", "visibleWhenEmpty": false},
+        {"type": "inherit", "preset": "@templates/crossing/geometry_way_more", "visibleWhenEmpty": false},
+        {"type": "field", "field": "flashing_lights", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

@@ -1,26 +1,10 @@
 {
     "icon": "temaki-golf_cart",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "highway_cartpath",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "golf/path",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "maxspeed",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "highway_cartpath", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "golf/path", "visibleWhenEmpty": true},
+        {"type": "field", "field": "maxspeed", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "line"

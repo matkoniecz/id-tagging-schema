@@ -8,16 +8,8 @@
         "new location"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "tourism/information/board",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "tourism/information/board",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "tourism/information/board", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "tourism/information/board", "visibleWhenEmpty": false}
     ],
     "tags": {
         "tourism": "information",

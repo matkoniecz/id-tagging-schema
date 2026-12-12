@@ -1,121 +1,29 @@
 {
     "icon": "maki-school",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator/type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "grades",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "religion",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "denomination",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "website",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "building_area",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/contact",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/internet_access",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "capacity",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "charge_fee",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "fee",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "fhrs/id-GB",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "gnis/feature_id-US",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "ref/edubase-GB",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "internet_access",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "internet_access/ssid",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "level",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "pedagogy",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "polling_station",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "wheelchair",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator/type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "address", "visibleWhenEmpty": true},
+        {"type": "field", "field": "grades", "visibleWhenEmpty": true},
+        {"type": "field", "field": "religion", "visibleWhenEmpty": true},
+        {"type": "field", "field": "denomination", "visibleWhenEmpty": true},
+        {"type": "field", "field": "website", "visibleWhenEmpty": true},
+        {"type": "field", "field": "building_area", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/contact", "visibleWhenEmpty": false},
+        {"type": "inherit", "preset": "@templates/internet_access", "visibleWhenEmpty": false},
+        {"type": "field", "field": "capacity", "visibleWhenEmpty": false},
+        {"type": "field", "field": "charge_fee", "visibleWhenEmpty": false},
+        {"type": "field", "field": "fee", "visibleWhenEmpty": false},
+        {"type": "field", "field": "fhrs/id-GB", "visibleWhenEmpty": false},
+        {"type": "field", "field": "gnis/feature_id-US", "visibleWhenEmpty": false},
+        {"type": "field", "field": "ref/edubase-GB", "visibleWhenEmpty": false},
+        {"type": "field", "field": "internet_access", "visibleWhenEmpty": false},
+        {"type": "field", "field": "internet_access/ssid", "visibleWhenEmpty": false},
+        {"type": "field", "field": "level", "visibleWhenEmpty": false},
+        {"type": "field", "field": "pedagogy", "visibleWhenEmpty": false},
+        {"type": "field", "field": "polling_station", "visibleWhenEmpty": false},
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area",

@@ -1,21 +1,9 @@
 {
     "icon": "fas-swimmer",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "tourism/theme_park",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "sport",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "tourism/theme_park",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "tourism/theme_park", "visibleWhenEmpty": true},
+        {"type": "field", "field": "sport", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "tourism/theme_park", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area",

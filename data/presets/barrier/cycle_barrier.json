@@ -1,51 +1,15 @@
 {
     "icon": "temaki-cycle_barrier",
     "fields": [
-        {
-            "type": "field",
-            "field": "access",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "wheelchair",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "cycle_barrier",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "maxwidth/physical",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "opening",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "spacing",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "overlap",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "deflection",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "cycle_barrier/installation",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "access", "visibleWhenEmpty": true},
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": true},
+        {"type": "field", "field": "cycle_barrier", "visibleWhenEmpty": true},
+        {"type": "field", "field": "maxwidth/physical", "visibleWhenEmpty": true},
+        {"type": "field", "field": "opening", "visibleWhenEmpty": true},
+        {"type": "field", "field": "spacing", "visibleWhenEmpty": true},
+        {"type": "field", "field": "overlap", "visibleWhenEmpty": true},
+        {"type": "field", "field": "deflection", "visibleWhenEmpty": true},
+        {"type": "field", "field": "cycle_barrier/installation", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "vertex"

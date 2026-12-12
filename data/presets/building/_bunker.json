@@ -7,26 +7,10 @@
         "building": "bunker"
     },
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "military/bunker",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "building",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "military/bunker",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "inherit",
-            "preset": "building",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "military/bunker", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "building", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "military/bunker", "visibleWhenEmpty": false},
+        {"type": "inherit", "preset": "building", "visibleWhenEmpty": false}
     ],
     "matchScore": 0.5,
     "name": "Bunker",

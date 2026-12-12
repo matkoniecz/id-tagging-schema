@@ -1,11 +1,7 @@
 {
     "icon": "temaki-train",
     "fields": [
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "area"

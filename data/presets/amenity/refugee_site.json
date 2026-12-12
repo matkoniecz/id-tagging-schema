@@ -1,56 +1,16 @@
 {
     "icon": "temaki-tents",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator/type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "informal",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "start_date",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "capacity",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "population",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "population/date",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "source/population",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/internet_access",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator/type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "informal", "visibleWhenEmpty": true},
+        {"type": "field", "field": "start_date", "visibleWhenEmpty": true},
+        {"type": "field", "field": "capacity", "visibleWhenEmpty": true},
+        {"type": "field", "field": "population", "visibleWhenEmpty": true},
+        {"type": "field", "field": "population/date", "visibleWhenEmpty": true},
+        {"type": "field", "field": "source/population", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/internet_access", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

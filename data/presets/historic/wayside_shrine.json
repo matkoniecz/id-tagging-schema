@@ -1,36 +1,12 @@
 {
     "icon": "maki-landmark",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "religion",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "denomination",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "inscription",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "historic",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "religion", "visibleWhenEmpty": true},
+        {"type": "field", "field": "denomination", "visibleWhenEmpty": true},
+        {"type": "field", "field": "inscription", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "historic", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

@@ -1,20 +1,8 @@
 {
     "fields": [
-        {
-            "type": "field",
-            "field": "traffic_signals/arrow",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "traffic_signals/countdown",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "traffic_signals/minimap",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "traffic_signals/arrow", "visibleWhenEmpty": false},
+        {"type": "field", "field": "traffic_signals/countdown", "visibleWhenEmpty": false},
+        {"type": "field", "field": "traffic_signals/minimap", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

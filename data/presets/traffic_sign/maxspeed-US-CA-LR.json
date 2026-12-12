@@ -1,16 +1,8 @@
 {
     "icon": "maki-square-stroked",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "traffic_sign/maxspeed",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "traffic_sign/maxspeed",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "traffic_sign/maxspeed", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "traffic_sign/maxspeed", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

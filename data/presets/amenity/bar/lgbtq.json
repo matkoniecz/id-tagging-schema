@@ -12,16 +12,8 @@
         "lgbtq bar"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "amenity/bar",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/bar",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "amenity/bar", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/bar", "visibleWhenEmpty": false}
     ],
     "tags": {
         "amenity": "bar",

@@ -1,41 +1,13 @@
 {
     "icon": "temaki-tunnel",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "tunnel_combo",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "layer",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "width",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "length",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "height",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "gnis/feature_id-US",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "tunnel_combo", "visibleWhenEmpty": true},
+        {"type": "field", "field": "layer", "visibleWhenEmpty": true},
+        {"type": "field", "field": "width", "visibleWhenEmpty": true},
+        {"type": "field", "field": "length", "visibleWhenEmpty": true},
+        {"type": "field", "field": "height", "visibleWhenEmpty": true},
+        {"type": "field", "field": "gnis/feature_id-US", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area"

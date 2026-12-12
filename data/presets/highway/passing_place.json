@@ -4,11 +4,7 @@
         "vertex"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "highway",
-            "visibleWhenEmpty": true
-        }
+        {"type": "inherit", "preset": "highway", "visibleWhenEmpty": true}
     ],
     "tags": {
         "highway": "passing_place"

@@ -5,16 +5,8 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "leisure/fitness_station",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "leisure/fitness_station",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "leisure/fitness_station", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "leisure/fitness_station", "visibleWhenEmpty": false}
     ],
     "tags": {
         "leisure": "fitness_station",

@@ -1,16 +1,8 @@
 {
     "icon": "maki-home",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "building",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "building",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "building", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "building", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point"

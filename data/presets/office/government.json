@@ -1,26 +1,10 @@
 {
     "icon": "temaki-town_hall",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "government",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "office",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "office",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "government", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "office", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "office", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

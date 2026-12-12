@@ -1,16 +1,8 @@
 {
     "icon": "roentgen-advertising_column",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "advertising",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "advertising",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "advertising", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "advertising", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

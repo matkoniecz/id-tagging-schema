@@ -1,36 +1,12 @@
 {
     "icon": "temaki-snow_shoeing",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "piste/type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "piste/difficulty",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "piste/grooming_hike",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "oneway",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "lit",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "piste/type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "piste/difficulty", "visibleWhenEmpty": true},
+        {"type": "field", "field": "piste/grooming_hike", "visibleWhenEmpty": true},
+        {"type": "field", "field": "oneway", "visibleWhenEmpty": true},
+        {"type": "field", "field": "lit", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "line",

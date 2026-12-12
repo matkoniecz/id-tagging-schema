@@ -11,16 +11,8 @@
         "voice"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "healthcare",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "healthcare",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "healthcare", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "healthcare", "visibleWhenEmpty": false}
     ],
     "tags": {
         "healthcare": "speech_therapist"

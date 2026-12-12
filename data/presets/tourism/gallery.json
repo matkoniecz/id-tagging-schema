@@ -1,61 +1,17 @@
 {
     "icon": "maki-art-gallery",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "building_area_yes",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "opening_hours",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/internet_access",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/poi",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "changing_table",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "toilets",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "toilets/wheelchair",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "toilets/menstrual_products_poi",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "address", "visibleWhenEmpty": true},
+        {"type": "field", "field": "building_area_yes", "visibleWhenEmpty": true},
+        {"type": "field", "field": "opening_hours", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/internet_access", "visibleWhenEmpty": false},
+        {"type": "inherit", "preset": "@templates/poi", "visibleWhenEmpty": false},
+        {"type": "field", "field": "changing_table", "visibleWhenEmpty": false},
+        {"type": "field", "field": "toilets", "visibleWhenEmpty": false},
+        {"type": "field", "field": "toilets/wheelchair", "visibleWhenEmpty": false},
+        {"type": "field", "field": "toilets/menstrual_products_poi", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

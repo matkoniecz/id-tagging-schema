@@ -1,96 +1,24 @@
 {
     "icon": "temaki-railway_track_partial",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "opening_date",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "check_date",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "note",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "structure",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "tunnel/name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "gauge",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "electrified",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "bridge/name",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "bridge/ref",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "covered_no",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "frequency_electrified",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "highspeed",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "incline",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "maxspeed",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "service_rail",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "usage_rail",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "voltage_electrified",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "opening_date", "visibleWhenEmpty": true},
+        {"type": "field", "field": "check_date", "visibleWhenEmpty": true},
+        {"type": "field", "field": "note", "visibleWhenEmpty": true},
+        {"type": "field", "field": "structure", "visibleWhenEmpty": true},
+        {"type": "field", "field": "tunnel/name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "gauge", "visibleWhenEmpty": true},
+        {"type": "field", "field": "electrified", "visibleWhenEmpty": true},
+        {"type": "field", "field": "bridge/name", "visibleWhenEmpty": false},
+        {"type": "field", "field": "bridge/ref", "visibleWhenEmpty": false},
+        {"type": "field", "field": "covered_no", "visibleWhenEmpty": false},
+        {"type": "field", "field": "frequency_electrified", "visibleWhenEmpty": false},
+        {"type": "field", "field": "highspeed", "visibleWhenEmpty": false},
+        {"type": "field", "field": "incline", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxspeed", "visibleWhenEmpty": false},
+        {"type": "field", "field": "service_rail", "visibleWhenEmpty": false},
+        {"type": "field", "field": "usage_rail", "visibleWhenEmpty": false},
+        {"type": "field", "field": "voltage_electrified", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

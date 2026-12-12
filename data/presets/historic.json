@@ -1,21 +1,9 @@
 {
     "icon": "temaki-ruins",
     "fields": [
-        {
-            "type": "field",
-            "field": "historic",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "inscription",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "gnis/feature_id-US",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "historic", "visibleWhenEmpty": true},
+        {"type": "field", "field": "inscription", "visibleWhenEmpty": true},
+        {"type": "field", "field": "gnis/feature_id-US", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

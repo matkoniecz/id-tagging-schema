@@ -1,15 +1,7 @@
 {
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "admin_level",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "admin_level", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "line"

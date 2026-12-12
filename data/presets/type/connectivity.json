@@ -1,11 +1,7 @@
 {
     "icon": "iD-relation",
     "fields": [
-        {
-            "type": "field",
-            "field": "connectivity",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "connectivity", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "relation"

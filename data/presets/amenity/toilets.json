@@ -1,91 +1,23 @@
 {
     "icon": "maki-toilet",
     "fields": [
-        {
-            "type": "field",
-            "field": "toilets/disposal",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "gender",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "changing_table",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "wheelchair",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "building_area_yes",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "charge_fee",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "fee",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "level",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "opening_hours",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "payment_multi_fee",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "portable",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "toilets/handwashing",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "toilets/hands_drying",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "toilets/menstrual_products",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "toilets/position",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "toilets/disposal", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": true},
+        {"type": "field", "field": "gender", "visibleWhenEmpty": true},
+        {"type": "field", "field": "changing_table", "visibleWhenEmpty": true},
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": true},
+        {"type": "field", "field": "building_area_yes", "visibleWhenEmpty": true},
+        {"type": "field", "field": "charge_fee", "visibleWhenEmpty": false},
+        {"type": "field", "field": "fee", "visibleWhenEmpty": false},
+        {"type": "field", "field": "level", "visibleWhenEmpty": false},
+        {"type": "field", "field": "opening_hours", "visibleWhenEmpty": false},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": false},
+        {"type": "field", "field": "payment_multi_fee", "visibleWhenEmpty": false},
+        {"type": "field", "field": "portable", "visibleWhenEmpty": false},
+        {"type": "field", "field": "toilets/handwashing", "visibleWhenEmpty": false},
+        {"type": "field", "field": "toilets/hands_drying", "visibleWhenEmpty": false},
+        {"type": "field", "field": "toilets/menstrual_products", "visibleWhenEmpty": false},
+        {"type": "field", "field": "toilets/position", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

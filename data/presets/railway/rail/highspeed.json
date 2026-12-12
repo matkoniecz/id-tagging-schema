@@ -4,16 +4,8 @@
         "line"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "railway/rail",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "railway/rail",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "railway/rail", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "railway/rail", "visibleWhenEmpty": false}
     ],
     "tags": {
         "railway": "rail",

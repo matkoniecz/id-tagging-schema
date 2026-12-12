@@ -1,21 +1,9 @@
 {
     "icon": "fas-toilet",
     "fields": [
-        {
-            "type": "field",
-            "field": "toilets/disposal",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/toilets",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/toilets",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "toilets/disposal", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/toilets", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/toilets", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

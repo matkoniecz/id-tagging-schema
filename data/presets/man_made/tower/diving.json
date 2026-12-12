@@ -5,21 +5,9 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "man_made/tower",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "tower/platforms",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "man_made/tower",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "man_made/tower", "visibleWhenEmpty": true},
+        {"type": "field", "field": "tower/platforms", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "man_made/tower", "visibleWhenEmpty": false}
     ],
     "tags": {
         "man_made": "tower",

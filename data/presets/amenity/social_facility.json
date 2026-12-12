@@ -1,61 +1,17 @@
 {
     "icon": "temaki-social_facility",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator/type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "social_facility",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "social_facility_for",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/internet_access",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/poi",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "baby_feeding",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "fhrs/id-GB",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "building_area",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator/type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "address", "visibleWhenEmpty": true},
+        {"type": "field", "field": "social_facility", "visibleWhenEmpty": true},
+        {"type": "field", "field": "social_facility_for", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/internet_access", "visibleWhenEmpty": false},
+        {"type": "inherit", "preset": "@templates/poi", "visibleWhenEmpty": false},
+        {"type": "field", "field": "baby_feeding", "visibleWhenEmpty": false},
+        {"type": "field", "field": "fhrs/id-GB", "visibleWhenEmpty": false},
+        {"type": "field", "field": "building_area", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

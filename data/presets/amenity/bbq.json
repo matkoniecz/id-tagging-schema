@@ -1,26 +1,10 @@
 {
     "icon": "maki-bbq",
     "fields": [
-        {
-            "type": "field",
-            "field": "covered",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "fuel",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "lit",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "covered", "visibleWhenEmpty": true},
+        {"type": "field", "field": "fuel", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": true},
+        {"type": "field", "field": "lit", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

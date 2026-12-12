@@ -8,16 +8,8 @@
         "dim sum"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "amenity/fast_food",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/fast_food",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "amenity/fast_food", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/fast_food", "visibleWhenEmpty": false}
     ],
     "tags": {
         "amenity": "fast_food",

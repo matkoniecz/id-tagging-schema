@@ -1,11 +1,7 @@
 {
     "icon": "maki-harbor",
     "fields": [
-        {
-            "type": "field",
-            "field": "seamark/type",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "seamark/type", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "point",

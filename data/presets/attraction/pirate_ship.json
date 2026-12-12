@@ -1,26 +1,10 @@
 {
     "icon": "maki-danger",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "attraction",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "attraction",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "max_age",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "min_age",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "attraction", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "attraction", "visibleWhenEmpty": false},
+        {"type": "field", "field": "max_age", "visibleWhenEmpty": false},
+        {"type": "field", "field": "min_age", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point"

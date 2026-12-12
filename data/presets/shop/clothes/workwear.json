@@ -5,16 +5,8 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "shop/clothes",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "shop/clothes",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "shop/clothes", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "shop/clothes", "visibleWhenEmpty": false}
     ],
     "tags": {
         "shop": "clothes",

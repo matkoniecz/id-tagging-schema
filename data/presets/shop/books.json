@@ -1,36 +1,12 @@
 {
     "icon": "fas-book",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "shop",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "books",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "internet_access",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "shop",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "internet_access/fee",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "internet_access/ssid",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "shop", "visibleWhenEmpty": true},
+        {"type": "field", "field": "books", "visibleWhenEmpty": true},
+        {"type": "field", "field": "internet_access", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "shop", "visibleWhenEmpty": false},
+        {"type": "field", "field": "internet_access/fee", "visibleWhenEmpty": false},
+        {"type": "field", "field": "internet_access/ssid", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

@@ -1,26 +1,10 @@
 {
     "icon": "maki-water",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "natural/water",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "salt",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "tidal",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "natural/water",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "natural/water", "visibleWhenEmpty": true},
+        {"type": "field", "field": "salt", "visibleWhenEmpty": true},
+        {"type": "field", "field": "tidal", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "natural/water", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area"

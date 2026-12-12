@@ -1,96 +1,24 @@
 {
     "icon": "maki-bar",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "building_area_yes",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "opening_hours",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "min_age",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "brewery",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/internet_access",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/poi",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "air_conditioning",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "food",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "indoor_seating",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "microbrewery",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "outdoor_seating",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "self_service",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "smoking",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "fhrs/id-GB",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "sport/sport_pub",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "address", "visibleWhenEmpty": true},
+        {"type": "field", "field": "building_area_yes", "visibleWhenEmpty": true},
+        {"type": "field", "field": "opening_hours", "visibleWhenEmpty": true},
+        {"type": "field", "field": "min_age", "visibleWhenEmpty": true},
+        {"type": "field", "field": "brewery", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/internet_access", "visibleWhenEmpty": false},
+        {"type": "inherit", "preset": "@templates/poi", "visibleWhenEmpty": false},
+        {"type": "field", "field": "air_conditioning", "visibleWhenEmpty": false},
+        {"type": "field", "field": "food", "visibleWhenEmpty": false},
+        {"type": "field", "field": "indoor_seating", "visibleWhenEmpty": false},
+        {"type": "field", "field": "microbrewery", "visibleWhenEmpty": false},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": false},
+        {"type": "field", "field": "outdoor_seating", "visibleWhenEmpty": false},
+        {"type": "field", "field": "self_service", "visibleWhenEmpty": false},
+        {"type": "field", "field": "smoking", "visibleWhenEmpty": false},
+        {"type": "field", "field": "fhrs/id-GB", "visibleWhenEmpty": false},
+        {"type": "field", "field": "sport/sport_pub", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

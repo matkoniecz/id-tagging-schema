@@ -2,16 +2,8 @@
     "name": "Secondary Link",
     "icon": "iD-highway-secondary-link",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "highway/primary_link",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "highway/primary_link",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "highway/primary_link", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "highway/primary_link", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

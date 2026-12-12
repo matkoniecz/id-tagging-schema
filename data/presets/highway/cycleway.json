@@ -1,101 +1,25 @@
 {
     "icon": "fas-biking",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "oneway",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "surface",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "smoothness",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "width",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "structure",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "tunnel/name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "incline",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "bridge/name",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "bridge/ref",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "covered_no",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "dog",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "lit",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "maxspeed",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "maxweight_bridge",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "not/name",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "stroller",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "wheelchair",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "oneway", "visibleWhenEmpty": true},
+        {"type": "field", "field": "surface", "visibleWhenEmpty": true},
+        {"type": "field", "field": "smoothness", "visibleWhenEmpty": true},
+        {"type": "field", "field": "width", "visibleWhenEmpty": true},
+        {"type": "field", "field": "structure", "visibleWhenEmpty": true},
+        {"type": "field", "field": "tunnel/name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access", "visibleWhenEmpty": true},
+        {"type": "field", "field": "incline", "visibleWhenEmpty": true},
+        {"type": "field", "field": "bridge/name", "visibleWhenEmpty": false},
+        {"type": "field", "field": "bridge/ref", "visibleWhenEmpty": false},
+        {"type": "field", "field": "covered_no", "visibleWhenEmpty": false},
+        {"type": "field", "field": "dog", "visibleWhenEmpty": false},
+        {"type": "field", "field": "lit", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxspeed", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxweight_bridge", "visibleWhenEmpty": false},
+        {"type": "field", "field": "not/name", "visibleWhenEmpty": false},
+        {"type": "field", "field": "stroller", "visibleWhenEmpty": false},
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

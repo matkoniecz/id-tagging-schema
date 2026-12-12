@@ -9,21 +9,9 @@
         "sweet"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "craft",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "craft",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "fhrs/id-GB",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "craft", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "craft", "visibleWhenEmpty": false},
+        {"type": "field", "field": "fhrs/id-GB", "visibleWhenEmpty": false}
     ],
     "tags": {
         "craft": "confectionery"

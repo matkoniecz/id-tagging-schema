@@ -1,26 +1,10 @@
 {
     "icon": "temaki-storage_fermenter",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "craft",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "product",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "craft",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "min_age",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "craft", "visibleWhenEmpty": true},
+        {"type": "field", "field": "product", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "craft", "visibleWhenEmpty": false},
+        {"type": "field", "field": "min_age", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

@@ -1,21 +1,9 @@
 {
     "icon": "maki-basketball",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "leisure/pitch",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "hoops",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "leisure/pitch",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "leisure/pitch", "visibleWhenEmpty": true},
+        {"type": "field", "field": "hoops", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "leisure/pitch", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area",

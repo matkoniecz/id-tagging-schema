@@ -1,16 +1,8 @@
 {
     "icon": "maki-school",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "education/school",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "education/school",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "education/school", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "education/school", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area",

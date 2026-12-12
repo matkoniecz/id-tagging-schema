@@ -5,16 +5,8 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "amenity/cafe",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/cafe",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "amenity/cafe", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/cafe", "visibleWhenEmpty": false}
     ],
     "tags": {
         "amenity": "cafe",

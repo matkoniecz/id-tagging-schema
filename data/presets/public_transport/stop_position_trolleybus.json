@@ -1,16 +1,8 @@
 {
     "icon": "temaki-trolleybus",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "public_transport/stop_position",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "public_transport/stop_position",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "public_transport/stop_position", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "public_transport/stop_position", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "vertex"

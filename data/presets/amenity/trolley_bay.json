@@ -1,46 +1,14 @@
 {
     "icon": "fas-shopping-cart",
     "fields": [
-        {
-            "type": "field",
-            "field": "deposit/trolley",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "payment_multi_fee",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "brand",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "covered",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "fee",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "indoor",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "opening_hours",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "deposit/trolley", "visibleWhenEmpty": true},
+        {"type": "field", "field": "payment_multi_fee", "visibleWhenEmpty": true},
+        {"type": "field", "field": "brand", "visibleWhenEmpty": false},
+        {"type": "field", "field": "covered", "visibleWhenEmpty": false},
+        {"type": "field", "field": "fee", "visibleWhenEmpty": false},
+        {"type": "field", "field": "indoor", "visibleWhenEmpty": false},
+        {"type": "field", "field": "opening_hours", "visibleWhenEmpty": false},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

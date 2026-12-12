@@ -1,11 +1,7 @@
 {
     "icon": "temaki-rail_profile",
     "fields": [
-        {
-            "type": "field",
-            "field": "disused/railway",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "disused/railway", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "point",

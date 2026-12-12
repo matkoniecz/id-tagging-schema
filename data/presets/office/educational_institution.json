@@ -5,16 +5,8 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "office",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "office",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "office", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "office", "visibleWhenEmpty": false}
     ],
     "tags": {
         "office": "educational_institution"

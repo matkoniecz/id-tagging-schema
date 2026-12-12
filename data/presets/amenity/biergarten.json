@@ -1,51 +1,15 @@
 {
     "icon": "fas-beer",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "opening_hours",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "outdoor_seating",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "brewery",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/bar",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "cuisine",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "self_service",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "website/menu",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "address", "visibleWhenEmpty": true},
+        {"type": "field", "field": "opening_hours", "visibleWhenEmpty": true},
+        {"type": "field", "field": "outdoor_seating", "visibleWhenEmpty": true},
+        {"type": "field", "field": "brewery", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/bar", "visibleWhenEmpty": false},
+        {"type": "field", "field": "cuisine", "visibleWhenEmpty": false},
+        {"type": "field", "field": "self_service", "visibleWhenEmpty": false},
+        {"type": "field", "field": "website/menu", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

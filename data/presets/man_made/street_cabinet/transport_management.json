@@ -5,16 +5,8 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "man_made/street_cabinet",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "man_made/street_cabinet",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "man_made/street_cabinet", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "man_made/street_cabinet", "visibleWhenEmpty": false}
     ],
     "terms": [
         "public transport automation"

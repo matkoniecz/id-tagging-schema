@@ -1,46 +1,14 @@
 {
     "icon": "temaki-bus_guided",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "oneway",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "structure",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "bridge/ref",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "covered_no",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "trolley_wire",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "width",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "oneway", "visibleWhenEmpty": true},
+        {"type": "field", "field": "structure", "visibleWhenEmpty": true},
+        {"type": "field", "field": "bridge/ref", "visibleWhenEmpty": false},
+        {"type": "field", "field": "covered_no", "visibleWhenEmpty": false},
+        {"type": "field", "field": "trolley_wire", "visibleWhenEmpty": false},
+        {"type": "field", "field": "width", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

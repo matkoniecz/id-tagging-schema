@@ -1,21 +1,9 @@
 {
     "icon": "temaki-storage_tank",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "man_made",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "material",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "man_made", "visibleWhenEmpty": true},
+        {"type": "field", "field": "material", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

@@ -1,21 +1,9 @@
 {
     "icon": "fas-directions",
     "fields": [
-        {
-            "type": "field",
-            "field": "traffic_sign",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "traffic_sign/direction",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "direction_point",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "traffic_sign", "visibleWhenEmpty": true},
+        {"type": "field", "field": "traffic_sign/direction", "visibleWhenEmpty": true},
+        {"type": "field", "field": "direction_point", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "point",

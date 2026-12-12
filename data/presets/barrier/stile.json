@@ -1,26 +1,10 @@
 {
     "icon": "temaki-stile_squeezer",
     "fields": [
-        {
-            "type": "field",
-            "field": "stile",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "material",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "inherit",
-            "preset": "barrier",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "stile", "visibleWhenEmpty": true},
+        {"type": "field", "field": "material", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access", "visibleWhenEmpty": false},
+        {"type": "inherit", "preset": "barrier", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "vertex"

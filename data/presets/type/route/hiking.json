@@ -1,76 +1,20 @@
 {
     "icon": "fas-hiking",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "ref_route",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "network_foot",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "network/type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "from",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "to",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "via",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "ascent",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "cai_scale-IT",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "colour",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "descent",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "distance",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "roundtrip",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "ref_route", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "network_foot", "visibleWhenEmpty": true},
+        {"type": "field", "field": "network/type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "from", "visibleWhenEmpty": true},
+        {"type": "field", "field": "to", "visibleWhenEmpty": true},
+        {"type": "field", "field": "via", "visibleWhenEmpty": true},
+        {"type": "field", "field": "ascent", "visibleWhenEmpty": false},
+        {"type": "field", "field": "cai_scale-IT", "visibleWhenEmpty": false},
+        {"type": "field", "field": "colour", "visibleWhenEmpty": false},
+        {"type": "field", "field": "descent", "visibleWhenEmpty": false},
+        {"type": "field", "field": "distance", "visibleWhenEmpty": false},
+        {"type": "field", "field": "roundtrip", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "relation"

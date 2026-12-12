@@ -1,36 +1,12 @@
 {
     "icon": "fas-map",
     "fields": [
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "map_type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "map_size",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "direction",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "activity",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "tourism/information",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "map_type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "map_size", "visibleWhenEmpty": true},
+        {"type": "field", "field": "direction", "visibleWhenEmpty": true},
+        {"type": "field", "field": "activity", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "tourism/information", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

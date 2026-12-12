@@ -1,10 +1,6 @@
 {
     "fields": [
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "address", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "point",

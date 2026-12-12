@@ -1,41 +1,13 @@
 {
     "icon": "temaki-buoy",
     "fields": [
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "seamark/buoy_lateral/colour",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "seamark/buoy_lateral/category",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "seamark/buoy_lateral/shape",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "seamark/buoy_lateral/system",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "seamark/type",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "ref", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "seamark/buoy_lateral/colour", "visibleWhenEmpty": true},
+        {"type": "field", "field": "seamark/buoy_lateral/category", "visibleWhenEmpty": true},
+        {"type": "field", "field": "seamark/buoy_lateral/shape", "visibleWhenEmpty": true},
+        {"type": "field", "field": "seamark/buoy_lateral/system", "visibleWhenEmpty": true},
+        {"type": "field", "field": "seamark/type", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "point",

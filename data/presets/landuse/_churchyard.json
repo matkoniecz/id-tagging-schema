@@ -1,16 +1,8 @@
 {
     "icon": "maki-religious-christian",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "landuse/religious",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "landuse/religious",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "landuse/religious", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "landuse/religious", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area"

@@ -1,21 +1,9 @@
 {
     "icon": "temaki-bicycle_shed",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "amenity/bicycle_parking",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "building_area_yes",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/bicycle_parking",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "amenity/bicycle_parking", "visibleWhenEmpty": true},
+        {"type": "field", "field": "building_area_yes", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/bicycle_parking", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

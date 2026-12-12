@@ -5,46 +5,14 @@
         "vertex"
     ],
     "fields": [
-        {
-            "type": "field",
-            "field": "surveillance",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "surveillance/type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "camera/type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "camera/mount",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "camera/direction",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "surveillance/zone",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "contact/webcam",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "manufacturer",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "surveillance", "visibleWhenEmpty": true},
+        {"type": "field", "field": "surveillance/type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "camera/type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "camera/mount", "visibleWhenEmpty": true},
+        {"type": "field", "field": "camera/direction", "visibleWhenEmpty": true},
+        {"type": "field", "field": "surveillance/zone", "visibleWhenEmpty": true},
+        {"type": "field", "field": "contact/webcam", "visibleWhenEmpty": true},
+        {"type": "field", "field": "manufacturer", "visibleWhenEmpty": false}
     ],
     "terms": [
         "alpr",

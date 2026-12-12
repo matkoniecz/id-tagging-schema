@@ -1,16 +1,8 @@
 {
     "icon": "temaki-board_bus",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "public_transport/platform",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "public_transport/platform",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "public_transport/platform", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "public_transport/platform", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line",

@@ -1,81 +1,21 @@
 {
     "icon": "temaki-striped_zone",
     "fields": [
-        {
-            "type": "field",
-            "field": "access_aisle",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "width",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "surface",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "tactile_paving",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "wheelchair",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "covered_no",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "dog",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "incline",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "lit",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "maxweight_bridge",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "smoothness",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "stroller",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "structure",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "access_aisle", "visibleWhenEmpty": true},
+        {"type": "field", "field": "width", "visibleWhenEmpty": true},
+        {"type": "field", "field": "surface", "visibleWhenEmpty": true},
+        {"type": "field", "field": "tactile_paving", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access", "visibleWhenEmpty": true},
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": true},
+        {"type": "field", "field": "covered_no", "visibleWhenEmpty": false},
+        {"type": "field", "field": "dog", "visibleWhenEmpty": false},
+        {"type": "field", "field": "incline", "visibleWhenEmpty": false},
+        {"type": "field", "field": "lit", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxweight_bridge", "visibleWhenEmpty": false},
+        {"type": "field", "field": "ref", "visibleWhenEmpty": false},
+        {"type": "field", "field": "smoothness", "visibleWhenEmpty": false},
+        {"type": "field", "field": "stroller", "visibleWhenEmpty": false},
+        {"type": "field", "field": "structure", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

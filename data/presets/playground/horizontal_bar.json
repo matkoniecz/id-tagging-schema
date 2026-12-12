@@ -11,16 +11,8 @@
         "pull-up bar"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "playground",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "playground",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "playground", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "playground", "visibleWhenEmpty": false}
     ],
     "tags": {
         "playground": "horizontal_bar"

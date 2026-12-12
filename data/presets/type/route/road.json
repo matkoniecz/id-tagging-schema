@@ -1,61 +1,17 @@
 {
     "icon": "iD-highway-unclassified",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "ref_route",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "network_road",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "direction_cardinal-US-CA-NZ",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "from",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "to",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "via",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "colour",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "distance",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "roundtrip",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "ref_route", "visibleWhenEmpty": true},
+        {"type": "field", "field": "network_road", "visibleWhenEmpty": true},
+        {"type": "field", "field": "direction_cardinal-US-CA-NZ", "visibleWhenEmpty": true},
+        {"type": "field", "field": "from", "visibleWhenEmpty": true},
+        {"type": "field", "field": "to", "visibleWhenEmpty": true},
+        {"type": "field", "field": "via", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": false},
+        {"type": "field", "field": "colour", "visibleWhenEmpty": false},
+        {"type": "field", "field": "distance", "visibleWhenEmpty": false},
+        {"type": "field", "field": "roundtrip", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "relation"

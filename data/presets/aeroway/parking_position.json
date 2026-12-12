@@ -1,11 +1,7 @@
 {
     "icon": "temaki-plane_taxiing",
     "fields": [
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "ref", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "vertex",

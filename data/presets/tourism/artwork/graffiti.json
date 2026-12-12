@@ -1,21 +1,9 @@
 {
     "icon": "roentgen-spray_can_spraying",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "artist",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "tourism/artwork",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "artist", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "tourism/artwork", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

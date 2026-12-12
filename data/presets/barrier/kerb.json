@@ -1,31 +1,11 @@
 {
     "icon": "temaki-kerb-unspecified",
     "fields": [
-        {
-            "type": "field",
-            "field": "kerb/kerb_barrier",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "tactile_paving",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "wheelchair",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "two_sided",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "material",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "kerb/kerb_barrier", "visibleWhenEmpty": true},
+        {"type": "field", "field": "tactile_paving", "visibleWhenEmpty": true},
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": true},
+        {"type": "field", "field": "two_sided", "visibleWhenEmpty": true},
+        {"type": "field", "field": "material", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "vertex",

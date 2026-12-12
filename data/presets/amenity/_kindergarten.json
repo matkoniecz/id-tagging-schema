@@ -1,16 +1,8 @@
 {
     "icon": "fas-children",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "education/kindergarten",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "education/kindergarten",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "education/kindergarten", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "education/kindergarten", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area",

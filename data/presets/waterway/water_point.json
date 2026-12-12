@@ -1,16 +1,8 @@
 {
     "icon": "maki-drinking-water",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "amenity/water_point",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/water_point",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "amenity/water_point", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/water_point", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

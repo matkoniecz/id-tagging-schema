@@ -9,16 +9,8 @@
         "pre-school"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "building",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "building",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "building", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "building", "visibleWhenEmpty": false}
     ],
     "tags": {
         "building": "kindergarten"

@@ -1,16 +1,8 @@
 {
     "icon": "maki-pitch",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "leisure",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "leisure", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "point",

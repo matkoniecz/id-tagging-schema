@@ -1,31 +1,11 @@
 {
     "icon": "temaki-catering",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "cuisine",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "craft",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "craft",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "fhrs/id-GB",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "cuisine", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "craft", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "craft", "visibleWhenEmpty": false},
+        {"type": "field", "field": "fhrs/id-GB", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

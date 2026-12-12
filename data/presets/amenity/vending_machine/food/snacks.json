@@ -13,16 +13,8 @@
         "pretzel"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "amenity/vending_machine/food",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "amenity/vending_machine/food",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "amenity/vending_machine/food", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "amenity/vending_machine/food", "visibleWhenEmpty": false}
     ],
     "tags": {
         "amenity": "vending_machine",

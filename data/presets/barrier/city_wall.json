@@ -1,26 +1,10 @@
 {
     "icon": "pinhead-stone_wall_with_battlement",
     "fields": [
-        {
-            "type": "field",
-            "field": "height",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "material",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "barrier",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "two_sided",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "height", "visibleWhenEmpty": true},
+        {"type": "field", "field": "material", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "barrier", "visibleWhenEmpty": false},
+        {"type": "field", "field": "two_sided", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line",

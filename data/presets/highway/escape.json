@@ -1,11 +1,7 @@
 {
     "icon": "fas-truck-fast",
     "fields": [
-        {
-            "type": "field",
-            "field": "surface",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "surface", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "line"

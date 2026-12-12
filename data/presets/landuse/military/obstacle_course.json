@@ -5,16 +5,8 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "landuse/military",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "landuse/military",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "landuse/military", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "landuse/military", "visibleWhenEmpty": false}
     ],
     "tags": {
         "military": "obstacle_course"

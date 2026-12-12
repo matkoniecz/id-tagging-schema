@@ -1,26 +1,10 @@
 {
     "icon": "iD-relation",
     "fields": [
-        {
-            "type": "field",
-            "field": "destination",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "destination/ref",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "destination/symbol",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "distance",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "destination", "visibleWhenEmpty": true},
+        {"type": "field", "field": "destination/ref", "visibleWhenEmpty": true},
+        {"type": "field", "field": "destination/symbol", "visibleWhenEmpty": true},
+        {"type": "field", "field": "distance", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "relation"

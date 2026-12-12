@@ -1,46 +1,14 @@
 {
     "icon": "pinhead-shipwreck_in_water",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "seamark/wreck/category",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "historic/wreck/date_sunk",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "historic/wreck/visible_at_low_tide",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "historic/wreck/visible_at_high_tide",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "historic",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "seamark/type",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": true},
+        {"type": "field", "field": "seamark/wreck/category", "visibleWhenEmpty": true},
+        {"type": "field", "field": "historic/wreck/date_sunk", "visibleWhenEmpty": true},
+        {"type": "field", "field": "historic/wreck/visible_at_low_tide", "visibleWhenEmpty": true},
+        {"type": "field", "field": "historic/wreck/visible_at_high_tide", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "historic", "visibleWhenEmpty": false},
+        {"type": "field", "field": "seamark/type", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

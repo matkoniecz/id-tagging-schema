@@ -1,16 +1,8 @@
 {
     "icon": "fas-warehouse",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "building/garages",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "building/garages",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "building/garages", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "building/garages", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area"

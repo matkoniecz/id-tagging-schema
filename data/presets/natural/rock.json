@@ -1,16 +1,8 @@
 {
     "icon": "temaki-boulder2",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "natural",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "natural", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

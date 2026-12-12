@@ -1,86 +1,22 @@
 {
     "icon": "temaki-light_rail",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "structure",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "tunnel/name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "gauge",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "electrified",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "service_rail",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "usage_rail",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "railway/track_ref",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "bridge/name",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "bridge/ref",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "covered_no",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "frequency_electrified",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "incline",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "maxspeed",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "voltage_electrified",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "structure", "visibleWhenEmpty": true},
+        {"type": "field", "field": "tunnel/name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "gauge", "visibleWhenEmpty": true},
+        {"type": "field", "field": "electrified", "visibleWhenEmpty": true},
+        {"type": "field", "field": "service_rail", "visibleWhenEmpty": true},
+        {"type": "field", "field": "usage_rail", "visibleWhenEmpty": true},
+        {"type": "field", "field": "railway/track_ref", "visibleWhenEmpty": true},
+        {"type": "field", "field": "bridge/name", "visibleWhenEmpty": false},
+        {"type": "field", "field": "bridge/ref", "visibleWhenEmpty": false},
+        {"type": "field", "field": "covered_no", "visibleWhenEmpty": false},
+        {"type": "field", "field": "frequency_electrified", "visibleWhenEmpty": false},
+        {"type": "field", "field": "incline", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxspeed", "visibleWhenEmpty": false},
+        {"type": "field", "field": "voltage_electrified", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

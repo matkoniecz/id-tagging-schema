@@ -1,21 +1,9 @@
 {
     "icon": "temaki-milestone",
     "fields": [
-        {
-            "type": "field",
-            "field": "distance",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "direction_vertex",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "seamark/type",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "distance", "visibleWhenEmpty": true},
+        {"type": "field", "field": "direction_vertex", "visibleWhenEmpty": true},
+        {"type": "field", "field": "seamark/type", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

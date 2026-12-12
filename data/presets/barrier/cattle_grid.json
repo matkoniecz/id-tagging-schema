@@ -4,16 +4,8 @@
         "vertex"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "barrier",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "barrier",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "barrier", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "barrier", "visibleWhenEmpty": false}
     ],
     "tags": {
         "barrier": "cattle_grid"

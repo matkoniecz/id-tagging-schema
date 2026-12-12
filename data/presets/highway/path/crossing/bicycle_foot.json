@@ -2,16 +2,8 @@
     "locationSetCrossReference": "{presets/highway/path/bicycle_foot}",
     "icon": "temaki-ped_cyclist_crosswalk",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "highway/cycleway/crossing/bicycle_foot",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "highway/path/crossing",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "highway/cycleway/crossing/bicycle_foot", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "highway/path/crossing", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

@@ -1,16 +1,8 @@
 {
     "icon": "maki-bicycle",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "type/route/bicycle",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "type/route/bicycle",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "type/route/bicycle", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "type/route/bicycle", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "relation"

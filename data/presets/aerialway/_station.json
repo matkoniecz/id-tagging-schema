@@ -1,46 +1,14 @@
 {
     "icon": "temaki-gondola_lift",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "network",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "building_area",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "public_transport/station",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "aerialway/access",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "aerialway/summer/access",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "network", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "address", "visibleWhenEmpty": true},
+        {"type": "field", "field": "building_area", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "public_transport/station", "visibleWhenEmpty": false},
+        {"type": "field", "field": "aerialway/access", "visibleWhenEmpty": false},
+        {"type": "field", "field": "aerialway/summer/access", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

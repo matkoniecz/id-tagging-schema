@@ -4,136 +4,32 @@
         "line"
     ],
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "duration",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "toll",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "from",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "to",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "charge_toll",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "distance",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "dog",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "email",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "interval",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "maxheight",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "maxweight",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "maxweightrating",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "maxwidth",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "network",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "oneway",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "opening_hours",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "phone",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "ref_route",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "reservation",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "roundtrip",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "via",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "vhf",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "wheelchair",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "duration", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access", "visibleWhenEmpty": true},
+        {"type": "field", "field": "toll", "visibleWhenEmpty": true},
+        {"type": "field", "field": "from", "visibleWhenEmpty": true},
+        {"type": "field", "field": "to", "visibleWhenEmpty": true},
+        {"type": "field", "field": "charge_toll", "visibleWhenEmpty": false},
+        {"type": "field", "field": "distance", "visibleWhenEmpty": false},
+        {"type": "field", "field": "dog", "visibleWhenEmpty": false},
+        {"type": "field", "field": "email", "visibleWhenEmpty": false},
+        {"type": "field", "field": "interval", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxheight", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxweight", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxweightrating", "visibleWhenEmpty": false},
+        {"type": "field", "field": "maxwidth", "visibleWhenEmpty": false},
+        {"type": "field", "field": "network", "visibleWhenEmpty": false},
+        {"type": "field", "field": "oneway", "visibleWhenEmpty": false},
+        {"type": "field", "field": "opening_hours", "visibleWhenEmpty": false},
+        {"type": "field", "field": "phone", "visibleWhenEmpty": false},
+        {"type": "field", "field": "ref_route", "visibleWhenEmpty": false},
+        {"type": "field", "field": "reservation", "visibleWhenEmpty": false},
+        {"type": "field", "field": "roundtrip", "visibleWhenEmpty": false},
+        {"type": "field", "field": "via", "visibleWhenEmpty": false},
+        {"type": "field", "field": "vhf", "visibleWhenEmpty": false},
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": false}
     ],
     "tags": {
         "route": "ferry"

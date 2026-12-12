@@ -1,16 +1,8 @@
 {
     "icon": "iD-pipeline-line",
     "fields": [
-        {
-            "type": "field",
-            "field": "pipeline",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "pipeline", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "point",

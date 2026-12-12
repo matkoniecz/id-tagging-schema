@@ -6,26 +6,10 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "playground",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "playground",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "length",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "width",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "playground", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "playground", "visibleWhenEmpty": false},
+        {"type": "field", "field": "length", "visibleWhenEmpty": false},
+        {"type": "field", "field": "width", "visibleWhenEmpty": false}
     ],
     "tags": {
         "playground": "bridge"

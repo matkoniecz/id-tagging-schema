@@ -1,16 +1,8 @@
 {
     "icon": "temaki-cable",
     "fields": [
-        {
-            "type": "field",
-            "field": "telecom",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "telecom", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "point",

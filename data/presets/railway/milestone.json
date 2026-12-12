@@ -5,21 +5,9 @@
         "vertex"
     ],
     "fields": [
-        {
-            "type": "field",
-            "field": "railway/position",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "direction_vertex",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "railway/position", "visibleWhenEmpty": true},
+        {"type": "field", "field": "direction_vertex", "visibleWhenEmpty": true},
+        {"type": "field", "field": "ref", "visibleWhenEmpty": false}
     ],
     "tags": {
         "railway": "milestone"

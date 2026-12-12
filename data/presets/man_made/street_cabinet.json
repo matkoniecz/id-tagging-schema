@@ -5,41 +5,13 @@
         "area"
     ],
     "fields": [
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "utility_semi",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "height",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "colour",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "model",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "street_cabinet",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "ref", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "utility_semi", "visibleWhenEmpty": true},
+        {"type": "field", "field": "height", "visibleWhenEmpty": true},
+        {"type": "field", "field": "colour", "visibleWhenEmpty": true},
+        {"type": "field", "field": "model", "visibleWhenEmpty": false},
+        {"type": "field", "field": "street_cabinet", "visibleWhenEmpty": false}
     ],
     "terms": [
         "cable tv",

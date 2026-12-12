@@ -1,66 +1,18 @@
 {
     "icon": "temaki-power",
     "fields": [
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "generator/source",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "generator/method",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "generator/type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "generator/output/electricity",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "colour",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "height",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "level",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "manufacturer",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "material",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "ref/mastr-DE",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "ref", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "generator/source", "visibleWhenEmpty": true},
+        {"type": "field", "field": "generator/method", "visibleWhenEmpty": true},
+        {"type": "field", "field": "generator/type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "generator/output/electricity", "visibleWhenEmpty": true},
+        {"type": "field", "field": "colour", "visibleWhenEmpty": false},
+        {"type": "field", "field": "height", "visibleWhenEmpty": false},
+        {"type": "field", "field": "level", "visibleWhenEmpty": false},
+        {"type": "field", "field": "manufacturer", "visibleWhenEmpty": false},
+        {"type": "field", "field": "material", "visibleWhenEmpty": false},
+        {"type": "field", "field": "ref/mastr-DE", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

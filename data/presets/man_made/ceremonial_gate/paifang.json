@@ -1,16 +1,8 @@
 {
     "icon": "temaki-paifang",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "man_made/ceremonial_gate",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "man_made/ceremonial_gate",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "man_made/ceremonial_gate", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "man_made/ceremonial_gate", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

@@ -1,36 +1,12 @@
 {
     "icon": "maki-monument",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "memorial",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "inscription",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "material",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "historic",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "subject/wikidata",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "memorial", "visibleWhenEmpty": true},
+        {"type": "field", "field": "inscription", "visibleWhenEmpty": true},
+        {"type": "field", "field": "material", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "historic", "visibleWhenEmpty": false},
+        {"type": "field", "field": "subject/wikidata", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

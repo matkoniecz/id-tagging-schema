@@ -1,75 +1,19 @@
 {
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "@templates/contact",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "address",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "contact/facebook",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "contact/instagram",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "contact/mastodon",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "gnis/feature_id-US",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "level",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "not/name",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "opening_hours",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "payment_multi",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "ref/vatin",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "ref/FR/siret-FR",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "wheelchair",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "@templates/contact", "visibleWhenEmpty": false},
+        {"type": "field", "field": "address", "visibleWhenEmpty": false},
+        {"type": "field", "field": "contact/facebook", "visibleWhenEmpty": false},
+        {"type": "field", "field": "contact/instagram", "visibleWhenEmpty": false},
+        {"type": "field", "field": "contact/mastodon", "visibleWhenEmpty": false},
+        {"type": "field", "field": "gnis/feature_id-US", "visibleWhenEmpty": false},
+        {"type": "field", "field": "level", "visibleWhenEmpty": false},
+        {"type": "field", "field": "not/name", "visibleWhenEmpty": false},
+        {"type": "field", "field": "opening_hours", "visibleWhenEmpty": false},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": false},
+        {"type": "field", "field": "payment_multi", "visibleWhenEmpty": false},
+        {"type": "field", "field": "ref/vatin", "visibleWhenEmpty": false},
+        {"type": "field", "field": "ref/FR/siret-FR", "visibleWhenEmpty": false},
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point"

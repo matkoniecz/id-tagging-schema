@@ -1,16 +1,8 @@
 {
     "icon": "fas-solar-panel",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "power/generator/method/photovoltaic",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "power/generator",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "power/generator/method/photovoltaic", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "power/generator", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area",

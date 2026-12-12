@@ -1,31 +1,11 @@
 {
     "icon": "temaki-radiation",
     "fields": [
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "generator/type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "generator/output/electricity",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "power/generator",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "ref", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "generator/type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "generator/output/electricity", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "power/generator", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

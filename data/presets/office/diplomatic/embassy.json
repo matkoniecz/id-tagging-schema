@@ -1,26 +1,10 @@
 {
     "icon": "temaki-embassy",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "embassy",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "office/diplomatic",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "office/diplomatic",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "embassy", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "office/diplomatic", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "office/diplomatic", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

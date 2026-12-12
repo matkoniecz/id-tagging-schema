@@ -1,11 +1,7 @@
 {
     "icon": "temaki-golf_green",
     "fields": [
-        {
-            "type": "field",
-            "field": "surface",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "surface", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "area"

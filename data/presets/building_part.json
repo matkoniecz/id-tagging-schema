@@ -1,51 +1,15 @@
 {
     "icon": "roentgen-building_part",
     "fields": [
-        {
-            "type": "field",
-            "field": "building/part",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "building/levels",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "height",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "building/material",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "building/colour",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "roof/colour",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "roof/height",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "roof/shape",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "layer",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "building/part", "visibleWhenEmpty": true},
+        {"type": "field", "field": "building/levels", "visibleWhenEmpty": true},
+        {"type": "field", "field": "height", "visibleWhenEmpty": true},
+        {"type": "field", "field": "building/material", "visibleWhenEmpty": true},
+        {"type": "field", "field": "building/colour", "visibleWhenEmpty": true},
+        {"type": "field", "field": "roof/colour", "visibleWhenEmpty": true},
+        {"type": "field", "field": "roof/height", "visibleWhenEmpty": true},
+        {"type": "field", "field": "roof/shape", "visibleWhenEmpty": true},
+        {"type": "field", "field": "layer", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area"

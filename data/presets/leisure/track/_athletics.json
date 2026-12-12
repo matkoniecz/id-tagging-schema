@@ -1,21 +1,9 @@
 {
     "icon": "fas-running",
     "fields": [
-        {
-            "type": "field",
-            "field": "athletics_track",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "leisure/track",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "leisure/track",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "athletics_track", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "leisure/track", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "leisure/track", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

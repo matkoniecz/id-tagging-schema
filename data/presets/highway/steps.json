@@ -1,101 +1,25 @@
 {
     "icon": "iD-highway-steps",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "incline_steps",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "access_simple",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "handrail",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "step_count",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "tactile_paving",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "surface",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "width",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "structure",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "covered_no",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "dog",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "indoor",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "level_semi",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "lit",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "oneway",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "ramp",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "stroller",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "wheelchair",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "incline_steps", "visibleWhenEmpty": true},
+        {"type": "field", "field": "access_simple", "visibleWhenEmpty": true},
+        {"type": "field", "field": "handrail", "visibleWhenEmpty": true},
+        {"type": "field", "field": "step_count", "visibleWhenEmpty": true},
+        {"type": "field", "field": "tactile_paving", "visibleWhenEmpty": true},
+        {"type": "field", "field": "surface", "visibleWhenEmpty": true},
+        {"type": "field", "field": "width", "visibleWhenEmpty": true},
+        {"type": "field", "field": "structure", "visibleWhenEmpty": true},
+        {"type": "field", "field": "covered_no", "visibleWhenEmpty": false},
+        {"type": "field", "field": "dog", "visibleWhenEmpty": false},
+        {"type": "field", "field": "indoor", "visibleWhenEmpty": false},
+        {"type": "field", "field": "level_semi", "visibleWhenEmpty": false},
+        {"type": "field", "field": "lit", "visibleWhenEmpty": false},
+        {"type": "field", "field": "oneway", "visibleWhenEmpty": false},
+        {"type": "field", "field": "ref", "visibleWhenEmpty": false},
+        {"type": "field", "field": "ramp", "visibleWhenEmpty": false},
+        {"type": "field", "field": "stroller", "visibleWhenEmpty": false},
+        {"type": "field", "field": "wheelchair", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

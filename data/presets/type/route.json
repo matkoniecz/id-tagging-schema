@@ -1,41 +1,13 @@
 {
     "icon": "iD-route",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "route",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "ref_route",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "network",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "network/type",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "distance",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "route", "visibleWhenEmpty": true},
+        {"type": "field", "field": "ref_route", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "network", "visibleWhenEmpty": true},
+        {"type": "field", "field": "network/type", "visibleWhenEmpty": true},
+        {"type": "field", "field": "distance", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "relation"

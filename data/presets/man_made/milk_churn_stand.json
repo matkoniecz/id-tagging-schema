@@ -1,16 +1,8 @@
 {
     "icon": "temaki-milk_jug",
     "fields": [
-        {
-            "type": "field",
-            "field": "material",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "man_made",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "material", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "man_made", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

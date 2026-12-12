@@ -1,21 +1,9 @@
 {
     "icon": "temaki-valley",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "ele_node",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "natural",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "ele_node", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "natural", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "vertex",

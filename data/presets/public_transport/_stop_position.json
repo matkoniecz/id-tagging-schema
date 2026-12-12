@@ -1,31 +1,11 @@
 {
     "icon": "temaki-transit",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "ref_stop_position",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "network",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "vehicles",
-            "visibleWhenEmpty": true
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "field", "field": "ref_stop_position", "visibleWhenEmpty": true},
+        {"type": "field", "field": "network", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "vehicles", "visibleWhenEmpty": true}
     ],
     "geometry": [
         "vertex"

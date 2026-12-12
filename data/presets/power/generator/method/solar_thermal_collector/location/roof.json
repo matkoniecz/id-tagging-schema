@@ -1,16 +1,8 @@
 {
     "icon": "fas-solar-panel",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "power/generator/method/solar_thermal_collector",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "power/generator/method/solar_thermal_collector",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "power/generator/method/solar_thermal_collector", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "power/generator/method/solar_thermal_collector", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "area",

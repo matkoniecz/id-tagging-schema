@@ -1,26 +1,10 @@
 {
     "icon": "iD-highway-tertiary",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "highway/primary",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "highway/primary",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "bicycle_road",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "cyclestreet-BE-NL",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "highway/primary", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "highway/primary", "visibleWhenEmpty": false},
+        {"type": "field", "field": "bicycle_road", "visibleWhenEmpty": false},
+        {"type": "field", "field": "cyclestreet-BE-NL", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

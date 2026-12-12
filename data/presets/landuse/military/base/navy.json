@@ -1,16 +1,8 @@
 {
     "icon": "temaki-anchor_medal",
     "fields": [
-        {
-            "type": "field",
-            "field": "name",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "landuse/military/base",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "name", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "landuse/military/base", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",

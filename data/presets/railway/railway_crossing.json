@@ -4,11 +4,7 @@
         "vertex"
     ],
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "railway",
-            "visibleWhenEmpty": true
-        }
+        {"type": "inherit", "preset": "railway", "visibleWhenEmpty": true}
     ],
     "tags": {
         "railway": "railway_crossing"

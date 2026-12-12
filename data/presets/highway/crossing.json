@@ -1,35 +1,11 @@
 {
     "fields": [
-        {
-            "type": "field",
-            "field": "crossing",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/crossing/markings",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "@templates/crossing/defaults",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "tactile_paving",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "kerb",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "flashing_lights",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "crossing", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/crossing/markings", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "@templates/crossing/defaults", "visibleWhenEmpty": true},
+        {"type": "field", "field": "tactile_paving", "visibleWhenEmpty": true},
+        {"type": "field", "field": "kerb", "visibleWhenEmpty": false},
+        {"type": "field", "field": "flashing_lights", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "vertex"

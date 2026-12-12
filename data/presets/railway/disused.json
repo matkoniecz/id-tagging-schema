@@ -1,21 +1,9 @@
 {
     "icon": "temaki-railway_track",
     "fields": [
-        {
-            "type": "inherit",
-            "preset": "railway/light_rail",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "inherit",
-            "preset": "railway/light_rail",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "highspeed",
-            "visibleWhenEmpty": false
-        }
+        {"type": "inherit", "preset": "railway/light_rail", "visibleWhenEmpty": true},
+        {"type": "inherit", "preset": "railway/light_rail", "visibleWhenEmpty": false},
+        {"type": "field", "field": "highspeed", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "line"

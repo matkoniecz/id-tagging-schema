@@ -1,81 +1,21 @@
 {
     "icon": "temaki-power_transformer",
     "fields": [
-        {
-            "type": "field",
-            "field": "ref",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "operator",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "transformer",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "location",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "rating",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "devices",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "phases",
-            "visibleWhenEmpty": true
-        },
-        {
-            "type": "field",
-            "field": "frequency",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "manufacturer",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "voltage/primary",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "voltage/secondary",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "voltage/tertiary",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "windings",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "windings/configuration",
-            "visibleWhenEmpty": false
-        },
-        {
-            "type": "field",
-            "field": "windings/auto",
-            "visibleWhenEmpty": false
-        }
+        {"type": "field", "field": "ref", "visibleWhenEmpty": true},
+        {"type": "field", "field": "operator", "visibleWhenEmpty": true},
+        {"type": "field", "field": "transformer", "visibleWhenEmpty": true},
+        {"type": "field", "field": "location", "visibleWhenEmpty": true},
+        {"type": "field", "field": "rating", "visibleWhenEmpty": true},
+        {"type": "field", "field": "devices", "visibleWhenEmpty": true},
+        {"type": "field", "field": "phases", "visibleWhenEmpty": true},
+        {"type": "field", "field": "frequency", "visibleWhenEmpty": false},
+        {"type": "field", "field": "manufacturer", "visibleWhenEmpty": false},
+        {"type": "field", "field": "voltage/primary", "visibleWhenEmpty": false},
+        {"type": "field", "field": "voltage/secondary", "visibleWhenEmpty": false},
+        {"type": "field", "field": "voltage/tertiary", "visibleWhenEmpty": false},
+        {"type": "field", "field": "windings", "visibleWhenEmpty": false},
+        {"type": "field", "field": "windings/configuration", "visibleWhenEmpty": false},
+        {"type": "field", "field": "windings/auto", "visibleWhenEmpty": false}
     ],
     "geometry": [
         "point",
