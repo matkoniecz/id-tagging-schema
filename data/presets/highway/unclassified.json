@@ -1,10 +1,16 @@
 {
     "icon": "iD-highway-unclassified",
     "fields": [
-        "{highway/residential}"
-    ],
-    "moreFields": [
-        "{highway/residential}"
+        {
+            "type": "inherit",
+            "preset": "highway/residential",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "highway/residential",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

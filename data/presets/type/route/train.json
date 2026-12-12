@@ -1,23 +1,81 @@
 {
     "icon": "temaki-train",
     "fields": [
-        "name",
-        "ref_route",
-        "operator",
-        "network",
-        "from",
-        "to",
-        "via"
-    ],
-    "moreFields": [
-        "colour",
-        "direction_cardinal-US-CA-NZ",
-        "distance",
-        "duration",
-        "interval",
-        "opening_hours",
-        "roundtrip",
-        "wheelchair"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref_route",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "network",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "from",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "to",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "via",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "direction_cardinal-US-CA-NZ",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "distance",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "duration",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "interval",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "roundtrip",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "relation"

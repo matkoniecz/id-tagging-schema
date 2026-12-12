@@ -5,9 +5,21 @@
         "vertex"
     ],
     "fields": [
-        "direction",
-        "ref",
-        "maxspeed"
+        {
+            "type": "field",
+            "field": "direction",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "maxspeed",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "highway": "speed_camera"

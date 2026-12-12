@@ -5,13 +5,31 @@
         "vertex"
     ],
     "fields": [
-        "ref",
-        "fuel/fuel_multi",
-        "fuel/fuel_multi-RU",
-        "operator"
-    ],
-    "moreFields": [
-        "{amenity/vending_machine}"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fuel/fuel_multi",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fuel/fuel_multi-RU",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/vending_machine",
+            "visibleWhenEmpty": false
+        }
     ],
     "terms": [
         "biodiesel",

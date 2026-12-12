@@ -4,14 +4,36 @@
         "point"
     ],
     "fields": [
-        "{man_made}"
-    ],
-    "moreFields": [
-        "ref",
-        "operator",
-        "length",
-        "width",
-        "height"
+        {
+            "type": "inherit",
+            "preset": "man_made",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "length",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "man_made": "insect_hotel"

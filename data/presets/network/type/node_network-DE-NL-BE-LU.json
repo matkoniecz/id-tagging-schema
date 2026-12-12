@@ -1,10 +1,30 @@
 {
     "fields": [
-        "name",
-        "rwn_ref",
-        "expected_rwn_route_relations",
-        "rcn_ref",
-        "expected_rcn_route_relations"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "rwn_ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "expected_rwn_route_relations",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "rcn_ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "expected_rcn_route_relations",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "vertex"

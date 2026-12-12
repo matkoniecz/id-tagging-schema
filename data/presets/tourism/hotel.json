@@ -1,14 +1,36 @@
 {
     "icon": "fas-concierge-bell",
     "fields": [
-        "{tourism/motel}"
-    ],
-    "moreFields": [
-        "{tourism/motel}",
-        "bar",
-        "fhrs/id-GB",
-        "ref/FR/siret-FR",
-        "stars"
+        {
+            "type": "inherit",
+            "preset": "tourism/motel",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "tourism/motel",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "bar",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fhrs/id-GB",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "ref/FR/siret-FR",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "stars",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

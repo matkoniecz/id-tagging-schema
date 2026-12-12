@@ -1,21 +1,71 @@
 {
     "icon": "temaki-shower",
     "fields": [
-        "opening_hours",
-        "access_simple",
-        "fee",
-        "payment_multi_fee",
-        "charge_fee",
-        "supervised",
-        "building_area_yes",
-        "hot_water",
-        "wheelchair"
-    ],
-    "moreFields": [
-        "address",
-        "gender",
-        "level",
-        "operator"
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "payment_multi_fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "charge_fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "supervised",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "hot_water",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gender",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

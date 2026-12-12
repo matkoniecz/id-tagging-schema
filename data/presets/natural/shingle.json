@@ -3,10 +3,16 @@
         "area"
     ],
     "fields": [
-        "{natural}"
-    ],
-    "moreFields": [
-        "{natural}"
+        {
+            "type": "inherit",
+            "preset": "natural",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "natural",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "natural": "shingle"

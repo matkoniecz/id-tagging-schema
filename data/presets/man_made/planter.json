@@ -6,11 +6,21 @@
         "area"
     ],
     "fields": [
-        "material",
-        "barrier_planter"
-    ],
-    "moreFields": [
-        "{man_made}"
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "barrier_planter",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "man_made",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "man_made": "planter"

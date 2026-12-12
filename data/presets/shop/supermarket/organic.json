@@ -5,10 +5,16 @@
         "area"
     ],
     "fields": [
-        "{shop/supermarket}"
-    ],
-    "moreFields": [
-        "{shop/supermarket}"
+        {
+            "type": "inherit",
+            "preset": "shop/supermarket",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop/supermarket",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "shop": "supermarket",

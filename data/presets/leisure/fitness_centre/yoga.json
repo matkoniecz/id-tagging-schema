@@ -11,10 +11,16 @@
         "studio"
     ],
     "fields": [
-        "{leisure/fitness_centre}"
-    ],
-    "moreFields": [
-        "{leisure/fitness_centre}"
+        {
+            "type": "inherit",
+            "preset": "leisure/fitness_centre",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "leisure/fitness_centre",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "leisure": "fitness_centre",

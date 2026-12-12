@@ -1,13 +1,31 @@
 {
     "icon": "maki-ferry",
     "fields": [
-        "{attraction}",
-        "height"
-    ],
-    "moreFields": [
-        "{attraction}",
-        "max_age",
-        "min_age"
+        {
+            "type": "inherit",
+            "preset": "attraction",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "attraction",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "max_age",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "min_age",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

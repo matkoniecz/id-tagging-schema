@@ -1,15 +1,41 @@
 {
     "icon": "temaki-railway_track_askew",
     "fields": [
-        "name",
-        "structure",
-        "service_rail",
-        "usage_rail"
-    ],
-    "moreFields": [
-        "bridge/ref",
-        "covered_no",
-        "incline"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "structure",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "service_rail",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "usage_rail",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "bridge/ref",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "covered_no",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "incline",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

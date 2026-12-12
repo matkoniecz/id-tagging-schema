@@ -5,11 +5,21 @@
         "area"
     ],
     "fields": [
-        "{man_made/tower}",
-        "tower/platforms"
-    ],
-    "moreFields": [
-        "{man_made/tower}"
+        {
+            "type": "inherit",
+            "preset": "man_made/tower",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "tower/platforms",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "man_made/tower",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "man_made": "tower",

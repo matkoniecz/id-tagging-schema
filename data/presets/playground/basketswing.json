@@ -6,10 +6,16 @@
         "area"
     ],
     "fields": [
-        "{playground}"
-    ],
-    "moreFields": [
-        "{playground}"
+        {
+            "type": "inherit",
+            "preset": "playground",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "playground",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "playground": "basketswing"

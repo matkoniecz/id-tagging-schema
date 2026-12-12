@@ -4,10 +4,16 @@
         "line"
     ],
     "fields": [
-        "{highway/footway}"
-    ],
-    "moreFields": [
-        "{highway/footway}"
+        {
+            "type": "inherit",
+            "preset": "highway/footway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "highway/footway",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "footway": "sidewalk"

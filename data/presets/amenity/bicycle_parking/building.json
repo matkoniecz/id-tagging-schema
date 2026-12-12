@@ -1,13 +1,31 @@
 {
     "icon": "temaki-bicycle_structure",
     "fields": [
-        "{amenity/bicycle_parking}",
-        "opening_hours",
-        "building_area_yes"
-    ],
-    "moreFields": [
-        "{amenity/bicycle_parking}",
-        "address"
+        {
+            "type": "inherit",
+            "preset": "amenity/bicycle_parking",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/bicycle_parking",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

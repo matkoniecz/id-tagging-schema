@@ -1,15 +1,41 @@
 {
     "icon": "maki-horse-riding",
     "fields": [
-        "name",
-        "horse_riding"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "{@templates/internet_access}",
-        "address",
-        "gnis/feature_id-US",
-        "opening_hours"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "horse_riding",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/internet_access",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

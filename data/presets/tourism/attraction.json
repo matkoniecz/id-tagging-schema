@@ -1,15 +1,41 @@
 {
     "icon": "maki-star",
     "fields": [
-        "name",
-        "operator",
-        "address"
-    ],
-    "moreFields": [
-        "fee",
-        "gnis/feature_id-US",
-        "level",
-        "opening_hours"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fee",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

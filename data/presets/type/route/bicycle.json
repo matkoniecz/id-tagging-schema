@@ -1,23 +1,81 @@
 {
     "icon": "maki-bicycle",
     "fields": [
-        "name",
-        "ref_route",
-        "network_bicycle",
-        "cycle_network",
-        "network/type",
-        "from",
-        "to",
-        "via"
-    ],
-    "moreFields": [
-        "ascent",
-        "colour",
-        "descent",
-        "direction_cardinal-US-CA-NZ",
-        "distance",
-        "roundtrip",
-        "operator"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref_route",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "network_bicycle",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "cycle_network",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "network/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "from",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "to",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "via",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ascent",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "descent",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "direction_cardinal-US-CA-NZ",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "distance",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "roundtrip",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "relation"

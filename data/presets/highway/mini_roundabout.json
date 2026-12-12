@@ -9,8 +9,17 @@
     "tags": {
         "highway": "mini_roundabout"
     },
-    "moreFields": [
-        "direction_clock"
+    "fields": [
+        {
+            "type": "inherit",
+            "preset": "highway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "direction_clock",
+            "visibleWhenEmpty": false
+        }
     ],
     "name": "Mini-Roundabout"
 }

@@ -1,15 +1,41 @@
 {
     "icon": "temaki-pedestrian",
     "fields": [
-        "name",
-        "conveying",
-        "access_simple",
-        "lit",
-        "width",
-        "wheelchair"
-    ],
-    "moreFields": [
-        "{highway/footway}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "conveying",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "highway/footway",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

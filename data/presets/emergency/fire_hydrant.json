@@ -1,18 +1,56 @@
 {
     "icon": "temaki-fire_hydrant",
     "fields": [
-        "ref",
-        "fire_hydrant/type",
-        "colour",
-        "fire_hydrant/position",
-        "water_source",
-        "couplings"
-    ],
-    "moreFields": [
-        "fire_hydrant/diameter",
-        "fire_hydrant/pressure",
-        "level",
-        "survey/date"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fire_hydrant/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fire_hydrant/position",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "water_source",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "couplings",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fire_hydrant/diameter",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fire_hydrant/pressure",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "survey/date",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

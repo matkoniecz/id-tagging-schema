@@ -1,14 +1,36 @@
 {
     "icon": "temaki-silo",
     "fields": [
-        "ref",
-        "operator",
-        "marker",
-        "utility",
-        "{marker}"
-    ],
-    "moreFields": [
-        "{marker}"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "marker",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "utility",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "marker",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "marker",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point"

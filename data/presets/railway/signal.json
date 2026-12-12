@@ -5,10 +5,26 @@
         "vertex"
     ],
     "fields": [
-        "railway/position",
-        "railway/signal/direction",
-        "railway/signal/position",
-        "ref"
+        {
+            "type": "field",
+            "field": "railway/position",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "railway/signal/direction",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "railway/signal/position",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "railway": "signal"

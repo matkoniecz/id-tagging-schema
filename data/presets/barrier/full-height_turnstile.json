@@ -1,10 +1,16 @@
 {
     "icon": "roentgen-full_height_turnstile",
     "fields": [
-        "access"
-    ],
-    "moreFields": [
-        "{barrier}"
+        {
+            "type": "field",
+            "field": "access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "barrier",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "vertex"

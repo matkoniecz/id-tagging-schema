@@ -1,10 +1,26 @@
 {
     "icon": "temaki-junction",
     "fields": [
-        "railway/switch",
-        "railway/turnout_side",
-        "railway/local_operated",
-        "ref"
+        {
+            "type": "field",
+            "field": "railway/switch",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "railway/turnout_side",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "railway/local_operated",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "vertex"

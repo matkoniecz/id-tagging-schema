@@ -1,12 +1,26 @@
 {
     "icon": "temaki-shrub",
     "fields": [
-        "{natural}"
-    ],
-    "moreFields": [
-        "leaf_type",
-        "leaf_cycle",
-        "species/wikidata"
+        {
+            "type": "inherit",
+            "preset": "natural",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "leaf_type",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "leaf_cycle",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "species/wikidata",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

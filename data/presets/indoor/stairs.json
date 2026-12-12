@@ -1,9 +1,21 @@
 {
     "icon": "iD-highway-steps",
     "fields": [
-        "ref",
-        "level_semi",
-        "conveying_escalator"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "level_semi",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "conveying_escalator",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "area"

@@ -5,10 +5,16 @@
         "area"
     ],
     "fields": [
-        "{amenity/cafe}"
-    ],
-    "moreFields": [
-        "{amenity/cafe}"
+        {
+            "type": "inherit",
+            "preset": "amenity/cafe",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/cafe",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "amenity": "cafe",

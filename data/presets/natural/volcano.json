@@ -1,13 +1,31 @@
 {
     "icon": "maki-volcano",
     "fields": [
-        "name",
-        "ele_node",
-        "volcano/status",
-        "volcano/type"
-    ],
-    "moreFields": [
-        "{natural}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ele_node",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "volcano/status",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "volcano/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "natural",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

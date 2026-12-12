@@ -1,22 +1,76 @@
 {
     "icon": "fas-chevron-circle-up",
     "fields": [
-        "name",
-        "address",
-        "building_area_yes",
-        "opening_hours",
-        "phone",
-        "website"
-    ],
-    "moreFields": [
-        "{@templates/internet_access}",
-        "{@templates/poi}",
-        "branch_brand",
-        "brand",
-        "charge_fee",
-        "fee",
-        "min_age",
-        "operator"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "phone",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "website",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/internet_access",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/poi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "branch_brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "charge_fee",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fee",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "min_age",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -1,19 +1,61 @@
 {
     "icon": "temaki-pier_fixed",
     "fields": [
-        "name",
-        "mooring",
-        "surface",
-        "floating",
-        "width",
-        "access",
-        "lit"
-    ],
-    "moreFields": [
-        "{highway/footway}",
-        "fishing",
-        "gnis/feature_id-US",
-        "incline"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "mooring",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "floating",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "highway/footway",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fishing",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "incline",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line",

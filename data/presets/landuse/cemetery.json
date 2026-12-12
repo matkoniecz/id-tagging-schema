@@ -1,15 +1,41 @@
 {
     "icon": "maki-cemetery",
     "fields": [
-        "name",
-        "religion",
-        "denomination"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "address",
-        "opening_hours",
-        "operator"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "religion",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "denomination",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area",

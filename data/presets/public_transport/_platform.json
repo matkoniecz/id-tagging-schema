@@ -1,21 +1,71 @@
 {
     "icon": "temaki-board_transit",
     "fields": [
-        "ref_platform",
-        "network",
-        "operator",
-        "vehicles",
-        "departures_board",
-        "surface"
-    ],
-    "moreFields": [
-        "access",
-        "covered",
-        "indoor",
-        "layer",
-        "level",
-        "lit",
-        "wheelchair"
+        {
+            "type": "field",
+            "field": "ref_platform",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "network",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "vehicles",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "departures_board",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "covered",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "indoor",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "layer",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line",

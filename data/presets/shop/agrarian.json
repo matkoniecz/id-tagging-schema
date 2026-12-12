@@ -1,11 +1,21 @@
 {
     "icon": "fas-tractor",
     "fields": [
-        "{shop}",
-        "agrarian"
-    ],
-    "moreFields": [
-        "{shop}"
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "agrarian",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

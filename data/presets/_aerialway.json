@@ -1,10 +1,20 @@
 {
     "fields": [
-        "name",
-        "aerialway"
-    ],
-    "moreFields": [
-        "layer"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "aerialway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "layer",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

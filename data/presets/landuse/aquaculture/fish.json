@@ -1,10 +1,16 @@
 {
     "icon": "fas-fish",
     "fields": [
-        "{landuse/aquaculture}"
-    ],
-    "moreFields": [
-        "{landuse/aquaculture}"
+        {
+            "type": "inherit",
+            "preset": "landuse/aquaculture",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "landuse/aquaculture",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -1,7 +1,11 @@
 {
     "icon": "fas-store-alt-slash",
     "fields": [
-        "disused/shop"
+        {
+            "type": "field",
+            "field": "disused/shop",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

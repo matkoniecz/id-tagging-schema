@@ -1,16 +1,46 @@
 {
     "icon": "temaki-pedestrian_walled",
     "fields": [
-        "name",
-        "width",
-        "level",
-        "access_simple",
-        "wheelchair"
-    ],
-    "moreFields": [
-        "indoor",
-        "maxheight",
-        "stroller"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "indoor",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxheight",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "stroller",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

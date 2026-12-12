@@ -1,14 +1,36 @@
 {
     "icon": "temaki-school",
     "fields": [
-        "name",
-        "operator",
-        "address",
-        "building_area_yes",
-        "opening_hours"
-    ],
-    "moreFields": [
-        "{@templates/poi}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/poi",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

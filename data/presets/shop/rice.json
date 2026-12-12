@@ -1,11 +1,21 @@
 {
     "icon": "fas-bowl-rice",
     "fields": [
-        "name",
-        "{shop}"
-    ],
-    "moreFields": [
-        "{shop}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

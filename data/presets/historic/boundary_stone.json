@@ -1,12 +1,26 @@
 {
     "icon": "temaki-milestone",
     "fields": [
-        "name",
-        "inscription"
-    ],
-    "moreFields": [
-        "{historic}",
-        "material"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "inscription",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "historic",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

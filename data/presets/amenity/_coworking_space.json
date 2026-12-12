@@ -1,10 +1,16 @@
 {
     "icon": "fas-users",
     "fields": [
-        "{office/coworking}"
-    ],
-    "moreFields": [
-        "{office/coworking}"
+        {
+            "type": "inherit",
+            "preset": "office/coworking",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "office/coworking",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

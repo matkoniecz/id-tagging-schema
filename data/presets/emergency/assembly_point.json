@@ -1,9 +1,21 @@
 {
     "icon": "fas-compress-arrows-alt",
     "fields": [
-        "name",
-        "ref",
-        "operator"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

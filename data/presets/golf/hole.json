@@ -1,9 +1,21 @@
 {
     "icon": "temaki-golf_green",
     "fields": [
-        "ref_golf_hole",
-        "par",
-        "handicap"
+        {
+            "type": "field",
+            "field": "ref_golf_hole",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "par",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "handicap",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "line"

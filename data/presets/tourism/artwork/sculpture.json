@@ -1,12 +1,26 @@
 {
     "icon": "temaki-sculpture",
     "fields": [
-        "name",
-        "artist",
-        "material"
-    ],
-    "moreFields": [
-        "{tourism/artwork}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "artist",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "tourism/artwork",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

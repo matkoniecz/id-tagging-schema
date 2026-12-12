@@ -1,10 +1,16 @@
 {
     "icon": "temaki-tram",
     "fields": [
-        "{type/route/train}"
-    ],
-    "moreFields": [
-        "{type/route/train}"
+        {
+            "type": "inherit",
+            "preset": "type/route/train",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "type/route/train",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "relation"

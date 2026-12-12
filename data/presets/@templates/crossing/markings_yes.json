@@ -1,9 +1,25 @@
 {
     "fields": [
-        "crossing/markings_yes",
-        "crossing/markings_yes-BG",
-        "crossing/markings_yes-DE-AT-CH",
-        "crossing/markings_yes-PL"
+        {
+            "type": "field",
+            "field": "crossing/markings_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "crossing/markings_yes-BG",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "crossing/markings_yes-DE-AT-CH",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "crossing/markings_yes-PL",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

@@ -1,15 +1,41 @@
 {
     "icon": "maki-prison",
     "fields": [
-        "name",
-        "operator",
-        "operator/type",
-        "address"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "gnis/feature_id-US",
-        "wheelchair"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area",

@@ -1,17 +1,51 @@
 {
     "icon": "maki-picnic-site",
     "fields": [
-        "material",
-        "lit",
-        "bench",
-        "covered",
-        "colour"
-    ],
-    "moreFields": [
-        "height",
-        "level",
-        "manufacturer",
-        "operator"
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "bench",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "covered",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point"

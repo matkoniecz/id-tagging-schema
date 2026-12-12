@@ -4,7 +4,11 @@
         "relation"
     ],
     "fields": [
-        "{type/restriction}"
+        {
+            "type": "inherit",
+            "preset": "type/restriction",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "type": "restriction",

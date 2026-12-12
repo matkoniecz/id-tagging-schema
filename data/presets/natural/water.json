@@ -1,15 +1,41 @@
 {
     "icon": "maki-water",
     "fields": [
-        "name",
-        "water",
-        "intermittent"
-    ],
-    "moreFields": [
-        "fishing",
-        "gnis/feature_id-US",
-        "salt",
-        "tidal"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "water",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "intermittent",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fishing",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "salt",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "tidal",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

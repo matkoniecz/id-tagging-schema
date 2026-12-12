@@ -1,48 +1,206 @@
 {
     "icon": "maki-restaurant",
     "fields": [
-        "name",
-        "cuisine",
-        "diet_multi",
-        "address",
-        "building_area_yes",
-        "opening_hours",
-        "phone",
-        "website",
-        "outdoor_seating"
-    ],
-    "moreFields": [
-        "{@templates/internet_access}",
-        "{@templates/poi}",
-        "air_conditioning",
-        "bar",
-        "branch_brand",
-        "brand",
-        "brewery",
-        "capacity",
-        "changing_table",
-        "delivery",
-        "fhrs/id-GB",
-        "highchair",
-        "indoor_seating",
-        "kids_area",
-        "kids_area/indoor",
-        "kids_area/outdoor",
-        "microbrewery",
-        "min_age",
-        "operator",
-        "organic",
-        "reservation",
-        "self_service",
-        "smoking",
-        "sport/sport_pub",
-        "stroller",
-        "stars",
-        "takeaway",
-        "toilets",
-        "toilets/wheelchair",
-        "toilets/menstrual_products_poi",
-        "website/menu"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "cuisine",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "diet_multi",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "phone",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "website",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "outdoor_seating",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/internet_access",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/poi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "air_conditioning",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "bar",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "branch_brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "brewery",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "capacity",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "changing_table",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "delivery",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fhrs/id-GB",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "highchair",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "indoor_seating",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "kids_area",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "kids_area/indoor",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "kids_area/outdoor",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "microbrewery",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "min_age",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "organic",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "reservation",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "self_service",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "smoking",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "sport/sport_pub",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "stroller",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "stars",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "takeaway",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toilets",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toilets/wheelchair",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toilets/menstrual_products_poi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "website/menu",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

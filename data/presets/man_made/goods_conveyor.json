@@ -1,20 +1,66 @@
 {
     "icon": "temaki-conveyor",
     "fields": [
-        "name",
-        "ref",
-        "operator",
-        "oneway_yes",
-        "resource",
-        "width"
-    ],
-    "moreFields": [
-        "colour",
-        "covered",
-        "indoor",
-        "lit",
-        "manufacturer",
-        "material"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "oneway_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "resource",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "covered",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "indoor",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

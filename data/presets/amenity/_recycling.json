@@ -1,12 +1,26 @@
 {
     "icon": "maki-recycling",
     "fields": [
-        "recycling_type",
-        "recycling_accepts",
-        "collection_times"
-    ],
-    "moreFields": [
-        "address"
+        {
+            "type": "field",
+            "field": "recycling_type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "recycling_accepts",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "collection_times",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -1,8 +1,20 @@
 {
-    "moreFields": [
-        "oneway",
-        "access",
-        "segregated"
+    "fields": [
+        {
+            "type": "field",
+            "field": "oneway",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "access",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "segregated",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

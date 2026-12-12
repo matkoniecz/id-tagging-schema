@@ -1,15 +1,41 @@
 {
     "icon": "pinhead-dollar_swap_to_euro",
     "fields": [
-        "name",
-        "operator",
-        "payment_multi",
-        "currency_multi",
-        "address",
-        "building_area"
-    ],
-    "moreFields": [
-        "{@templates/poi}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "payment_multi",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "currency_multi",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/poi",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

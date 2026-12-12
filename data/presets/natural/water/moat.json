@@ -1,11 +1,21 @@
 {
     "icon": "maki-water",
     "fields": [
-        "{natural/water}",
-        "salt"
-    ],
-    "moreFields": [
-        "{natural/water}"
+        {
+            "type": "inherit",
+            "preset": "natural/water",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "salt",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "natural/water",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

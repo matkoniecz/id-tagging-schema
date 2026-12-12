@@ -1,7 +1,11 @@
 {
     "icon": "temaki-rumble_strip",
     "fields": [
-        "direction_vertex"
+        {
+            "type": "field",
+            "field": "direction_vertex",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "vertex"

@@ -1,20 +1,66 @@
 {
     "icon": "temaki-vending_lockers",
     "fields": [
-        "operator",
-        "parcel_pickup",
-        "parcel_dropoff",
-        "opening_hours",
-        "payment_multi",
-        "ref",
-        "wheelchair"
-    ],
-    "moreFields": [
-        "brand",
-        "collection_times",
-        "colour",
-        "indoor",
-        "surveillance"
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "parcel_pickup",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "parcel_dropoff",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "payment_multi",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "collection_times",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "indoor",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "surveillance",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

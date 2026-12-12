@@ -1,11 +1,21 @@
 {
     "icon": "maki-blood-bank",
     "fields": [
-        "{healthcare}",
-        "blood_components"
-    ],
-    "moreFields": [
-        "{healthcare}"
+        {
+            "type": "inherit",
+            "preset": "healthcare",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "blood_components",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "healthcare",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -1,11 +1,21 @@
 {
     "icon": "maki-communications-tower",
     "fields": [
-        "name",
-        "height"
-    ],
-    "moreFields": [
-        "seamark/type"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "seamark/type",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

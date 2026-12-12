@@ -5,19 +5,61 @@
         "vertex"
     ],
     "fields": [
-        "name",
-        "climbing/sport",
-        "climbing/trad",
-        "climbing/bolts"
-    ],
-    "moreFields": [
-        "climbing/grade/uiaa",
-        "climbing/grade/french",
-        "climbing/grade/saxon",
-        "climbing/grade/yds_class",
-        "website",
-        "climbing/length",
-        "description"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "climbing/sport",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "climbing/trad",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "climbing/bolts",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "climbing/grade/uiaa",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "climbing/grade/french",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "climbing/grade/saxon",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "climbing/grade/yds_class",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "website",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "climbing/length",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "description",
+            "visibleWhenEmpty": false
+        }
     ],
     "terms": [
         "climbing area",

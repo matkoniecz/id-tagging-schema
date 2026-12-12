@@ -1,8 +1,16 @@
 {
     "icon": "maki-cemetery",
     "fields": [
-        "name",
-        "ref_sector"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref_sector",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

@@ -1,16 +1,46 @@
 {
     "icon": "maki-waste-basket",
     "fields": [
-        "operator",
-        "waste",
-        "collection_times",
-        "material",
-        "colour"
-    ],
-    "moreFields": [
-        "covered",
-        "indoor",
-        "manufacturer"
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "waste",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "collection_times",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "covered",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "indoor",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -12,10 +12,16 @@
         "play pit"
     ],
     "fields": [
-        "{leisure/playground}"
-    ],
-    "moreFields": [
-        "{leisure/playground}"
+        {
+            "type": "inherit",
+            "preset": "leisure/playground",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "leisure/playground",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "leisure": "playground",

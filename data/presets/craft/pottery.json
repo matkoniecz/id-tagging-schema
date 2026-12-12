@@ -11,10 +11,16 @@
         "vase"
     ],
     "fields": [
-        "{craft}"
-    ],
-    "moreFields": [
-        "{craft}"
+        {
+            "type": "inherit",
+            "preset": "craft",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "craft",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "craft": "pottery"

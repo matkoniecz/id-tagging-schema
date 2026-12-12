@@ -4,13 +4,31 @@
         "area"
     ],
     "fields": [
-        "name",
-        "operator"
-    ],
-    "moreFields": [
-        "access_simple",
-        "address",
-        "opening_hours"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "landuse": "winter_sports"

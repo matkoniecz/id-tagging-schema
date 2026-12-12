@@ -51,23 +51,19 @@
             }
         },
         "fields": {
-            "description": "Default form fields that are displayed for the preset. A preset can reference the fields of another by using that preset's identifier contained in brackets as one of the entries, like {preset}.",
+            "description": "Form fields of the preset, in display order. Entries with `visibleWhenEmpty` are displayed even if the tag is missing, others are displayed if the tag is present or if manually added via the 'Add field' dropdown (unless `searchable` is false). A preset can include fields of another preset using an entry of type `inherit`.",
             "type": "array",
             "minItems": 1,
             "uniqueItems": true,
             "items": {
-                "type": "string",
-                "minLength": 1
-            }
-        },
-        "moreFields": {
-            "description": "Additional form fields that can be attached with the 'Add field' dropdown. A preset can reference the \"moreFields\" of another by using that preset's identifier contained in brackets as one of the entries, like {preset}.",
-            "type": "array",
-            "minItems": 1,
-            "uniqueItems": true,
-            "items": {
-                "type": "string",
-                "minLength": 1
+                "oneOf": [
+                    {
+                        "$ref": "#/$defs/PresetFieldEntry"
+                    },
+                    {
+                        "$ref": "#/$defs/PresetInheritEntry"
+                    }
+                ]
             }
         },
         "icon": {
@@ -288,6 +284,59 @@
                 "allowDuplicateMembers",
                 "role_labels",
                 "members"
+            ],
+            "additionalProperties": false
+        },
+        "PresetFieldEntry": {
+            "description": "A single field of the preset",
+            "type": "object",
+            "properties": {
+                "type": {
+                    "const": "field"
+                },
+                "field": {
+                    "description": "Identifier of the field (path under data/fields without .json)",
+                    "type": "string",
+                    "minLength": 1
+                },
+                "visibleWhenEmpty": {
+                    "description": "If true, the field is displayed even if the tag is not present yet (was `fields`). If false, the field is displayed only if the tag is present or if it was manually added (was `moreFields`).",
+                    "type": "boolean"
+                },
+                "searchable": {
+                    "description": "If false, the field is not offered in the 'Add field' dropdown. It is still displayed when the tag is present and the tag is not removed when switching to this preset. Only allowed when `visibleWhenEmpty` is false.",
+                    "type": "boolean",
+                    "default": true
+                }
+            },
+            "required": [
+                "type",
+                "field",
+                "visibleWhenEmpty"
+            ],
+            "additionalProperties": false
+        },
+        "PresetInheritEntry": {
+            "description": "Includes fields of another preset at this position. Fields of the referenced preset with matching `visibleWhenEmpty` value are included (with their `searchable` value).",
+            "type": "object",
+            "properties": {
+                "type": {
+                    "const": "inherit"
+                },
+                "preset": {
+                    "description": "Identifier of the referenced preset",
+                    "type": "string",
+                    "minLength": 1
+                },
+                "visibleWhenEmpty": {
+                    "description": "Which fields of the referenced preset are included: these with visibleWhenEmpty true or these with visibleWhenEmpty false",
+                    "type": "boolean"
+                }
+            },
+            "required": [
+                "type",
+                "preset",
+                "visibleWhenEmpty"
             ],
             "additionalProperties": false
         }

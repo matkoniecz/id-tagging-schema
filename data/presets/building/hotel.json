@@ -1,11 +1,21 @@
 {
     "icon": "fas-hotel",
     "fields": [
-        "{building}",
-        "smoking"
-    ],
-    "moreFields": [
-        "{building}"
+        {
+            "type": "inherit",
+            "preset": "building",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "smoking",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "building",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

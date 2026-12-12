@@ -1,11 +1,31 @@
 {
     "icon": "temaki-transit",
     "fields": [
-        "name",
-        "ref_stop_position",
-        "network",
-        "operator",
-        "vehicles"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref_stop_position",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "network",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "vehicles",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "vertex"

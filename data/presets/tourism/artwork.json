@@ -1,15 +1,41 @@
 {
     "icon": "maki-art-gallery",
     "fields": [
-        "name",
-        "artwork_type",
-        "artist"
-    ],
-    "moreFields": [
-        "level",
-        "material",
-        "subject/wikidata",
-        "inscription"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "artwork_type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "artist",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "subject/wikidata",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "inscription",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

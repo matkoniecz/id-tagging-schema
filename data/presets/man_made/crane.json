@@ -1,13 +1,31 @@
 {
     "icon": "roentgen-crane",
     "fields": [
-        "operator",
-        "manufacturer",
-        "height",
-        "crane/type"
-    ],
-    "moreFields": [
-        "{man_made}"
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "crane/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "man_made",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -1,10 +1,26 @@
 {
     "icon": "iD-relation",
     "fields": [
-        "destination",
-        "destination/ref",
-        "destination/symbol",
-        "distance"
+        {
+            "type": "field",
+            "field": "destination",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "destination/ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "destination/symbol",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "distance",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "relation"

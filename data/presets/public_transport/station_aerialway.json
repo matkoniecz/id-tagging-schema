@@ -1,12 +1,26 @@
 {
     "icon": "temaki-board_gondola_lift",
     "fields": [
-        "{public_transport/station}",
-        "aerialway/access",
-        "aerialway/summer/access"
-    ],
-    "moreFields": [
-        "{public_transport/station}"
+        {
+            "type": "inherit",
+            "preset": "public_transport/station",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "aerialway/access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "aerialway/summer/access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "public_transport/station",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

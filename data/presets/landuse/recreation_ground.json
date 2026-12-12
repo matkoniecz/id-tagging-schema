@@ -4,11 +4,21 @@
         "area"
     ],
     "fields": [
-        "name"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "address"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "landuse": "recreation_ground"

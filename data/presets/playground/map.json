@@ -5,12 +5,26 @@
         "area"
     ],
     "fields": [
-        "subject/wikidata",
-        "surface"
-    ],
-    "moreFields": [
-        "colour",
-        "subject"
+        {
+            "type": "field",
+            "field": "subject/wikidata",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "subject",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "playground": "map"

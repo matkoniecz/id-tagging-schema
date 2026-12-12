@@ -1,10 +1,16 @@
 {
     "icon": "temaki-military_checkpoint",
     "fields": [
-        "name"
-    ],
-    "moreFields": [
-        "opening_hours"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

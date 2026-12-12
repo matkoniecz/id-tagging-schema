@@ -12,10 +12,16 @@
         "municipality"
     ],
     "fields": [
-        "{amenity/townhall}"
-    ],
-    "moreFields": [
-        "{amenity/townhall}"
+        {
+            "type": "inherit",
+            "preset": "amenity/townhall",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/townhall",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "amenity": "townhall",

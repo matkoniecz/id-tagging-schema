@@ -1,12 +1,30 @@
 {
     "fields": [
-        "internet_access",
-        "internet_access/fee"
-    ],
-    "moreFields": [
-        "internet_access",
-        "internet_access/fee",
-        "internet_access/ssid"
+        {
+            "type": "field",
+            "field": "internet_access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "internet_access/fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "internet_access",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "internet_access/fee",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "internet_access/ssid",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point"

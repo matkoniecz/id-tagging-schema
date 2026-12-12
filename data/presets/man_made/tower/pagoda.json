@@ -1,11 +1,21 @@
 {
     "icon": "fas-vihara",
     "fields": [
-        "{man_made/tower}"
-    ],
-    "moreFields": [
-        "{man_made/tower}",
-        "opening_hours"
+        {
+            "type": "inherit",
+            "preset": "man_made/tower",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "man_made/tower",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

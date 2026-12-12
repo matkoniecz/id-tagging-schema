@@ -16,10 +16,16 @@
         "shaving"
     ],
     "fields": [
-        "{shop/hairdresser}"
-    ],
-    "moreFields": [
-        "{shop/hairdresser}"
+        {
+            "type": "inherit",
+            "preset": "shop/hairdresser",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop/hairdresser",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "shop": "hairdresser",

@@ -1,12 +1,26 @@
 {
     "icon": "temaki-table_soccer",
     "fields": [
-        "name",
-        "lit",
-        "access_simple"
-    ],
-    "moreFields": [
-        "{leisure/pitch}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "leisure/pitch",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area",

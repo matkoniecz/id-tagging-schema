@@ -1,24 +1,86 @@
 {
     "icon": "fas-truck-loading",
     "fields": [
-        "ref",
-        "operator",
-        "access_simple",
-        "door"
-    ],
-    "moreFields": [
-        "address",
-        "dock/height",
-        "dock/width",
-        "door/height",
-        "door/width",
-        "colour",
-        "level",
-        "lit",
-        "maxheight",
-        "maxlength",
-        "maxwidth",
-        "wheelchair"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "door",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "dock/height",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "dock/width",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "door/height",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "door/width",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxheight",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxlength",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxwidth",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "vertex"

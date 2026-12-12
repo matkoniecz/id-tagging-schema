@@ -1,25 +1,91 @@
 {
     "icon": "temaki-atm2",
     "fields": [
-        "operator",
-        "network",
-        "cash_in",
-        "currency_multi",
-        "drive_through_common_for_atm"
-    ],
-    "moreFields": [
-        "branch_brand",
-        "ref",
-        "brand",
-        "covered",
-        "drive_through_uncommon_for_atm",
-        "height",
-        "indoor",
-        "level",
-        "lit",
-        "manufacturer",
-        "opening_hours",
-        "wheelchair"
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "network",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "cash_in",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "currency_multi",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "drive_through_common_for_atm",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "branch_brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "covered",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "drive_through_uncommon_for_atm",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "indoor",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

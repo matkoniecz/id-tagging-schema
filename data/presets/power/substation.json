@@ -1,16 +1,46 @@
 {
     "icon": "temaki-power",
     "fields": [
-        "name",
-        "substation",
-        "operator",
-        "building",
-        "voltage",
-        "ref"
-    ],
-    "moreFields": [
-        "address",
-        "gnis/feature_id-US"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "substation",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "voltage",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area",

@@ -1,7 +1,11 @@
 {
     "icon": "temaki-yield",
     "fields": [
-        "direction_vertex_dual"
+        {
+            "type": "field",
+            "field": "direction_vertex_dual",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "vertex"

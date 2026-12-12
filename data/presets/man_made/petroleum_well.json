@@ -1,13 +1,31 @@
 {
     "icon": "temaki-oil_well",
     "fields": [
-        "name",
-        "ref",
-        "operator",
-        "substance"
-    ],
-    "moreFields": [
-        "gnis/feature_id-US"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "substance",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

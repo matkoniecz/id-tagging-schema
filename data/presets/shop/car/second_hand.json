@@ -9,10 +9,16 @@
         "automotive"
     ],
     "fields": [
-        "{shop/car}"
-    ],
-    "moreFields": [
-        "{shop/car}"
+        {
+            "type": "inherit",
+            "preset": "shop/car",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop/car",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "shop": "car",

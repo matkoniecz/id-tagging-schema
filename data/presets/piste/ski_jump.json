@@ -1,11 +1,31 @@
 {
     "icon": "temaki-ski_jumping",
     "fields": [
-        "name",
-        "piste/type",
-        "ref",
-        "oneway_yes",
-        "lit"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "piste/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "oneway_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "line",

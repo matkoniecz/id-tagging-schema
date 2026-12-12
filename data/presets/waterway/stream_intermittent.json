@@ -1,10 +1,16 @@
 {
     "icon": "iD-waterway-stream",
     "fields": [
-        "{waterway/stream}"
-    ],
-    "moreFields": [
-        "{waterway/stream}"
+        {
+            "type": "inherit",
+            "preset": "waterway/stream",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "waterway/stream",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

@@ -1,15 +1,41 @@
 {
     "icon": "temaki-ruins",
     "fields": [
-        "name",
-        "archaeological_site",
-        "fortification_type",
-        "historic/civilization",
-        "inscription",
-        "access_simple"
-    ],
-    "moreFields": [
-        "{historic}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "archaeological_site",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fortification_type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "historic/civilization",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "inscription",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "historic",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -1,20 +1,66 @@
 {
     "icon": "far-credit-card",
     "fields": [
-        "name",
-        "brand",
-        "address",
-        "opening_hours",
-        "payment_multi"
-    ],
-    "moreFields": [
-        "branch_brand",
-        "ref",
-        "covered",
-        "currency_multi",
-        "indoor",
-        "level",
-        "wheelchair"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "brand",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "payment_multi",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "branch_brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "covered",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "currency_multi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "indoor",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point"

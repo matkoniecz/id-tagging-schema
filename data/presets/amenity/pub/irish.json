@@ -6,10 +6,16 @@
         "area"
     ],
     "fields": [
-        "{amenity/pub}"
-    ],
-    "moreFields": [
-        "{amenity/pub}"
+        {
+            "type": "inherit",
+            "preset": "amenity/pub",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/pub",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "amenity": "pub",

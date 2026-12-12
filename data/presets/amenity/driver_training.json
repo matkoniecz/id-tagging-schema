@@ -1,15 +1,41 @@
 {
     "icon": "maki-car",
     "fields": [
-        "name",
-        "operator",
-        "operator/type",
-        "address",
-        "opening_hours"
-    ],
-    "moreFields": [
-        "{@templates/poi}",
-        "license_classes"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/poi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "license_classes",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

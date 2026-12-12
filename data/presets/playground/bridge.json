@@ -6,12 +6,26 @@
         "area"
     ],
     "fields": [
-        "{playground}"
-    ],
-    "moreFields": [
-        "{playground}",
-        "length",
-        "width"
+        {
+            "type": "inherit",
+            "preset": "playground",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "playground",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "length",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "playground": "bridge"

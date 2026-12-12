@@ -1,11 +1,21 @@
 {
     "icon": "maki-hot-spring",
     "fields": [
-        "name",
-        "intermittent"
-    ],
-    "moreFields": [
-        "gnis/feature_id-US"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "intermittent",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

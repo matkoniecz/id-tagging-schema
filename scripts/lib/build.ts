@@ -440,8 +440,12 @@ function generatePresets(
     delete preset.name;
 
 
-    if (preset.moreFields) {
-      preset.moreFields.forEach(fieldID => { searchableFieldIDs[fieldID] = true; });
+    if (preset.fields) {
+      preset.fields.forEach(entry => {
+        if (entry.type === 'field' && !entry.visibleWhenEmpty && entry.searchable !== false) {
+          searchableFieldIDs[entry.field] = true;
+        }
+      });
     }
 
     presets[id] = preset;
@@ -1000,7 +1004,6 @@ function validateCategoryPresets(categories: AllCategories, presets: AllPresets)
 }
 
 function validatePresetFields(presets: AllPresets, fields: AllFields) {
-  const betweenBracketsRegex = /([^{]*?)(?=\})/;
   const maxFieldsBeforeError = 10;
 
   let usedFieldIDs = new Set();
@@ -1024,45 +1027,37 @@ function validatePresetFields(presets: AllPresets, fields: AllFields) {
       }
     }
 
-    // the keys for properties that contain arrays of field ids
-    let fieldKeys = ['fields', 'moreFields'] as const;
-    for (let fieldsKeyIndex in fieldKeys) {
-      let fieldsKey = fieldKeys[fieldsKeyIndex];
-      if (!preset[fieldsKey]) continue; // no fields are referenced, okay
-
-      for (let fieldIndex in preset[fieldsKey]) {
-        let fieldID = preset[fieldsKey][fieldIndex];
-        usedFieldIDs.add(fieldID);
-        let field = fields[fieldID];
-        if (field) {
-          if (field.geometry) {
-            let sharedGeometry = field.geometry.filter(value => preset.geometry.includes(value));
-            if (!sharedGeometry.length) {
-              process.stderr.write(`The preset "${presetID}" (${preset.name}) will never display the field "${fieldID}" since they don't share geometry types.\n`);
-              process.stdout.write('\n');
-              process.exit(1);
-            }
-          }
-
-        } else {
-          // no field found with this ID...
-
-          let regexResult = betweenBracketsRegex.exec(fieldID);
-          if (regexResult) {
-            let foreignPresetID = regexResult[0];
-            if (presets[foreignPresetID] === undefined) {
-              process.stderr.write(`Unknown preset "${foreignPresetID}" referenced in "${fieldsKey}" array of preset "${presetID}" (${preset.name})\n`);
-              process.stdout.write('\n');
-              process.exit(1);
-            }
-          } else {
-            process.stderr.write(`Unknown preset field "${fieldID}" in "${fieldsKey}" array of preset "${presetID}" (${preset.name})\n`);
-            process.stdout.write('\n');
-            process.exit(1);
-          }
+    for (let fieldIndex in preset.fields || []) {
+      let entry = preset.fields![fieldIndex];
+      if (entry.type === 'inherit') {
+        if (presets[entry.preset] === undefined) {
+          process.stderr.write(`Unknown preset "${entry.preset}" inherited in "fields" array of preset "${presetID}" (${preset.name})\n`);
+          process.stdout.write('\n');
+          process.exit(1);
         }
+        continue;
+      }
 
-
+      let fieldID = entry.field;
+      usedFieldIDs.add(fieldID);
+      let field = fields[fieldID];
+      if (!field) {
+        process.stderr.write(`Unknown preset field "${fieldID}" in "fields" array of preset "${presetID}" (${preset.name})\n`);
+        process.stdout.write('\n');
+        process.exit(1);
+      }
+      if (entry.visibleWhenEmpty && entry.searchable === false) {
+        process.stderr.write(`The preset "${presetID}" (${preset.name}) has field "${fieldID}" with both "visibleWhenEmpty": true and "searchable": false - "searchable" applies only to fields not visible when empty.\n`);
+        process.stdout.write('\n');
+        process.exit(1);
+      }
+      if (field.geometry) {
+        let sharedGeometry = field.geometry.filter(value => preset.geometry.includes(value));
+        if (!sharedGeometry.length) {
+          process.stderr.write(`The preset "${presetID}" (${preset.name}) will never display the field "${fieldID}" since they don't share geometry types.\n`);
+          process.stdout.write('\n');
+          process.exit(1);
+        }
       }
     }
 
@@ -1101,20 +1096,22 @@ function validatePresetFields(presets: AllPresets, fields: AllFields) {
 
 
     if (preset.fields) {
-      // since `moreFields` is available, check that `fields` doesn't get too cluttered
-      let fieldCount = preset.fields.length;
+      // since fields not visible when empty are available, check that visible fields don't get too cluttered
+      const visibleEntries = preset.fields.filter(entry => entry.visibleWhenEmpty);
+      let fieldCount = visibleEntries.length;
 
       if (fieldCount > maxFieldsBeforeError) {
         // Fields with `prerequisiteTag` or `geometry` may not always be shown,
         // so don't count them against the limits.
-        const alwaysShownFields = preset.fields.filter(fieldID => {
-          if (fields[fieldID]?.prerequisiteTag || fields[fieldID]?.geometry) return false;
+        const alwaysShownFields = visibleEntries.filter(entry => {
+          if (entry.type !== 'field') return true;
+          if (fields[entry.field]?.prerequisiteTag || fields[entry.field]?.geometry) return false;
           return true;
         });
         fieldCount = alwaysShownFields.length;
       }
       if (fieldCount > maxFieldsBeforeError) {
-        process.stderr.write(`${fieldCount} values in "fields" of "${preset.name}" (${presetID}). Limit: ${maxFieldsBeforeError}. Please move lower-priority fields to "moreFields".\n`);
+        process.stderr.write(`${fieldCount} values visible when empty in "fields" of "${preset.name}" (${presetID}). Limit: ${maxFieldsBeforeError}. Please change lower-priority fields to "visibleWhenEmpty": false.\n`);
         process.stdout.write('\n');
         process.exit(1);
       }

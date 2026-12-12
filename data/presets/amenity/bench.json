@@ -1,21 +1,71 @@
 {
     "icon": "temaki-bench",
     "fields": [
-        "backrest",
-        "armrest",
-        "material",
-        "seats"
-    ],
-    "moreFields": [
-        "colour",
-        "access_simple",
-        "direction",
-        "height",
-        "inscription",
-        "level",
-        "lit",
-        "manufacturer",
-        "operator"
+        {
+            "type": "field",
+            "field": "backrest",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "armrest",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "seats",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "direction",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "inscription",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

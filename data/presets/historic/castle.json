@@ -1,16 +1,46 @@
 {
     "icon": "roentgen-fort",
     "fields": [
-        "name",
-        "castle_type",
-        "building_area_yes",
-        "historic/civilization",
-        "access_simple",
-        "start_date"
-    ],
-    "moreFields": [
-        "{historic}",
-        "address"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "castle_type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "historic/civilization",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "start_date",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "historic",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

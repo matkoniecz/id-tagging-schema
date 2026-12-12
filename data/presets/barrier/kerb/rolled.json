@@ -1,11 +1,21 @@
 {
     "icon": "temaki-kerb-rolled",
     "fields": [
-        "{barrier/kerb}",
-        "kerb/height"
-    ],
-    "moreFields": [
-        "{barrier/kerb}"
+        {
+            "type": "inherit",
+            "preset": "barrier/kerb",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "kerb/height",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "barrier/kerb",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "vertex",

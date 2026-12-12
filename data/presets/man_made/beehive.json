@@ -5,14 +5,36 @@
         "area"
     ],
     "fields": [
-        "ref",
-        "operator",
-        "seasonal",
-        "height",
-        "colour"
-    ],
-    "moreFields": [
-        "manufacturer"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "seasonal",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": false
+        }
     ],
     "terms": [
         "apiary",

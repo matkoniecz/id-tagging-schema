@@ -9,10 +9,16 @@
         "bread"
     ],
     "fields": [
-        "{amenity/vending_machine}"
-    ],
-    "moreFields": [
-        "{amenity/vending_machine}"
+        {
+            "type": "inherit",
+            "preset": "amenity/vending_machine",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/vending_machine",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "amenity": "vending_machine",

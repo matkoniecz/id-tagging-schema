@@ -1,19 +1,61 @@
 {
     "icon": "temaki-sailboat",
     "fields": [
-        "name",
-        "operator",
-        "capacity",
-        "fee",
-        "payment_multi_fee",
-        "charge_fee"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "address",
-        "gnis/feature_id-US",
-        "seamark/harbour/category_marina",
-        "seamark/type"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "capacity",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "payment_multi_fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "charge_fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "seamark/harbour/category_marina",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "seamark/type",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area",

@@ -5,10 +5,16 @@
         "line"
     ],
     "fields": [
-        "{barrier/kerb}"
-    ],
-    "moreFields": [
-        "{barrier/kerb}"
+        {
+            "type": "inherit",
+            "preset": "barrier/kerb",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "barrier/kerb",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "barrier": "kerb",

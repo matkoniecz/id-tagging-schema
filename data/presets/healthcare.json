@@ -1,26 +1,96 @@
 {
     "icon": "maki-hospital",
     "fields": [
-        "name",
-        "healthcare",
-        "operator",
-        "healthcare/speciality",
-        "address",
-        "building_area",
-        "phone",
-        "website"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "branch_brand",
-        "brand",
-        "building/levels_building",
-        "gnis/feature_id-US",
-        "height_building",
-        "level",
-        "opening_hours",
-        "payment_multi",
-        "wheelchair"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "healthcare",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "healthcare/speciality",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "phone",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "website",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "branch_brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "building/levels_building",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "height_building",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "payment_multi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

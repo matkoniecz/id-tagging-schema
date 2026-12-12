@@ -1,11 +1,31 @@
 {
     "icon": "maki-entrance-alt1",
     "fields": [
-        "ref",
-        "door",
-        "access_simple",
-        "wheelchair",
-        "level"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "door",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "vertex"

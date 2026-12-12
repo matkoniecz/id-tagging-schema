@@ -7,11 +7,21 @@
         "highway": "traffic_signals"
     },
     "fields": [
-        "traffic_signals",
-        "traffic_signals/direction"
-    ],
-    "moreFields": [
-        "traffic_signals/countdown"
+        {
+            "type": "field",
+            "field": "traffic_signals",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "traffic_signals/direction",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "traffic_signals/countdown",
+            "visibleWhenEmpty": false
+        }
     ],
     "terms": [
         "light",

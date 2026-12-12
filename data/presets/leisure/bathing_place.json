@@ -9,13 +9,41 @@
     ],
     "icon": "pinhead-person_in_water",
     "fields": [
-        "name",
-        "access_simple",
-        "informal",
-        "shower",
-        "toilets",
-        "drinking_water_available",
-        "picnic_table"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "informal",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "shower",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "toilets",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "drinking_water_available",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "picnic_table",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

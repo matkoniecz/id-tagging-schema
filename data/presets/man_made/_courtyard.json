@@ -1,10 +1,16 @@
 {
     "icon": "maki-square-stroked",
     "fields": [
-        "name"
-    ],
-    "moreFields": [
-        "{man_made}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "man_made",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

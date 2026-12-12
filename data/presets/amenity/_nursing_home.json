@@ -1,8 +1,16 @@
 {
     "icon": "maki-wheelchair",
     "fields": [
-        "{amenity/social_facility}",
-        "wheelchair"
+        {
+            "type": "inherit",
+            "preset": "amenity/social_facility",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

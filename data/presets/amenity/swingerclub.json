@@ -1,13 +1,31 @@
 {
     "icon": "maki-heart",
     "fields": [
-        "{amenity/nightclub}",
-        "smoking"
-    ],
-    "moreFields": [
-        "{@templates/poi}",
-        "air_conditioning",
-        "fee"
+        {
+            "type": "inherit",
+            "preset": "amenity/nightclub",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "smoking",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/poi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "air_conditioning",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fee",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

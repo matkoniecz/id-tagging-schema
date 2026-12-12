@@ -1,12 +1,26 @@
 {
     "icon": "maki-suitcase",
     "fields": [
-        "{office}",
-        "religion",
-        "denomination"
-    ],
-    "moreFields": [
-        "{office}"
+        {
+            "type": "inherit",
+            "preset": "office",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "religion",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "denomination",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "office",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

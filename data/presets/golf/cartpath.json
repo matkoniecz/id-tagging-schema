@@ -1,10 +1,26 @@
 {
     "icon": "temaki-golf_cart",
     "fields": [
-        "name",
-        "highway_cartpath",
-        "{golf/path}",
-        "maxspeed"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "highway_cartpath",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "golf/path",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "maxspeed",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "line"

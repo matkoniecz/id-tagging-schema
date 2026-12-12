@@ -1,12 +1,26 @@
 {
     "icon": "maki-wetland",
     "fields": [
-        "{natural/wetland}",
-        "salt",
-        "tidal"
-    ],
-    "moreFields": [
-        "{natural/wetland}"
+        {
+            "type": "inherit",
+            "preset": "natural/wetland",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "salt",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "tidal",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "natural/wetland",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

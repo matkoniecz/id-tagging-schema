@@ -1,11 +1,21 @@
 {
     "icon": "pinhead-shopping_bag_with_heart",
     "fields": [
-        "{shop}",
-        "second_hand"
-    ],
-    "moreFields": [
-        "{shop}"
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "second_hand",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -7,14 +7,36 @@
         "area"
     ],
     "fields": [
-        "name",
-        "operator",
-        "gnis/feature_id-US",
-        "height",
-        "material"
-    ],
-    "moreFields": [
-        "seamark/type"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "seamark/type",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "waterway": "dam"

@@ -1,7 +1,11 @@
 {
     "icon": "temaki-ski_jumping",
     "fields": [
-        "height"
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "vertex"

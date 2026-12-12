@@ -1,19 +1,61 @@
 {
     "icon": "temaki-boat_rental",
     "fields": [
-        "name",
-        "operator",
-        "operator/type",
-        "opening_hours",
-        "fee",
-        "payment_multi_fee",
-        "charge_fee",
-        "boat_rental_types"
-    ],
-    "moreFields": [
-        "{@templates/poi}",
-        "access_simple",
-        "address"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "payment_multi_fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "charge_fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "boat_rental_types",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/poi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

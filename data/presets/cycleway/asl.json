@@ -1,9 +1,21 @@
 {
     "icon": "maki-bicycle",
     "fields": [
-        "ref",
-        "direction_vertex",
-        "width"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "direction_vertex",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "vertex"

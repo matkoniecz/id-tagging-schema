@@ -5,7 +5,11 @@
         "vertex"
     ],
     "fields": [
-        "ref"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "railway": "turntable"

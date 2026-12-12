@@ -1,6 +1,10 @@
 {
     "fields": [
-        "addr/interpolation"
+        {
+            "type": "field",
+            "field": "addr/interpolation",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "line"

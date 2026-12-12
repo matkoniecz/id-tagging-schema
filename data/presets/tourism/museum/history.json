@@ -14,10 +14,16 @@
         "institution"
     ],
     "fields": [
-        "{tourism/museum}"
-    ],
-    "moreFields": [
-        "{tourism/museum}"
+        {
+            "type": "inherit",
+            "preset": "tourism/museum",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "tourism/museum",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "tourism": "museum",

@@ -1,8 +1,16 @@
 {
     "icon": "roentgen-golf_tee",
     "fields": [
-        "tee",
-        "surface"
+        {
+            "type": "field",
+            "field": "tee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "vertex",

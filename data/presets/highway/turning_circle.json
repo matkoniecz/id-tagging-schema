@@ -4,7 +4,11 @@
         "vertex"
     ],
     "fields": [
-        "turning_circle"
+        {
+            "type": "field",
+            "field": "turning_circle",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "highway": "turning_circle"

@@ -1,11 +1,21 @@
 {
     "icon": "temaki-army_tent",
     "fields": [
-        "name",
-        "building_area"
-    ],
-    "moreFields": [
-        "{landuse/military}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "landuse/military",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -1,13 +1,31 @@
 {
     "icon": "fas-apple-alt",
     "fields": [
-        "{shop}",
-        "organic"
-    ],
-    "moreFields": [
-        "{shop}",
-        "fhrs/id-GB",
-        "self_service"
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "organic",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fhrs/id-GB",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "self_service",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

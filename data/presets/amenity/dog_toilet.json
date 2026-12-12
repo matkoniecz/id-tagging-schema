@@ -1,18 +1,56 @@
 {
     "icon": "maki-dog-park",
     "fields": [
-        "name",
-        "operator",
-        "operator/type",
-        "address",
-        "access_simple",
-        "website"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "dog_yes",
-        "gnis/feature_id-US",
-        "ref"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "website",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "dog_yes",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area",

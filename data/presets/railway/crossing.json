@@ -1,13 +1,31 @@
 {
     "icon": "temaki-crossing_rail_striped",
     "fields": [
-        "crossing",
-        "crossing/barrier",
-        "crossing/bell",
-        "crossing/light"
-    ],
-    "moreFields": [
-        "crossing/markings"
+        {
+            "type": "field",
+            "field": "crossing",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "crossing/barrier",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "crossing/bell",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "crossing/light",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "crossing/markings",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "vertex"

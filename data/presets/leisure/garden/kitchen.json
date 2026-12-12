@@ -4,18 +4,56 @@
         "area"
     ],
     "fields": [
-        "name",
-        "garden/type",
-        "operator",
-        "operator/type"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "access_simple",
-        "charge_fee",
-        "fee",
-        "gnis/feature_id-US",
-        "payment_multi_fee"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "garden/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "charge_fee",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fee",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "payment_multi_fee",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "leisure": "garden",

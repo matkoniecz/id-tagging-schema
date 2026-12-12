@@ -5,7 +5,11 @@
         "vertex"
     ],
     "fields": [
-        "direction"
+        {
+            "type": "field",
+            "field": "direction",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "highway": "traffic_mirror"

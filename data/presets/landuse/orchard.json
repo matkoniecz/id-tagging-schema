@@ -1,14 +1,36 @@
 {
     "icon": "maki-park",
     "fields": [
-        "name",
-        "operator",
-        "trees"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "address",
-        "species/wikidata"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "trees",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "species/wikidata",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

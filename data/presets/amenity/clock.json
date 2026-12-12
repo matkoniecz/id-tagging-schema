@@ -1,20 +1,66 @@
 {
     "icon": "temaki-clock",
     "fields": [
-        "name",
-        "support",
-        "display",
-        "visibility",
-        "date",
-        "faces"
-    ],
-    "moreFields": [
-        "covered",
-        "height",
-        "indoor",
-        "level",
-        "lit",
-        "manufacturer"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "support",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "display",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "visibility",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "date",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "faces",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "covered",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "indoor",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

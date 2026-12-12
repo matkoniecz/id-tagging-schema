@@ -1,11 +1,21 @@
 {
     "icon": "temaki-propane_tank",
     "fields": [
-        "{shop}",
-        "fuel/fuel_multi"
-    ],
-    "moreFields": [
-        "{shop}"
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fuel/fuel_multi",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

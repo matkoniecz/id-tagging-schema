@@ -1,7 +1,11 @@
 {
     "icon": "fas-plane",
     "fields": [
-        "ref_aeroway_gate"
+        {
+            "type": "field",
+            "field": "ref_aeroway_gate",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

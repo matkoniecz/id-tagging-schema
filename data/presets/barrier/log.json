@@ -1,10 +1,16 @@
 {
     "icon": "roentgen-log_lying",
     "fields": [
-        "access"
-    ],
-    "moreFields": [
-        "{barrier}"
+        {
+            "type": "field",
+            "field": "access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "barrier",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "vertex",

@@ -7,12 +7,26 @@
     },
     "icon": "maki-bank",
     "fields": [
-        "{office}"
-    ],
-    "moreFields": [
-        "{office}",
-        "currency_multi",
-        "payment_multi"
+        {
+            "type": "inherit",
+            "preset": "office",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "office",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "currency_multi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "payment_multi",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

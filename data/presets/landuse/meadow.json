@@ -4,7 +4,11 @@
         "area"
     ],
     "fields": [
-        "name"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "landuse": "meadow"

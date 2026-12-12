@@ -1,34 +1,136 @@
 {
     "icon": "maki-shop",
     "fields": [
-        "name",
-        "shop",
-        "operator",
-        "address",
-        "building_area_yes",
-        "opening_hours",
-        "payment_multi",
-        "website"
-    ],
-    "moreFields": [
-        "phone",
-        "{@templates/internet_access}",
-        "{@templates/poi}",
-        "air_conditioning",
-        "branch_brand",
-        "brand",
-        "building/levels_building",
-        "changing_table",
-        "currency_multi",
-        "height_building",
-        "kids_area",
-        "kids_area/indoor",
-        "kids_area/outdoor",
-        "second_hand",
-        "stroller",
-        "toilets",
-        "toilets/wheelchair",
-        "toilets/menstrual_products_poi"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "shop",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "payment_multi",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "website",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "phone",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/internet_access",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/poi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "air_conditioning",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "branch_brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "building/levels_building",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "changing_table",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "currency_multi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "height_building",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "kids_area",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "kids_area/indoor",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "kids_area/outdoor",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "second_hand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "stroller",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toilets",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toilets/wheelchair",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toilets/menstrual_products_poi",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

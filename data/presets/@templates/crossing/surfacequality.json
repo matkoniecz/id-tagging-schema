@@ -1,7 +1,15 @@
 {
     "fields": [
-        "surface",
-        "smoothness"
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "smoothness",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "line"

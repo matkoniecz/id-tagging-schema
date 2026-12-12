@@ -1,7 +1,11 @@
 {
     "icon": "fas-hand",
     "fields": [
-        "enforcement"
+        {
+            "type": "field",
+            "field": "enforcement",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "relation"

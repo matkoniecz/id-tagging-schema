@@ -1,10 +1,16 @@
 {
     "icon": "temaki-radiation",
     "fields": [
-        "{power/plant}"
-    ],
-    "moreFields": [
-        "{power/plant}"
+        {
+            "type": "inherit",
+            "preset": "power/plant",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "power/plant",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

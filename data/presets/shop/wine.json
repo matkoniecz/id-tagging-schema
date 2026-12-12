@@ -1,12 +1,26 @@
 {
     "icon": "maki-alcohol-shop",
     "fields": [
-        "{shop}"
-    ],
-    "moreFields": [
-        "{shop}",
-        "fhrs/id-GB",
-        "min_age"
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fhrs/id-GB",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "min_age",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

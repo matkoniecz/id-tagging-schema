@@ -1,20 +1,66 @@
 {
     "icon": "maki-horse-riding",
     "fields": [
-        "name",
-        "ref_route",
-        "operator",
-        "network_horse",
-        "network/type",
-        "from",
-        "to",
-        "via"
-    ],
-    "moreFields": [
-        "ascent",
-        "colour",
-        "descent",
-        "distance"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref_route",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "network_horse",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "network/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "from",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "to",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "via",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ascent",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "descent",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "distance",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "relation"

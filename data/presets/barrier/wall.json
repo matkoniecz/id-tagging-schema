@@ -1,12 +1,26 @@
 {
     "icon": "temaki-wall",
     "fields": [
-        "wall",
-        "height",
-        "material"
-    ],
-    "moreFields": [
-        "{barrier}"
+        {
+            "type": "field",
+            "field": "wall",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "barrier",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line",

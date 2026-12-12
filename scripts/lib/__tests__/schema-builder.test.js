@@ -149,7 +149,7 @@ describe('schema-builder', () => {
       },
       'data/presets/_natural.json': {
         fields: [
-          'natural'
+          { type: 'field', field: 'natural', visibleWhenEmpty: true }
         ],
         tags: {
           natural: '*'
@@ -160,12 +160,10 @@ describe('schema-builder', () => {
       },
       'data/presets/natural/water.json': {
         fields: [
-          'water_quality',
-          'color_water'
-        ],
-        moreFields: [
-          'salt',
-          'swimming'
+          { type: 'field', field: 'water_quality', visibleWhenEmpty: true },
+          { type: 'field', field: 'color_water', visibleWhenEmpty: true },
+          { type: 'field', field: 'salt', visibleWhenEmpty: false },
+          { type: 'field', field: 'swimming', visibleWhenEmpty: false, searchable: false }
         ],
         tags: {
           natural: 'water'
@@ -190,8 +188,9 @@ describe('schema-builder', () => {
       },
       'data/presets/natural/water/lake.json': {
         fields: [
-          'water_quality_multi',
-          'color_water'
+          { type: 'inherit', preset: 'natural/water', visibleWhenEmpty: false },
+          { type: 'field', field: 'water_quality_multi', visibleWhenEmpty: true },
+          { type: 'field', field: 'color_water', visibleWhenEmpty: true }
         ],
         tags: {
           natural: 'water',

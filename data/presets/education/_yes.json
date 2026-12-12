@@ -1,12 +1,26 @@
 {
     "icon": "temaki-school",
     "fields": [
-        "name",
-        "education",
-        "{education}"
-    ],
-    "moreFields": [
-        "{education}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "education",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "education",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "education",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

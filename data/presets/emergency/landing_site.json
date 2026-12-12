@@ -1,9 +1,21 @@
 {
     "icon": "maki-heliport",
     "fields": [
-        "name",
-        "operator",
-        "surface"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

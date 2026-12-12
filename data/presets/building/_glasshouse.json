@@ -4,10 +4,16 @@
         "area"
     ],
     "fields": [
-        "{building/greenhouse}"
-    ],
-    "moreFields": [
-        "{building/greenhouse}"
+        {
+            "type": "inherit",
+            "preset": "building/greenhouse",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "building/greenhouse",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "building": "glasshouse"

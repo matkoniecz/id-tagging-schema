@@ -1,16 +1,46 @@
 {
     "icon": "temaki-cairn",
     "fields": [
-        "height",
-        "ele",
-        "ele_node",
-        "check_date"
-    ],
-    "moreFields": [
-        "colour",
-        "material",
-        "operator",
-        "ref"
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ele",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ele_node",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "check_date",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -1,9 +1,21 @@
 {
     "icon": "maki-water",
     "fields": [
-        "name",
-        "basin",
-        "intermittent_yes"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "basin",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "intermittent_yes",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "area"

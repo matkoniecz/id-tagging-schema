@@ -1,21 +1,71 @@
 {
     "icon": "maki-playground",
     "fields": [
-        "name",
-        "operator",
-        "surface",
-        "access_simple",
-        "min_age",
-        "max_age"
-    ],
-    "moreFields": [
-        "playground/theme",
-        "blind",
-        "dog",
-        "gnis/feature_id-US",
-        "indoor",
-        "opening_hours",
-        "wheelchair"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "min_age",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "max_age",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "playground/theme",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "blind",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "dog",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "indoor",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area",

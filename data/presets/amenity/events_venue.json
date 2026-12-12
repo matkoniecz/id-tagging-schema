@@ -1,20 +1,66 @@
 {
     "icon": "fas-users",
     "fields": [
-        "name",
-        "operator",
-        "building_area_yes",
-        "address",
-        "website",
-        "{@templates/internet_access}"
-    ],
-    "moreFields": [
-        "{@templates/internet_access}",
-        "{@templates/poi}",
-        "air_conditioning",
-        "fhrs/id-GB",
-        "min_age",
-        "smoking"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "website",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/internet_access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/internet_access",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/poi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "air_conditioning",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fhrs/id-GB",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "min_age",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "smoking",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -1,11 +1,21 @@
 {
     "icon": "temaki-train_steam",
     "fields": [
-        "railway",
-        "{railway/light_rail}"
-    ],
-    "moreFields": [
-        "{railway/light_rail}"
+        {
+            "type": "field",
+            "field": "railway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "railway/light_rail",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "railway/light_rail",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

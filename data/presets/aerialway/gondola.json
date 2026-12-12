@@ -4,16 +4,46 @@
         "line"
     ],
     "fields": [
-        "name",
-        "oneway",
-        "aerialway/occupancy",
-        "aerialway/capacity",
-        "aerialway/duration",
-        "aerialway/bubble",
-        "aerialway/heating"
-    ],
-    "moreFields": [
-        "{aerialway}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "oneway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "aerialway/occupancy",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "aerialway/capacity",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "aerialway/duration",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "aerialway/bubble",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "aerialway/heating",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "aerialway",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "aerialway": "gondola"

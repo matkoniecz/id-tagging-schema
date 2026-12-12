@@ -5,10 +5,16 @@
         "area"
     ],
     "fields": [
-        "{man_made/street_cabinet}"
-    ],
-    "moreFields": [
-        "{man_made/street_cabinet}"
+        {
+            "type": "inherit",
+            "preset": "man_made/street_cabinet",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "man_made/street_cabinet",
+            "visibleWhenEmpty": false
+        }
     ],
     "terms": [
         "letter storage",

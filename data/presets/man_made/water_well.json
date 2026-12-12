@@ -1,14 +1,36 @@
 {
     "icon": "temaki-well_pump_manual",
     "fields": [
-        "ref",
-        "operator",
-        "drinking_water",
-        "pump",
-        "access_simple"
-    ],
-    "moreFields": [
-        "gnis/feature_id-US"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "drinking_water",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "pump",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

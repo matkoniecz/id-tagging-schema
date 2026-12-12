@@ -1,15 +1,41 @@
 {
     "icon": "maki-religious-christian",
     "fields": [
-        "name",
-        "material",
-        "height",
-        "ele_node",
-        "inscription",
-        "direction"
-    ],
-    "moreFields": [
-        "{man_made}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ele_node",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "inscription",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "direction",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "man_made",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

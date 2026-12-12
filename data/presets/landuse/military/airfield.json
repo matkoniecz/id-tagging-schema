@@ -1,12 +1,26 @@
 {
     "icon": "temaki-fighter_jet",
     "fields": [
-        "name",
-        "iata",
-        "icao"
-    ],
-    "moreFields": [
-        "{landuse/military}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "iata",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "icao",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "landuse/military",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

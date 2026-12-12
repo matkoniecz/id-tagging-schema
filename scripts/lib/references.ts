@@ -1,4 +1,4 @@
-import type { AllFields, AllPresets, References, TStrings } from './types.def.ts';
+import type { AllFields, AllPresets, PresetFieldsEntry, References, TStrings } from './types.def.ts';
 
 export function isReference(string: string) {
   return string.startsWith('{') && string.endsWith('}');
@@ -13,39 +13,41 @@ export function dereferenceUntranslatedContent(presets: AllPresets, fields: AllF
   for (const presetID in presets) {
     const preset = presets[presetID];
 
-    // fields and moreFields can reference other presets
-    for (const prop of ['fields', 'moreFields'] as const) {
-      if (!preset[prop]) continue;
-      for (let i = 0; i < preset[prop].length; i++) {
-        const otherPresetID = preset[prop][i];
-        if (isReference(otherPresetID)) {
-          const referencedPreset = presets[otherPresetID.slice(1, -1)];
+    // fields can include fields of other presets via entries of type `inherit`
+    if (preset.fields) {
+      const presetFields = preset.fields;
+      for (let i = 0; i < presetFields.length; i++) {
+        const entry = presetFields[i];
+        if (entry.type === 'inherit') {
+          const referencedPreset = presets[entry.preset];
 
           if (!referencedPreset) {
             throw new Error(
-              `Preset “${presetID}” references “${otherPresetID}” in ${prop}.${i}, but there is no such preset.`,
+              `Preset “${presetID}” inherits from “${entry.preset}” in fields.${i}, but there is no such preset.`,
             );
           }
 
-          // preset (A) references the fields / moreFields of preset (B), but (B) does not
+          // preset (A) inherits the fields of preset (B), but (B) does not
           // define them. We silently and intentionally skip this, as it allows presets
-          // to specify fields and moreFields inheritance even while parent has no such field yet.
-          // Otherwise defining for example new moreFields would require checking all children presets
+          // to specify fields inheritance even while parent has no such field yet.
+          // Otherwise defining for example new fields would require checking all children presets
           // whether inheritance should be added there.
-          if (!referencedPreset[prop]) {
-            preset[prop].splice(i--, 1);
+          if (!referencedPreset.fields) {
+            presetFields.splice(i--, 1);
             continue;
           }
 
-          // Skip fields and moreFields for the keys which define the preset.
+          // Skip fields for the keys which define the preset.
           // These are usually `typeCombo` fields like `shop=*`
-          function shouldInherit(fieldId: string) {
+          function shouldInherit(inherited: PresetFieldsEntry) {
             // shouldInherit is called recursively as references are expanded.
-            // if this field is reference, skip it for now. It will be
-            // processed again in the next loop iteration, until it is no longer a reference.
-            if (isReference(fieldId)) return true;
+            // if this field is an inherit entry, keep it for now. It will be
+            // processed again in the next loop iteration, until it is no longer an inherit entry.
+            if (inherited.type === 'inherit') return inherited.visibleWhenEmpty === entry.visibleWhenEmpty;
 
-            const field = fields[fieldId];
+            if (inherited.visibleWhenEmpty !== entry.visibleWhenEmpty) return false;
+
+            const field = fields[inherited.field];
             if (!field.key) return true;
 
             if (
@@ -60,8 +62,7 @@ export function dereferenceUntranslatedContent(presets: AllPresets, fields: AllF
             }
 
             if (
-              preset.fields?.some(originalField => field.key === fields[originalField]?.key) ||
-              preset.moreFields?.some(originalField => field.key === fields[originalField]?.key)
+              presetFields.some(original => original.type === 'field' && field.key === fields[original.field]?.key)
             ) {
               // current preset already has a field for this field
               return false;
@@ -72,7 +73,7 @@ export function dereferenceUntranslatedContent(presets: AllPresets, fields: AllF
 
           // replace the reference with what the referenced preset defined. decrement i to reprocess this array index.
           // this is necessary as it can also be a reference
-          preset[prop].splice(i--, 1, ...referencedPreset[prop].filter(shouldInherit));
+          presetFields.splice(i--, 1, ...referencedPreset.fields.filter(shouldInherit));
         }
       }
     }

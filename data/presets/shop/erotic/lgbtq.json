@@ -10,10 +10,16 @@
         "sex"
     ],
     "fields": [
-        "{shop/erotic}"
-    ],
-    "moreFields": [
-        "{shop/erotic}"
+        {
+            "type": "inherit",
+            "preset": "shop/erotic",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop/erotic",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "shop": "erotic",

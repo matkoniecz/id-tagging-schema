@@ -1,7 +1,15 @@
 {
-    "moreFields": [
-        "smoothness",
-        "lit"
+    "fields": [
+        {
+            "type": "field",
+            "field": "smoothness",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

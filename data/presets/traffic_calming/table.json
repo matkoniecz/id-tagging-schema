@@ -1,8 +1,16 @@
 {
     "icon": "temaki-speed_table",
     "fields": [
-        "surface",
-        "direction_vertex"
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "direction_vertex",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "vertex"

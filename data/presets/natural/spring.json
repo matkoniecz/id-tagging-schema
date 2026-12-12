@@ -1,12 +1,26 @@
 {
     "icon": "maki-water",
     "fields": [
-        "name",
-        "drinking_water",
-        "intermittent"
-    ],
-    "moreFields": [
-        "{natural}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "drinking_water",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "intermittent",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "natural",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

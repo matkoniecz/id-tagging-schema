@@ -1,11 +1,31 @@
 {
     "icon": "maki-drinking-water",
     "fields": [
-        "operator",
-        "fee",
-        "payment_multi_fee",
-        "charge_fee",
-        "opening_hours"
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "payment_multi_fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "charge_fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

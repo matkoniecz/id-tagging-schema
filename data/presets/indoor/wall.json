@@ -1,8 +1,16 @@
 {
     "icon": "temaki-wall",
     "fields": [
-        "level",
-        "height"
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "line"

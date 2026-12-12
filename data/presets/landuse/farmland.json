@@ -1,15 +1,41 @@
 {
     "icon": "fas-tractor",
     "fields": [
-        "name",
-        "operator",
-        "crop",
-        "produce"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "address",
-        "irrigation_pivot"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "crop",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "produce",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "irrigation_pivot",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

@@ -4,10 +4,16 @@
         "point"
     ],
     "fields": [
-        "{leisure/picnic_table}"
-    ],
-    "moreFields": [
-        "{leisure/picnic_table}"
+        {
+            "type": "inherit",
+            "preset": "leisure/picnic_table",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "leisure/picnic_table",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "leisure": "picnic_table",

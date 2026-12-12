@@ -6,10 +6,16 @@
         "area"
     ],
     "fields": [
-        "direction"
-    ],
-    "moreFields": [
-        "level"
+        {
+            "type": "field",
+            "field": "direction",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "tourism": "viewpoint"

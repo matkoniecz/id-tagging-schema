@@ -6,10 +6,16 @@
         "area"
     ],
     "fields": [
-        "name"
-    ],
-    "moreFields": [
-        "{natural}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "natural",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "natural": "bay"

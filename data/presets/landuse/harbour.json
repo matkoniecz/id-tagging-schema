@@ -1,12 +1,26 @@
 {
     "icon": "maki-harbor",
     "fields": [
-        "name",
-        "operator"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "address"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

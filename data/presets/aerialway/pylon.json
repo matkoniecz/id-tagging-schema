@@ -5,10 +5,16 @@
         "vertex"
     ],
     "fields": [
-        "ref"
-    ],
-    "moreFields": [
-        "{aerialway}"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "aerialway",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "aerialway": "pylon"

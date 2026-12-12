@@ -14,15 +14,41 @@
         "rolls"
     ],
     "fields": [
-        "{shop}"
-    ],
-    "moreFields": [
-        "{shop}",
-        "diet_multi",
-        "fhrs/id-GB",
-        "indoor_seating",
-        "outdoor_seating",
-        "self_service"
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "diet_multi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fhrs/id-GB",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "indoor_seating",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "outdoor_seating",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "self_service",
+            "visibleWhenEmpty": false
+        }
     ],
     "name": "Bakery"
 }

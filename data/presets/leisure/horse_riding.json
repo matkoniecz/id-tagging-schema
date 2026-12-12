@@ -1,19 +1,61 @@
 {
     "icon": "maki-horse-riding",
     "fields": [
-        "name",
-        "access_simple",
-        "operator",
-        "address"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "contact/facebook",
-        "contact/instagram",
-        "contact/mastodon",
-        "gnis/feature_id-US",
-        "opening_hours",
-        "payment_multi"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "contact/facebook",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "contact/instagram",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "contact/mastodon",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "payment_multi",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

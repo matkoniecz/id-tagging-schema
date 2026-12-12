@@ -1,42 +1,176 @@
 {
     "icon": "maki-campsite",
     "fields": [
-        "name",
-        "operator",
-        "camp_site",
-        "address",
-        "access_simple",
-        "capacity/persons",
-        "tents",
-        "capacity/tents",
-        "caravans",
-        "capacity/caravans",
-        "static_caravans",
-        "fee",
-        "payment_multi_fee",
-        "charge_fee"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "{@templates/internet_access}",
-        "backcountry",
-        "dog",
-        "drinking_water_available",
-        "gnis/feature_id-US",
-        "group_only",
-        "cabins",
-        "nudism",
-        "openfire",
-        "opening_hours",
-        "picnic_table",
-        "power_supply",
-        "ref/vatin",
-        "reservation",
-        "sanitary_dump_station",
-        "shower",
-        "stars",
-        "toilets",
-        "wheelchair"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "camp_site",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "capacity/persons",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "tents",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "capacity/tents",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "caravans",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "capacity/caravans",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "static_caravans",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "payment_multi_fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "charge_fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/internet_access",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "backcountry",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "dog",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "drinking_water_available",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "group_only",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "cabins",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "nudism",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "openfire",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "picnic_table",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "power_supply",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "ref/vatin",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "reservation",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "sanitary_dump_station",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "shower",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "stars",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toilets",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

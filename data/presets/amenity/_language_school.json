@@ -1,10 +1,16 @@
 {
     "icon": "temaki-school",
     "fields": [
-        "{education/language_school}"
-    ],
-    "moreFields": [
-        "{education/language_school}"
+        {
+            "type": "inherit",
+            "preset": "education/language_school",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "education/language_school",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

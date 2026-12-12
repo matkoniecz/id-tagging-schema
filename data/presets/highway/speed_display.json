@@ -5,12 +5,26 @@
         "vertex"
     ],
     "fields": [
-        "direction_point",
-        "direction_vertex",
-        "maxspeed"
-    ],
-    "moreFields": [
-        "maxspeed/advisory"
+        {
+            "type": "field",
+            "field": "direction_point",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "direction_vertex",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "maxspeed",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "maxspeed/advisory",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "highway": "speed_display"

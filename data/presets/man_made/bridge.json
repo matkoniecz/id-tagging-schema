@@ -1,16 +1,46 @@
 {
     "icon": "maki-bridge",
     "fields": [
-        "name",
-        "bridge_combo",
-        "layer",
-        "ref_bridge_number"
-    ],
-    "moreFields": [
-        "gnis/feature_id-US",
-        "manufacturer",
-        "material",
-        "seamark/type"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "bridge_combo",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "layer",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref_bridge_number",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "seamark/type",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

@@ -1,15 +1,41 @@
 {
     "icon": "temaki-windpump",
     "fields": [
-        "ref",
-        "operator",
-        "height",
-        "material",
-        "manufacturer",
-        "lit"
-    ],
-    "moreFields": [
-        "{man_made}"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "man_made",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point"

@@ -1,25 +1,91 @@
 {
     "icon": "temaki-sign_and_bench",
     "fields": [
-        "name",
-        "ref_stop_position",
-        "network",
-        "operator",
-        "vehicles",
-        "departures_board",
-        "shelter"
-    ],
-    "moreFields": [
-        "bench",
-        "bin",
-        "gnis/feature_id-US",
-        "covered",
-        "indoor",
-        "layer",
-        "level",
-        "lit",
-        "tactile_paving",
-        "wheelchair"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref_stop_position",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "network",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "vehicles",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "departures_board",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "shelter",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "bench",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "bin",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "covered",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "indoor",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "layer",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "tactile_paving",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point"

@@ -1,14 +1,36 @@
 {
     "icon": "maki-park-alt1",
     "fields": [
-        "name",
-        "leaf_type",
-        "leaf_cycle",
-        "produce"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "address"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "leaf_type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "leaf_cycle",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "produce",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

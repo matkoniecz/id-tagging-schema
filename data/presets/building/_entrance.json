@@ -4,10 +4,16 @@
         "vertex"
     ],
     "fields": [
-        "{building}"
-    ],
-    "moreFields": [
-        "{building}"
+        {
+            "type": "inherit",
+            "preset": "building",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "building",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "building": "entrance"

@@ -1,10 +1,16 @@
 {
     "icon": "iD-waterway-ditch",
     "fields": [
-        "{waterway/drain}"
-    ],
-    "moreFields": [
-        "{waterway/drain}"
+        {
+            "type": "inherit",
+            "preset": "waterway/drain",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "waterway/drain",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

@@ -1,12 +1,26 @@
 {
     "icon": "roentgen-buses",
     "fields": [
-        "name",
-        "operator",
-        "depot"
-    ],
-    "moreFields": [
-        "{landuse/industrial}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "depot",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "landuse/industrial",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

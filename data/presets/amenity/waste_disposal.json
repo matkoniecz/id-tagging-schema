@@ -1,19 +1,61 @@
 {
     "icon": "fas-dumpster",
     "fields": [
-        "operator",
-        "waste",
-        "collection_times",
-        "access_simple"
-    ],
-    "moreFields": [
-        "branch_brand",
-        "brand",
-        "colour",
-        "count",
-        "height",
-        "manufacturer",
-        "material"
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "waste",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "collection_times",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "branch_brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "count",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

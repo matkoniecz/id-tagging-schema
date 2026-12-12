@@ -6,10 +6,16 @@
         "area"
     ],
     "fields": [
-        "{amenity/bicycle_parking}"
-    ],
-    "moreFields": [
-        "{amenity/bicycle_parking}"
+        {
+            "type": "inherit",
+            "preset": "amenity/bicycle_parking",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/bicycle_parking",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "amenity": "bicycle_parking",

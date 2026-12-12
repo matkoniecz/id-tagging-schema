@@ -4,10 +4,16 @@
         "line"
     ],
     "fields": [
-        "{highway/service}"
-    ],
-    "moreFields": [
-        "{highway/service}"
+        {
+            "type": "inherit",
+            "preset": "highway/service",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "highway/service",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "highway": "service",

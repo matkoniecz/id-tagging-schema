@@ -1,20 +1,66 @@
 {
     "icon": "maki-town-hall",
     "fields": [
-        "community_centre",
-        "name",
-        "operator",
-        "operator/type",
-        "address",
-        "building_area_yes",
-        "opening_hours",
-        "website"
-    ],
-    "moreFields": [
-        "{@templates/poi}",
-        "air_conditioning",
-        "baby_feeding",
-        "polling_station"
+        {
+            "type": "field",
+            "field": "community_centre",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "website",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/poi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "air_conditioning",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "baby_feeding",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "polling_station",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

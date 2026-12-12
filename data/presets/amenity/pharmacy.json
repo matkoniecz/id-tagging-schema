@@ -1,21 +1,71 @@
 {
     "icon": "maki-pharmacy",
     "fields": [
-        "name",
-        "operator",
-        "address",
-        "building_area_yes",
-        "opening_hours",
-        "dispensing",
-        "drive_through",
-        "opening_hours/drive_through",
-        "phone",
-        "website"
-    ],
-    "moreFields": [
-        "{@templates/poi}",
-        "branch_brand",
-        "brand"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "dispensing",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "drive_through",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours/drive_through",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "phone",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "website",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/poi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "branch_brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "brand",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

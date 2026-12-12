@@ -1,11 +1,21 @@
 {
     "icon": "maki-bicycle",
     "fields": [
-        "{shop}",
-        "service/bicycle"
-    ],
-    "moreFields": [
-        "{shop}"
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "service/bicycle",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

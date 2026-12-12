@@ -1,13 +1,31 @@
 {
     "icon": "maki-water",
     "fields": [
-        "name",
-        "operator",
-        "water",
-        "covered"
-    ],
-    "moreFields": [
-        "ref"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "water",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "covered",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

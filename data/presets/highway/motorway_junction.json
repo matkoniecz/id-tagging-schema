@@ -1,8 +1,16 @@
 {
     "icon": "temaki-junction",
     "fields": [
-        "ref_highway_junction",
-        "name"
+        {
+            "type": "field",
+            "field": "ref_highway_junction",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "vertex"

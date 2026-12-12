@@ -1,43 +1,181 @@
 {
     "icon": "maki-slipway",
     "fields": [
-        "name",
-        "operator",
-        "surface",
-        "access_simple",
-        "canoe",
-        "trailer",
-        "fee",
-        "payment_multi_fee",
-        "charge_fee"
-    ],
-    "moreFields": [
-        "address",
-        "bin",
-        "boat",
-        "camping",
-        "covered",
-        "dog",
-        "drinking_water_available",
-        "fishing",
-        "gnis/feature_id-US",
-        "group_only",
-        "intermittent",
-        "lit",
-        "motorboat",
-        "opening_hours",
-        "picnic_table",
-        "reservation",
-        "seamark/type",
-        "seasonal",
-        "shower",
-        "snowmobile",
-        "swimming",
-        "tidal",
-        "toilets",
-        "trailer",
-        "wheelchair",
-        "width"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "canoe",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "trailer",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "payment_multi_fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "charge_fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "bin",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "boat",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "camping",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "covered",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "dog",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "drinking_water_available",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fishing",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "group_only",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "intermittent",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "motorboat",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "picnic_table",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "reservation",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "seamark/type",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "seasonal",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "shower",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "snowmobile",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "swimming",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "tidal",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toilets",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "trailer",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

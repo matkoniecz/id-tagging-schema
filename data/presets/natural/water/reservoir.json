@@ -4,10 +4,16 @@
         "area"
     ],
     "fields": [
-        "{natural/water}"
-    ],
-    "moreFields": [
-        "{natural/water}"
+        {
+            "type": "inherit",
+            "preset": "natural/water",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "natural/water",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "natural": "water",

@@ -1,20 +1,66 @@
 {
     "icon": "iD-waterway-canal",
     "fields": [
-        "name",
-        "structure_canal",
-        "tunnel/name",
-        "width",
-        "usage_waterway",
-        "intermittent",
-        "lock"
-    ],
-    "moreFields": [
-        "bridge/name",
-        "fishing",
-        "gnis/feature_id-US",
-        "salt",
-        "tidal"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "structure_canal",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "tunnel/name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "usage_waterway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "intermittent",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lock",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "bridge/name",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fishing",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "salt",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "tidal",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

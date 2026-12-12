@@ -6,10 +6,16 @@
         "area"
     ],
     "fields": [
-        "{tourism/camp_site}"
-    ],
-    "moreFields": [
-        "{tourism/camp_site}"
+        {
+            "type": "inherit",
+            "preset": "tourism/camp_site",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "tourism/camp_site",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "tourism": "camp_site",

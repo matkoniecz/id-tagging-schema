@@ -1,12 +1,26 @@
 {
     "icon": "maki-hospital",
     "fields": [
-        "name",
-        "healthcare",
-        "{healthcare}"
-    ],
-    "moreFields": [
-        "{healthcare}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "healthcare",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "healthcare",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "healthcare",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

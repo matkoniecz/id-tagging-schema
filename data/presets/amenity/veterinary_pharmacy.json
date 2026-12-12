@@ -1,10 +1,16 @@
 {
     "icon": "temaki-veterinary_care",
     "fields": [
-        "{amenity/pharmacy}"
-    ],
-    "moreFields": [
-        "{amenity/pharmacy}"
+        {
+            "type": "inherit",
+            "preset": "amenity/pharmacy",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/pharmacy",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -6,10 +6,16 @@
         "area"
     ],
     "fields": [
-        "{leisure/track/athletics}"
-    ],
-    "moreFields": [
-        "{leisure/track/athletics}"
+        {
+            "type": "inherit",
+            "preset": "leisure/track/athletics",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "leisure/track/athletics",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "leisure": "track",

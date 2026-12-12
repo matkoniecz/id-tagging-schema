@@ -1,11 +1,31 @@
 {
     "icon": "maki-hospital",
     "fields": [
-        "ref",
-        "emergency_ward_entrance",
-        "address",
-        "level",
-        "opening_hours"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "emergency_ward_entrance",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "vertex"

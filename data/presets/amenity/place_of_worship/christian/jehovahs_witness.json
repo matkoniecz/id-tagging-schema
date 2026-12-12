@@ -14,10 +14,16 @@
         "religious"
     ],
     "fields": [
-        "{amenity/place_of_worship/christian}"
-    ],
-    "moreFields": [
-        "{amenity/place_of_worship/christian}"
+        {
+            "type": "inherit",
+            "preset": "amenity/place_of_worship/christian",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/place_of_worship/christian",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "amenity": "place_of_worship",

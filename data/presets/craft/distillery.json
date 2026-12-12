@@ -1,13 +1,31 @@
 {
     "icon": "temaki-storage_fermenter",
     "fields": [
-        "{craft}",
-        "product"
-    ],
-    "moreFields": [
-        "{craft}",
-        "fhrs/id-GB",
-        "min_age"
+        {
+            "type": "inherit",
+            "preset": "craft",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "product",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "craft",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fhrs/id-GB",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "min_age",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

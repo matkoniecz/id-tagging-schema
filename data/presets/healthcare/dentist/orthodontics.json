@@ -1,10 +1,16 @@
 {
     "icon": "fas-teeth",
     "fields": [
-        "{amenity/dentist}"
-    ],
-    "moreFields": [
-        "{amenity/dentist}"
+        {
+            "type": "inherit",
+            "preset": "amenity/dentist",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/dentist",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

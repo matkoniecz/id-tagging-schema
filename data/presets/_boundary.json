@@ -1,6 +1,10 @@
 {
     "fields": [
-        "boundary"
+        {
+            "type": "field",
+            "field": "boundary",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "line"

@@ -1,11 +1,21 @@
 {
     "icon": "maki-park",
     "fields": [
-        "name",
-        "operator"
-    ],
-    "moreFields": [
-        "{@templates/contact}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

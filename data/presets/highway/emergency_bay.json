@@ -8,7 +8,11 @@
         "highway": "emergency_bay"
     },
     "fields": [
-        "direction_vertex_dual"
+        {
+            "type": "field",
+            "field": "direction_vertex_dual",
+            "visibleWhenEmpty": true
+        }
     ],
     "terms": [
         "highway emergency bay"

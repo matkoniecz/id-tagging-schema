@@ -1,7 +1,11 @@
 {
     "icon": "temaki-junction",
     "fields": [
-        "name"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "vertex",

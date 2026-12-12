@@ -5,10 +5,16 @@
         "line"
     ],
     "fields": [
-        "access"
-    ],
-    "moreFields": [
-        "entrance"
+        {
+            "type": "field",
+            "field": "access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "entrance",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "barrier": "wicket_gate"

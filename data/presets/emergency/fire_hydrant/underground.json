@@ -10,10 +10,16 @@
         "underground hydrant"
     ],
     "fields": [
-        "{emergency/fire_hydrant}"
-    ],
-    "moreFields": [
-        "{emergency/fire_hydrant}"
+        {
+            "type": "inherit",
+            "preset": "emergency/fire_hydrant",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "emergency/fire_hydrant",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "emergency": "fire_hydrant",

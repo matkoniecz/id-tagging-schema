@@ -1,6 +1,10 @@
 {
     "fields": [
-        "name"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "line"

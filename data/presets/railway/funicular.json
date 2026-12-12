@@ -1,20 +1,66 @@
 {
     "icon": "temaki-railway_cable_track",
     "fields": [
-        "name",
-        "operator",
-        "incline",
-        "structure",
-        "gauge",
-        "service_rail"
-    ],
-    "moreFields": [
-        "bridge/ref",
-        "covered_no",
-        "electrified",
-        "frequency_electrified",
-        "maxspeed",
-        "voltage_electrified"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "incline",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "structure",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "gauge",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "service_rail",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "bridge/ref",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "covered_no",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "electrified",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "frequency_electrified",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxspeed",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "voltage_electrified",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

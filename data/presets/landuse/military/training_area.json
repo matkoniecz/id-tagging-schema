@@ -1,10 +1,16 @@
 {
     "icon": "temaki-military",
     "fields": [
-        "name"
-    ],
-    "moreFields": [
-        "{landuse/military}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "landuse/military",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

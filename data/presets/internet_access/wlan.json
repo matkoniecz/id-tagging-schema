@@ -5,11 +5,21 @@
         "area"
     ],
     "fields": [
-        "internet_access/ssid",
-        "internet_access/fee"
-    ],
-    "moreFields": [
-        "level"
+        {
+            "type": "field",
+            "field": "internet_access/ssid",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "internet_access/fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        }
     ],
     "terms": [
         "hotspot",

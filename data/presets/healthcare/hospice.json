@@ -9,10 +9,16 @@
         "terminal"
     ],
     "fields": [
-        "{healthcare}"
-    ],
-    "moreFields": [
-        "{healthcare}"
+        {
+            "type": "inherit",
+            "preset": "healthcare",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "healthcare",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "healthcare": "hospice"

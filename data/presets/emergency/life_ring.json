@@ -1,8 +1,16 @@
 {
     "icon": "pinhead-life_ring",
     "fields": [
-        "ref",
-        "operator"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

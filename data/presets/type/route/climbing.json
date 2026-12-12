@@ -4,10 +4,16 @@
         "relation"
     ],
     "fields": [
-        "{climbing/route_bottom}"
-    ],
-    "moreFields": [
-        "{climbing/route_bottom}"
+        {
+            "type": "inherit",
+            "preset": "climbing/route_bottom",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "climbing/route_bottom",
+            "visibleWhenEmpty": false
+        }
     ],
     "terms": [
         "boulder problem",

@@ -1,18 +1,56 @@
 {
     "icon": "temaki-silo",
     "fields": [
-        "ref",
-        "operator",
-        "marker",
-        "utility",
-        "colour",
-        "material",
-        "inscription"
-    ],
-    "moreFields": [
-        "height",
-        "location",
-        "manufacturer"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "marker",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "utility",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "inscription",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "location",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

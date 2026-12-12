@@ -1,16 +1,46 @@
 {
     "icon": "temaki-bulldozer",
     "fields": [
-        "name",
-        "construction",
-        "operator",
-        "opening_date",
-        "check_date",
-        "note"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "address"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "construction",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_date",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "check_date",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "note",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

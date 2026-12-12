@@ -1,11 +1,21 @@
 {
     "icon": "temaki-beach",
     "fields": [
-        "{leisure/slipway}"
-    ],
-    "moreFields": [
-        "{leisure/slipway}",
-        "informal"
+        {
+            "type": "inherit",
+            "preset": "leisure/slipway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "leisure/slipway",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "informal",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "vertex"

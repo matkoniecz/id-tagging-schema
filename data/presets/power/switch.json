@@ -1,12 +1,36 @@
 {
     "icon": "temaki-power_switch",
     "fields": [
-        "switch",
-        "operator",
-        "location",
-        "cables",
-        "voltage",
-        "ref"
+        {
+            "type": "field",
+            "field": "switch",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "location",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "cables",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "voltage",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

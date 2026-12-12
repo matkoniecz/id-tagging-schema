@@ -15,10 +15,16 @@
         "value": "traffic_island"
     },
     "fields": [
-        "{highway/cycleway/traffic_island_shared}"
-    ],
-    "moreFields": [
-        "{highway/path}"
+        {
+            "type": "inherit",
+            "preset": "highway/cycleway/traffic_island_shared",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "highway/path",
+            "visibleWhenEmpty": false
+        }
     ],
     "name": "{highway/cycleway/traffic_island_shared}"
 }

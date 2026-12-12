@@ -1,13 +1,31 @@
 {
     "icon": "temaki-swing",
     "fields": [
-        "capacity",
-        "baby_seat",
-        "wheelchair",
-        "blind"
-    ],
-    "moreFields": [
-        "{playground}"
+        {
+            "type": "field",
+            "field": "capacity",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "baby_seat",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "blind",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "playground",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

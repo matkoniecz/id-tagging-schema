@@ -5,7 +5,11 @@
         "area"
     ],
     "fields": [
-        "{piste/downhill}"
+        {
+            "type": "inherit",
+            "preset": "piste/downhill",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "piste:type": "downhill",

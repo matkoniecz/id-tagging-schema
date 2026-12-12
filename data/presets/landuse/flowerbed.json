@@ -1,10 +1,16 @@
 {
     "icon": "maki-garden",
     "fields": [
-        "operator"
-    ],
-    "moreFields": [
-        "address"
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

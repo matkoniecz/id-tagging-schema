@@ -1,11 +1,21 @@
 {
     "icon": "temaki-mast_lighting",
     "fields": [
-        "{man_made/mast}",
-        "direction_point"
-    ],
-    "moreFields": [
-        "{man_made/mast}"
+        {
+            "type": "inherit",
+            "preset": "man_made/mast",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "direction_point",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "man_made/mast",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point"

@@ -1,11 +1,21 @@
 {
     "icon": "temaki-tram",
     "fields": [
-        "{railway/light_rail}",
-        "oneway"
-    ],
-    "moreFields": [
-        "{railway/light_rail}"
+        {
+            "type": "inherit",
+            "preset": "railway/light_rail",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "oneway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "railway/light_rail",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

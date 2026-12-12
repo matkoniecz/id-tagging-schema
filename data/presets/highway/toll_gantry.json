@@ -6,12 +6,36 @@
     },
     "icon": "temaki-toll_gantry",
     "fields": [
-        "ref",
-        "operator",
-        "access",
-        "maxheight",
-        "opening_hours",
-        "payment_multi"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "maxheight",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "payment_multi",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "vertex"

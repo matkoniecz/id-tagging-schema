@@ -1,12 +1,26 @@
 {
     "icon": "maki-shop",
     "fields": [
-        "{shop}",
-        "religion",
-        "denomination"
-    ],
-    "moreFields": [
-        "{shop}"
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "religion",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "denomination",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

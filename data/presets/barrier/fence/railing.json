@@ -4,10 +4,16 @@
         "line"
     ],
     "fields": [
-        "{barrier/fence}"
-    ],
-    "moreFields": [
-        "{barrier/fence}"
+        {
+            "type": "inherit",
+            "preset": "barrier/fence",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "barrier/fence",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "barrier": "fence",

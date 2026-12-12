@@ -1,15 +1,41 @@
 {
     "icon": "temaki-fish_ladder",
     "fields": [
-        "name",
-        "structure_waterway",
-        "width",
-        "seasonal"
-    ],
-    "moreFields": [
-        "covered",
-        "gnis/feature_id-US",
-        "salt"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "structure_waterway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "seasonal",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "covered",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "salt",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

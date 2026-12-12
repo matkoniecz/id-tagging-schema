@@ -17,10 +17,16 @@
         "woo"
     ],
     "fields": [
-        "{shop}"
-    ],
-    "moreFields": [
-        "{shop}"
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "shop": "esoteric"

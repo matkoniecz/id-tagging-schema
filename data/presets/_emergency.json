@@ -1,6 +1,10 @@
 {
     "fields": [
-        "emergency_combo"
+        {
+            "type": "field",
+            "field": "emergency_combo",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

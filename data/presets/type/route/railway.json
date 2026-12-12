@@ -1,16 +1,46 @@
 {
     "icon": "temaki-railway_track",
     "fields": [
-        "name",
-        "ref_route",
-        "operator",
-        "network",
-        "from",
-        "to",
-        "via"
-    ],
-    "moreFields": [
-        "distance"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref_route",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "network",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "from",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "to",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "via",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "distance",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "relation"

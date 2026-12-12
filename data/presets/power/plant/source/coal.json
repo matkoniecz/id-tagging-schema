@@ -1,15 +1,41 @@
 {
     "icon": "maki-industry",
     "fields": [
-        "name",
-        "operator",
-        "plant/output",
-        "plant/output/electricity",
-        "address",
-        "start_date"
-    ],
-    "moreFields": [
-        "{power/plant}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "plant/output",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "plant/output/electricity",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "start_date",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "power/plant",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

@@ -1,10 +1,26 @@
 {
     "icon": "fas-volume-up",
     "fields": [
-        "siren/purpose",
-        "siren/type",
-        "ref",
-        "operator"
+        {
+            "type": "field",
+            "field": "siren/purpose",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "siren/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

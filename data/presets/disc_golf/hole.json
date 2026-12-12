@@ -1,9 +1,21 @@
 {
     "icon": "temaki-disc_golf_basket",
     "fields": [
-        "name",
-        "ref_disc_golf_hole",
-        "par"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref_disc_golf_hole",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "par",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "line"

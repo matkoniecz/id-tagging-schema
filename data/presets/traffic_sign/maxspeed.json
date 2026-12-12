@@ -1,8 +1,16 @@
 {
     "icon": "fas-directions",
     "fields": [
-        "{traffic_sign}",
-        "maxspeed"
+        {
+            "type": "inherit",
+            "preset": "traffic_sign",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "maxspeed",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

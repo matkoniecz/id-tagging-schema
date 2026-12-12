@@ -1,7 +1,15 @@
 {
     "fields": [
-        "area/highway",
-        "surface"
+        {
+            "type": "field",
+            "field": "area/highway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "area"

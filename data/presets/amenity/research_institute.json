@@ -1,21 +1,71 @@
 {
     "icon": "fas-flask",
     "fields": [
-        "name",
-        "operator",
-        "operator/type",
-        "address",
-        "website",
-        "{@templates/internet_access}"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "{@templates/internet_access}",
-        "gnis/feature_id-US",
-        "toilets",
-        "toilets/wheelchair",
-        "toilets/menstrual_products_poi",
-        "wheelchair"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "website",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/internet_access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/internet_access",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toilets",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toilets/wheelchair",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toilets/menstrual_products_poi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

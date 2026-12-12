@@ -1,9 +1,21 @@
 {
     "icon": "temaki-parking_space",
     "fields": [
-        "parking_space",
-        "capacity",
-        "access_simple"
+        {
+            "type": "field",
+            "field": "parking_space",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "capacity",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "area",

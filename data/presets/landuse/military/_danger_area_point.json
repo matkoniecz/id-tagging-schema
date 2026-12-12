@@ -1,10 +1,16 @@
 {
     "icon": "maki-danger",
     "fields": [
-        "{landuse/military/danger_area}"
-    ],
-    "moreFields": [
-        "{landuse/military}"
+        {
+            "type": "inherit",
+            "preset": "landuse/military/danger_area",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "landuse/military",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

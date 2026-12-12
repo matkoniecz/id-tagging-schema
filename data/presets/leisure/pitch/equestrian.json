@@ -1,10 +1,16 @@
 {
     "icon": "maki-horse-riding",
     "fields": [
-        "{leisure/pitch}"
-    ],
-    "moreFields": [
-        "{leisure/pitch}"
+        {
+            "type": "inherit",
+            "preset": "leisure/pitch",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "leisure/pitch",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area",

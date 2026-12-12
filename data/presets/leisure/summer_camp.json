@@ -16,6 +16,10 @@
         "youth"
     ],
     "fields": [
-        "name"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        }
     ]
 }

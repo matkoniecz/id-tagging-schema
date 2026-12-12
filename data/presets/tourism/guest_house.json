@@ -1,26 +1,96 @@
 {
     "icon": "maki-lodging",
     "fields": [
-        "name",
-        "operator",
-        "guest_house",
-        "address",
-        "website",
-        "email",
-        "phone",
-        "building_area_yes",
-        "rooms",
-        "{@templates/internet_access}"
-    ],
-    "moreFields": [
-        "{@templates/internet_access}",
-        "{@templates/poi}",
-        "air_conditioning",
-        "building/levels_building",
-        "fhrs/id-GB",
-        "height_building",
-        "reservation_booking",
-        "smoking"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "guest_house",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "website",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "email",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "phone",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "rooms",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/internet_access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/internet_access",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/poi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "air_conditioning",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "building/levels_building",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fhrs/id-GB",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "height_building",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "reservation_booking",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "smoking",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

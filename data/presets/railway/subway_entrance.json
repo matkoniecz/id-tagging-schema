@@ -5,10 +5,26 @@
         "vertex"
     ],
     "fields": [
-        "name",
-        "level",
-        "wheelchair",
-        "ref"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "railway": "subway_entrance"

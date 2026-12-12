@@ -9,10 +9,16 @@
         "sunbed"
     ],
     "fields": [
-        "{shop/beauty}"
-    ],
-    "moreFields": [
-        "{shop/beauty}"
+        {
+            "type": "inherit",
+            "preset": "shop/beauty",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop/beauty",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "shop": "beauty",

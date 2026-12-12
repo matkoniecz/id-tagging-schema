@@ -1,11 +1,21 @@
 {
     "icon": "fas-toilet",
     "fields": [
-        "toilets/disposal",
-        "{amenity/toilets}"
-    ],
-    "moreFields": [
-        "{amenity/toilets}"
+        {
+            "type": "field",
+            "field": "toilets/disposal",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/toilets",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/toilets",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

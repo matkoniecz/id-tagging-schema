@@ -1,11 +1,21 @@
 {
     "icon": "fas-cube",
     "fields": [
-        "access",
-        "material"
-    ],
-    "moreFields": [
-        "{barrier}"
+        {
+            "type": "field",
+            "field": "access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "barrier",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

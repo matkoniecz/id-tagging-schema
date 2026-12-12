@@ -1,10 +1,16 @@
 {
     "icon": "temaki-gondola_lift",
     "fields": [
-        "{public_transport/platform_point}"
-    ],
-    "moreFields": [
-        "{public_transport/platform_point}"
+        {
+            "type": "inherit",
+            "preset": "public_transport/platform_point",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "public_transport/platform_point",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point"

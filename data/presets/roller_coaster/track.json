@@ -1,9 +1,21 @@
 {
     "icon": "temaki-roller_coaster",
     "fields": [
-        "roller_coaster/track",
-        "height",
-        "layer"
+        {
+            "type": "field",
+            "field": "roller_coaster/track",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "layer",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "line"

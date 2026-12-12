@@ -1,10 +1,16 @@
 {
     "icon": "roentgen-bus_over_bus_trap",
     "fields": [
-        "access"
-    ],
-    "moreFields": [
-        "maxwidth"
+        {
+            "type": "field",
+            "field": "access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "maxwidth",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "vertex"

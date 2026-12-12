@@ -1,20 +1,66 @@
 {
     "icon": "temaki-pedestrian",
     "fields": [
-        "name",
-        "surface",
-        "lit",
-        "width",
-        "oneway",
-        "structure",
-        "access"
-    ],
-    "moreFields": [
-        "bridge/ref",
-        "covered_no",
-        "incline",
-        "maxweight_bridge",
-        "smoothness"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "oneway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "structure",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "bridge/ref",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "covered_no",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "incline",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxweight_bridge",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "smoothness",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

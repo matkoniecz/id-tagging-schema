@@ -4,7 +4,11 @@
         "vertex"
     ],
     "fields": [
-        "{highway}"
+        {
+            "type": "inherit",
+            "preset": "highway",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "highway": "turning_loop"

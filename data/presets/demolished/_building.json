@@ -1,8 +1,16 @@
 {
     "icon": "fas-house-damage",
     "fields": [
-        "name",
-        "address"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "area"

@@ -1,10 +1,16 @@
 {
     "icon": "temaki-climbing",
     "fields": [
-        "{climbing/crag}"
-    ],
-    "moreFields": [
-        "{climbing/crag}"
+        {
+            "type": "inherit",
+            "preset": "climbing/crag",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "climbing/crag",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "relation"

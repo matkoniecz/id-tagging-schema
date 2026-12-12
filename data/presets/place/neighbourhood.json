@@ -1,13 +1,31 @@
 {
     "icon": "maki-triangle-stroked",
     "fields": [
-        "name",
-        "population",
-        "population/date",
-        "source/population"
-    ],
-    "moreFields": [
-        "gnis/feature_id-US"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "population",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "population/date",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "source/population",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -4,10 +4,16 @@
         "line"
     ],
     "fields": [
-        "{railway/monorail}"
-    ],
-    "moreFields": [
-        "{railway/monorail}"
+        {
+            "type": "inherit",
+            "preset": "railway/monorail",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "railway/monorail",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "railway": "monorail",

@@ -5,7 +5,11 @@
         "area"
     ],
     "fields": [
-        "{highway/raceway}"
+        {
+            "type": "inherit",
+            "preset": "highway/raceway",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "highway": "raceway",

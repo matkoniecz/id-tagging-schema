@@ -1,12 +1,26 @@
 {
     "icon": "roentgen-tower",
     "fields": [
-        "height",
-        "layer",
-        "material"
-    ],
-    "moreFields": [
-        "colour"
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "layer",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

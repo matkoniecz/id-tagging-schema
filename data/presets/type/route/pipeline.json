@@ -1,14 +1,36 @@
 {
     "icon": "iD-pipeline-line",
     "fields": [
-        "name",
-        "ref_route",
-        "operator",
-        "from",
-        "to"
-    ],
-    "moreFields": [
-        "distance"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref_route",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "from",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "to",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "distance",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "relation"

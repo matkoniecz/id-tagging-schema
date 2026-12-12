@@ -1,10 +1,16 @@
 {
     "icon": "temaki-hedge",
     "fields": [
-        "height"
-    ],
-    "moreFields": [
-        "species/wikidata"
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "species/wikidata",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line",

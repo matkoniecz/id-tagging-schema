@@ -4,8 +4,16 @@
         "vertex"
     ],
     "fields": [
-        "direction_vertex",
-        "ref"
+        {
+            "type": "field",
+            "field": "direction_vertex",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "railway": "derail"

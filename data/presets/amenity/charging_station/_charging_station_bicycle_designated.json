@@ -1,10 +1,16 @@
 {
     "icon": "temaki-electronic",
     "fields": [
-        "{amenity/charging_station/charging_station_bicycle}"
-    ],
-    "moreFields": [
-        "{amenity/charging_station/charging_station_bicycle}"
+        {
+            "type": "inherit",
+            "preset": "amenity/charging_station/charging_station_bicycle",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/charging_station/charging_station_bicycle",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

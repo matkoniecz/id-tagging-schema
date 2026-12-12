@@ -1,7 +1,15 @@
 {
     "fields": [
-        "level",
-        "name"
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "line"

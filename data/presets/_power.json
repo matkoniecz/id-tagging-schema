@@ -10,8 +10,16 @@
         "power": "*"
     },
     "fields": [
-        "power",
-        "operator"
+        {
+            "type": "field",
+            "field": "power",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        }
     ],
     "searchable": false,
     "name": "Power Feature"

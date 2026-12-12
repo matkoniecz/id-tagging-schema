@@ -1,7 +1,11 @@
 {
     "icon": "temaki-military_checkpoint",
     "fields": [
-        "name"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

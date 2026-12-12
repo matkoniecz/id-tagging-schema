@@ -5,17 +5,51 @@
         "point"
     ],
     "fields": [
-        "name",
-        "operator",
-        "operator/type",
-        "address",
-        "opening_hours"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "access_simple",
-        "dog",
-        "gnis/feature_id-US"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "dog",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "leisure": "nature_reserve"

@@ -1,9 +1,21 @@
 {
     "icon": "maki-harbor",
     "fields": [
-        "name",
-        "seamark/platform/category",
-        "seamark/radio_station/mmsi"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "seamark/platform/category",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "seamark/radio_station/mmsi",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

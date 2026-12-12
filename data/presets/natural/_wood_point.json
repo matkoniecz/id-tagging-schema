@@ -1,10 +1,16 @@
 {
     "icon": "maki-park-alt1",
     "fields": [
-        "{natural/wood}"
-    ],
-    "moreFields": [
-        "{natural/wood}"
+        {
+            "type": "inherit",
+            "preset": "natural/wood",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "natural/wood",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point"

@@ -1,11 +1,21 @@
 {
     "icon": "maki-warehouse",
     "fields": [
-        "{building}",
-        "phone"
-    ],
-    "moreFields": [
-        "{building}"
+        {
+            "type": "inherit",
+            "preset": "building",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "phone",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "building",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

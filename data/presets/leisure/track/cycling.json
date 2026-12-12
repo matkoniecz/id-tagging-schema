@@ -1,15 +1,41 @@
 {
     "icon": "maki-racetrack-cycling",
     "fields": [
-        "name",
-        "surface",
-        "sport/sport_racing_nonmotor",
-        "lit",
-        "width",
-        "lanes"
-    ],
-    "moreFields": [
-        "{leisure/track}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "sport/sport_racing_nonmotor",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lanes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "leisure/track",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

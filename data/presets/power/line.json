@@ -1,12 +1,36 @@
 {
     "icon": "temaki-power_tower",
     "fields": [
-        "name",
-        "operator",
-        "voltage",
-        "cables",
-        "ref",
-        "layer"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "voltage",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "cables",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "layer",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "line"

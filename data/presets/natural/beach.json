@@ -1,13 +1,31 @@
 {
     "icon": "temaki-beach",
     "fields": [
-        "name",
-        "surface",
-        "lifeguard_check",
-        "supervised"
-    ],
-    "moreFields": [
-        "{natural}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lifeguard_check",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "supervised",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "natural",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

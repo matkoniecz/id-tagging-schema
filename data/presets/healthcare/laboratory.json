@@ -1,17 +1,51 @@
 {
     "icon": "fas-vial",
     "fields": [
-        "name",
-        "operator",
-        "healthcare/speciality",
-        "website",
-        "phone",
-        "ref",
-        "address",
-        "opening_hours"
-    ],
-    "moreFields": [
-        "{healthcare}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "healthcare/speciality",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "website",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "phone",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "healthcare",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

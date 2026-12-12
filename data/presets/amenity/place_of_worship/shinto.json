@@ -1,13 +1,31 @@
 {
     "icon": "temaki-shinto",
     "fields": [
-        "name",
-        "religion",
-        "denomination",
-        "{amenity/place_of_worship}"
-    ],
-    "moreFields": [
-        "{amenity/place_of_worship}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "religion",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "denomination",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/place_of_worship",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/place_of_worship",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

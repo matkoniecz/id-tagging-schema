@@ -1,10 +1,16 @@
 {
     "icon": "maki-car",
     "fields": [
-        "{highway/rest_area}"
-    ],
-    "moreFields": [
-        "{highway/rest_area}"
+        {
+            "type": "inherit",
+            "preset": "highway/rest_area",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "highway/rest_area",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

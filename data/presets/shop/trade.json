@@ -1,12 +1,26 @@
 {
     "icon": "temaki-tools",
     "fields": [
-        "name",
-        "trade",
-        "{shop}"
-    ],
-    "moreFields": [
-        "{shop}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "trade",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

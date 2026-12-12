@@ -1,21 +1,71 @@
 {
     "icon": "temaki-electronic",
     "fields": [
-        "access_simple",
-        "fee",
-        "payment_multi_fee",
-        "charge_fee",
-        "operator",
-        "capacity",
-        "lockable"
-    ],
-    "moreFields": [
-        "brand",
-        "covered",
-        "manufacturer",
-        "maxstay",
-        "level",
-        "ref"
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "payment_multi_fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "charge_fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "capacity",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lockable",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "covered",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxstay",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

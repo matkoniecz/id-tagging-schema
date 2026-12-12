@@ -4,7 +4,11 @@
         "vertex"
     ],
     "fields": [
-        "{railway}"
+        {
+            "type": "inherit",
+            "preset": "railway",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "railway": "tram_crossing"

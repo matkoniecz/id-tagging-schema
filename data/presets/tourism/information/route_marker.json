@@ -1,16 +1,46 @@
 {
     "icon": "maki-information",
     "fields": [
-        "ref",
-        "operator",
-        "colour",
-        "material",
-        "ele_node",
-        "activity"
-    ],
-    "moreFields": [
-        "{tourism/information}",
-        "support"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ele_node",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "activity",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "tourism/information",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "support",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

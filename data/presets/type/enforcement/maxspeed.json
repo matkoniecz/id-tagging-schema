@@ -1,7 +1,11 @@
 {
     "icon": "fas-hand",
     "fields": [
-        "maxspeed"
+        {
+            "type": "field",
+            "field": "maxspeed",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "relation"

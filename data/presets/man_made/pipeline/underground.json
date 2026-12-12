@@ -11,10 +11,16 @@
         "water"
     ],
     "fields": [
-        "{man_made/pipeline}"
-    ],
-    "moreFields": [
-        "{man_made/pipeline}"
+        {
+            "type": "inherit",
+            "preset": "man_made/pipeline",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "man_made/pipeline",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "man_made": "pipeline",

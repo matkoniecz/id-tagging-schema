@@ -1,14 +1,36 @@
 {
     "icon": "temaki-car_structure",
     "fields": [
-        "name",
-        "{amenity/parking}",
-        "building_area_yes"
-    ],
-    "moreFields": [
-        "{amenity/parking}",
-        "height",
-        "building/levels"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/parking",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/parking",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "building/levels",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

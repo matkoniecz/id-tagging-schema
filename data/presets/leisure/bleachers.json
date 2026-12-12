@@ -4,7 +4,11 @@
         "area"
     ],
     "fields": [
-        "{leisure}"
+        {
+            "type": "inherit",
+            "preset": "leisure",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "leisure": "bleachers"

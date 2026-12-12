@@ -1,7 +1,15 @@
 {
     "fields": [
-        "crossing/island",
-        "crossing_raised"
+        {
+            "type": "field",
+            "field": "crossing/island",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "crossing_raised",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

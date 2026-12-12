@@ -1,9 +1,25 @@
 {
     "fields": [
-        "bench",
-        "bin",
-        "informal",
-        "shelter"
+        {
+            "type": "field",
+            "field": "bench",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "bin",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "informal",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "shelter",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point"

@@ -5,10 +5,16 @@
         "area"
     ],
     "fields": [
-        "{leisure/sports_centre}"
-    ],
-    "moreFields": [
-        "{leisure/sports_centre}"
+        {
+            "type": "inherit",
+            "preset": "leisure/sports_centre",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "leisure/sports_centre",
+            "visibleWhenEmpty": false
+        }
     ],
     "terms": [
         "obstacle course",

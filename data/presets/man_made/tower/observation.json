@@ -1,14 +1,36 @@
 {
     "icon": "maki-observation-tower",
     "fields": [
-        "{man_made/tower}",
-        "access_simple",
-        "fee"
-    ],
-    "moreFields": [
-        "{man_made/tower}",
-        "opening_hours",
-        "direction"
+        {
+            "type": "inherit",
+            "preset": "man_made/tower",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "man_made/tower",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "direction",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -1,15 +1,41 @@
 {
     "icon": "fas-space-shuttle",
     "fields": [
-        "name",
-        "operator",
-        "access_simple",
-        "website",
-        "wikidata"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "{@templates/internet_access}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "website",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "wikidata",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/internet_access",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area",

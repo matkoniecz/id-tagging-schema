@@ -1,9 +1,21 @@
 {
     "icon": "maki-golf",
     "fields": [
-        "name",
-        "capacity",
-        "surface"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "capacity",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "area"

@@ -1,18 +1,56 @@
 {
     "icon": "roentgen-plane",
     "fields": [
-        "name",
-        "start_date",
-        "aircraft/type",
-        "model"
-    ],
-    "moreFields": [
-        "ref",
-        "model/wikidata",
-        "manufacturer",
-        "manufacturer/wikidata",
-        "description",
-        "inscription"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "start_date",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "aircraft/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "model",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "model/wikidata",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "manufacturer/wikidata",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "description",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "inscription",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

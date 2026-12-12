@@ -1,12 +1,36 @@
 {
     "icon": "fas-skiing-nordic",
     "fields": [
-        "name",
-        "piste/type",
-        "piste/difficulty_skitour",
-        "piste/grooming",
-        "oneway",
-        "lit"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "piste/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "piste/difficulty_skitour",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "piste/grooming",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "oneway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "line",

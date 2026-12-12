@@ -2,13 +2,31 @@
     "name": "Trunk Link",
     "icon": "iD-highway-trunk-link",
     "fields": [
-        "{highway/motorway_link}"
-    ],
-    "moreFields": [
-        "{highway/motorway_link}",
-        "cycleway",
-        "sidewalk",
-        "trolley_wire"
+        {
+            "type": "inherit",
+            "preset": "highway/motorway_link",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "highway/motorway_link",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "cycleway",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "sidewalk",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "trolley_wire",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

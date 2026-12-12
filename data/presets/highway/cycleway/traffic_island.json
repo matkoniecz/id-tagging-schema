@@ -4,10 +4,16 @@
         "line"
     ],
     "fields": [
-        "{highway/cycleway}"
-    ],
-    "moreFields": [
-        "{highway/cycleway}"
+        {
+            "type": "inherit",
+            "preset": "highway/cycleway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "highway/cycleway",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "highway": "cycleway",

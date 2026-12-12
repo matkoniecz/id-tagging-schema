@@ -1,8 +1,16 @@
 {
     "icon": "temaki-hunting_blind",
     "fields": [
-        "access_simple",
-        "lockable"
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lockable",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

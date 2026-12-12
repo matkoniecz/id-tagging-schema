@@ -1,12 +1,40 @@
 {
     "fields": [
-        "ref",
-        "operator",
-        "seamark/beacon_lateral/colour",
-        "seamark/beacon_lateral/category",
-        "seamark/beacon_lateral/shape",
-        "seamark/beacon_lateral/system",
-        "seamark/type"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "seamark/beacon_lateral/colour",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "seamark/beacon_lateral/category",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "seamark/beacon_lateral/shape",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "seamark/beacon_lateral/system",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "seamark/type",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

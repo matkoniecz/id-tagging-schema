@@ -8,10 +8,16 @@
         "traditional indian medicine"
     ],
     "fields": [
-        "{healthcare/alternative}"
-    ],
-    "moreFields": [
-        "{healthcare/alternative}"
+        {
+            "type": "inherit",
+            "preset": "healthcare/alternative",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "healthcare/alternative",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "healthcare": "alternative",

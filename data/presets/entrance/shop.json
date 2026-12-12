@@ -4,7 +4,11 @@
         "vertex"
     ],
     "fields": [
-        "{entrance}"
+        {
+            "type": "inherit",
+            "preset": "entrance",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "entrance": "shop"

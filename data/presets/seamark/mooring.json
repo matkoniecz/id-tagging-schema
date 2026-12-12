@@ -1,10 +1,26 @@
 {
     "icon": "temaki-horn_cleat",
     "fields": [
-        "ref",
-        "operator",
-        "seamark/mooring/category",
-        "seamark/type"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "seamark/mooring/category",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "seamark/type",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point"

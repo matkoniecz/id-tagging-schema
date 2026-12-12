@@ -1,10 +1,16 @@
 {
     "icon": "temaki-board_train",
     "fields": [
-        "{public_transport/platform}"
-    ],
-    "moreFields": [
-        "{public_transport/platform}"
+        {
+            "type": "inherit",
+            "preset": "public_transport/platform",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "public_transport/platform",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line",

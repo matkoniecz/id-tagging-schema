@@ -22,11 +22,21 @@
         "tooth"
     ],
     "fields": [
-        "{shop}"
-    ],
-    "moreFields": [
-        "{shop}",
-        "fhrs/id-GB"
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fhrs/id-GB",
+            "visibleWhenEmpty": false
+        }
     ],
     "name": "Drugstore"
 }

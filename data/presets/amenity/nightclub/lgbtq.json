@@ -5,10 +5,16 @@
         "area"
     ],
     "fields": [
-        "{amenity/nightclub}"
-    ],
-    "moreFields": [
-        "{amenity/nightclub}"
+        {
+            "type": "inherit",
+            "preset": "amenity/nightclub",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/nightclub",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "amenity": "nightclub",

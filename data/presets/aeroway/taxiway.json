@@ -1,8 +1,16 @@
 {
     "icon": "temaki-plane_taxiing",
     "fields": [
-        "ref_taxiway",
-        "surface"
+        {
+            "type": "field",
+            "field": "ref_taxiway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "line"

@@ -1,11 +1,21 @@
 {
     "icon": "roentgen-vending_bottle",
     "fields": [
-        "vending",
-        "operator"
-    ],
-    "moreFields": [
-        "{amenity/vending_machine}"
+        {
+            "type": "field",
+            "field": "vending",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/vending_machine",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

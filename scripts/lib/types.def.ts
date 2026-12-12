@@ -125,3 +125,6 @@ export interface ResourceInfo {
         [type: string]: number;
     };
 }
+
+/** a single entry of preset `fields` array - either a field or an inheritance of fields from another preset */
+export type PresetFieldsEntry = NonNullable<Preset['fields']>[number];

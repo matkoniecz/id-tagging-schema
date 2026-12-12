@@ -54,16 +54,16 @@ A basic preset is of the form:
     ],
     // The icon which represents this feature.
     "icon": "maki-shop",
-    // The names of fields that will appear by default in the editor sidebar.
+    // The fields of the preset, in display order.
     // See the fields documentation for details of what's valid here.
     "fields": [
-        "{shop}",
-        "organic"
-    ],
-    // The names of fields that the user can add manually. These will also
-    // appear if the corresponding tags are present.
-    "moreFields": [
-        "produce"
+        // fields of shop preset that appear by default in the editor sidebar
+        { "type": "inherit", "preset": "shop", "visibleWhenEmpty": true },
+        // field that will appear by default in the editor sidebar
+        { "type": "field", "field": "organic", "visibleWhenEmpty": true },
+        // field that the user can add manually. It will also
+        // appear if the corresponding tag is present.
+        { "type": "field", "field": "produce", "visibleWhenEmpty": false }
     ]
 }
 ```
@@ -144,26 +144,34 @@ For example [`landuse=vineyard`](https://github.com/openstreetmap/id-tagging-sch
 
 Editors may additionally remove other tags such as tags of the old preset's fields.
 
-##### `fields`/`moreFields`
+##### `fields`
 
-Both these properties are arrays of field paths (e.g. `description` or `generator/type`).
-`fields` are shown by default and `moreFields` are shown if manually added by the
-user or if a matching tag is present. Note that some fields have a [`prerequisiteTag`](#prerequisitetag)
-property that limits when they will be shown.
+Array of entries describing fields of the preset, in display order. Each entry is an object with a `type`.
 
-A preset can reference the fields of another by using that preset's identifier contained in
-brackets, like `{preset}`. For example, `{shop}` in `presets/shop/books.json` references and extends the fields
-of `presets/shop.json`. When subfolders are used, the format is `{shop/books}` to reference the properties of the `shop/books.json`.
+Entry of type `field` references single field by its path (e.g. `description` or `generator/type`):
+
+* `visibleWhenEmpty: true` - field is shown by default, even if the tag is not present yet
+* `visibleWhenEmpty: false` - field is shown if manually added by the user via the "Add field" dropdown
+  or if a matching tag is present
+* `searchable: false` (optional, only with `visibleWhenEmpty: false`) - field is shown if a matching tag is present
+  (and its tags are not removed when changing to this preset), but it is not offered in the "Add field" dropdown.
+  Useful for tags which are valid but rare or which should not be promoted
+  (see [#2493](https://github.com/openstreetmap/id-tagging-schema/issues/2493)). Defaults to `true`.
+
+Note that some fields have a [`prerequisiteTag`](#prerequisitetag) property that limits when they will be shown.
+
+Entry of type `inherit` includes fields of another preset at this position. `visibleWhenEmpty` selects which ones:
+these with `visibleWhenEmpty: true` or these with `visibleWhenEmpty: false` (keeping their `searchable` value).
+For example, `presets/shop/books.json` includes and extends the fields of `presets/shop.json`. When subfolders
+are used, the format is `shop/books` to reference the properties of the `shop/books.json`.
 
 ```javascript
 "fields": [
-    "{shop}",
-    "internet_access"
-],
-"moreFields": [
-    "{shop}",
-    "internet_access/fee",
-    "internet_access/ssid"
+    { "type": "inherit", "preset": "shop", "visibleWhenEmpty": true },
+    { "type": "field", "field": "internet_access", "visibleWhenEmpty": true },
+    { "type": "inherit", "preset": "shop", "visibleWhenEmpty": false },
+    { "type": "field", "field": "internet_access/fee", "visibleWhenEmpty": false },
+    { "type": "field", "field": "internet_access/ssid", "visibleWhenEmpty": false, "searchable": false }
 ],
 "tags": {
     "shop": "books"
@@ -171,8 +179,12 @@ of `presets/shop.json`. When subfolders are used, the format is `{shop/books}` t
 ```
 
 Fields for keys that define the preset via `tags` will be inherited only when it is useful (fields allowing multiple values such as `multiCombo` and checkboxes, see `shouldInherit` function).
-E.g. in the case above `shop` field is not inherited despite being one of `fields` in `{shop}` preset.
-This can be overwritten by adding the field explicitly like `"fields": [ "shop", "{shop}" ],`
+E.g. in the case above `shop` field is not inherited despite being one of `fields` in `shop` preset.
+This can be overwritten by adding the field explicitly before the `inherit` entry.
+A field listed explicitly also takes precedence over the same field inherited from another preset,
+for example to make it non-searchable in this preset only.
+
+If `fields` is missing entirely, editors use `fields` of the parent preset (`shop` for `shop/books`).
 
 See [here](#Fields) for documentation how fields are defined.
 
@@ -705,7 +717,7 @@ Alternatively, the object may contain a single property:
 - `keyNot`: The key that must not be present.
 
 If a feature already has a value for this field's `key`, it will always display and ignore the prerequisites.
-If a field with `prerequisiteTag`s is referenced as `moreFields` the "Add field" dropdown will only include it if the prerequisites are met.
+If a field with `prerequisiteTag`s is referenced with `"visibleWhenEmpty": false` the "Add field" dropdown will only include it if the prerequisites are met.
 
 Example: This is how we show the Internet Access Fee field only if the feature has an `internet_access` tag not equal to `no`.
 

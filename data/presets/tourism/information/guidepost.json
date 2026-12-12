@@ -1,15 +1,41 @@
 {
     "icon": "fas-map-signs",
     "fields": [
-        "name",
-        "ele_node",
-        "operator",
-        "ref",
-        "activity"
-    ],
-    "moreFields": [
-        "material",
-        "support"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ele_node",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "activity",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "support",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

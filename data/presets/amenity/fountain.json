@@ -1,18 +1,56 @@
 {
     "icon": "temaki-fountain",
     "fields": [
-        "name",
-        "operator",
-        "fountain",
-        "drinking_water",
-        "height",
-        "lit"
-    ],
-    "moreFields": [
-        "covered",
-        "indoor",
-        "level",
-        "manufacturer"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fountain",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "drinking_water",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "covered",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "indoor",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

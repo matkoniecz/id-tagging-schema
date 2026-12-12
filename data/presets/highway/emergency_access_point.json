@@ -4,8 +4,16 @@
         "point"
     ],
     "fields": [
-        "ref",
-        "operator"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "highway": "emergency_access_point"

@@ -6,7 +6,11 @@
         "vertex"
     ],
     "fields": [
-        "{amenity/parking_space}"
+        {
+            "type": "inherit",
+            "preset": "amenity/parking_space",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "amenity": "parking_space",

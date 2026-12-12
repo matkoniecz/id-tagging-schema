@@ -1,10 +1,16 @@
 {
     "icon": "maki-information",
     "fields": [
-        "{tourism/information/office}"
-    ],
-    "moreFields": [
-        "{tourism/information/office}"
+        {
+            "type": "inherit",
+            "preset": "tourism/information/office",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "tourism/information/office",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

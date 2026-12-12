@@ -1,12 +1,26 @@
 {
     "icon": "temaki-billboard",
     "fields": [
-        "{advertising}",
-        "support"
-    ],
-    "moreFields": [
-        "{advertising}",
-        "direction"
+        {
+            "type": "inherit",
+            "preset": "advertising",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "support",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "advertising",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "direction",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

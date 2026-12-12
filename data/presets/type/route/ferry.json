@@ -1,10 +1,16 @@
 {
     "icon": "temaki-ferry",
     "fields": [
-        "{route/ferry}"
-    ],
-    "moreFields": [
-        "{route/ferry}"
+        {
+            "type": "inherit",
+            "preset": "route/ferry",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "route/ferry",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "relation"

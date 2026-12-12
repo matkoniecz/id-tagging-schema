@@ -1,12 +1,36 @@
 {
     "icon": "temaki-cable",
     "fields": [
-        "name",
-        "ref",
-        "operator",
-        "voltage",
-        "location",
-        "layer"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "voltage",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "location",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "layer",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "line"

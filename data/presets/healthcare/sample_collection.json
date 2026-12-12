@@ -2,16 +2,46 @@
     "name": "Sample Collection Facility",
     "icon": "fas-vial",
     "fields": [
-        "name",
-        "sample_collection",
-        "operator",
-        "website",
-        "phone",
-        "address",
-        "opening_hours"
-    ],
-    "moreFields": [
-        "{healthcare}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "sample_collection",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "website",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "phone",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "healthcare",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

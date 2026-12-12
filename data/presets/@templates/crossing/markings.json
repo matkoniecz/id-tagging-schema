@@ -1,9 +1,25 @@
 {
     "fields": [
-        "crossing/markings",
-        "crossing/markings-BG",
-        "crossing/markings-DE-AT-CH",
-        "crossing/markings-PL"
+        {
+            "type": "field",
+            "field": "crossing/markings",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "crossing/markings-BG",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "crossing/markings-DE-AT-CH",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "crossing/markings-PL",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

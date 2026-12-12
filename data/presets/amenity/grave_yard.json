@@ -1,13 +1,31 @@
 {
     "icon": "maki-cemetery",
     "fields": [
-        "religion",
-        "address"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "gnis/feature_id-US",
-        "operator"
+        {
+            "type": "field",
+            "field": "religion",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

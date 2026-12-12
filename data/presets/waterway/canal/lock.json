@@ -1,15 +1,41 @@
 {
     "icon": "iD-waterway-canal",
     "fields": [
-        "name",
-        "width",
-        "lock"
-    ],
-    "moreFields": [
-        "gnis/feature_id-US",
-        "intermittent",
-        "salt",
-        "tidal"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lock",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "intermittent",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "salt",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "tidal",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

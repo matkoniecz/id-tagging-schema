@@ -1,19 +1,61 @@
 {
     "icon": "temaki-social_facility",
     "fields": [
-        "name",
-        "operator",
-        "operator/type",
-        "address",
-        "social_facility",
-        "social_facility_for"
-    ],
-    "moreFields": [
-        "{@templates/internet_access}",
-        "{@templates/poi}",
-        "baby_feeding",
-        "fhrs/id-GB",
-        "building_area"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "social_facility",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "social_facility_for",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/internet_access",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/poi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "baby_feeding",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fhrs/id-GB",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "building_area",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

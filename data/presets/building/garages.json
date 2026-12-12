@@ -1,14 +1,36 @@
 {
     "icon": "fas-warehouse",
     "fields": [
-        "capacity"
-    ],
-    "moreFields": [
-        "building",
-        "building/levels",
-        "height",
-        "address",
-        "{building}"
+        {
+            "type": "field",
+            "field": "capacity",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "building/levels",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "building",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

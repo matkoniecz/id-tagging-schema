@@ -4,10 +4,16 @@
         "line"
     ],
     "fields": [
-        "{highway/path}"
-    ],
-    "moreFields": [
-        "{highway/path}"
+        {
+            "type": "inherit",
+            "preset": "highway/path",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "highway/path",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "highway": "path",

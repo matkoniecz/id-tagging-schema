@@ -1,29 +1,111 @@
 {
     "icon": "temaki-post_box",
     "fields": [
-        "operator",
-        "collection_times",
-        "ref",
-        "post_box/type-GB",
-        "royal_cypher-GB",
-        "drive_through-US"
-    ],
-    "moreFields": [
-        "access_simple",
-        "branch_brand",
-        "brand",
-        "colour",
-        "covered",
-        "drive_through-except-US",
-        "height",
-        "indoor",
-        "level",
-        "manufacturer",
-        "material",
-        "post_box/type",
-        "support",
-        "wheelchair",
-        "gnis/feature_id-US"
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "collection_times",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "post_box/type-GB",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "royal_cypher-GB",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "drive_through-US",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "branch_brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "brand",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "colour",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "covered",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "drive_through-except-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "indoor",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "post_box/type",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "support",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

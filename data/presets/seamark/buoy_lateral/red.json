@@ -13,7 +13,11 @@
         "lateral mark"
     ],
     "fields": [
-        "{seamark/buoy_lateral}"
+        {
+            "type": "inherit",
+            "preset": "seamark/buoy_lateral",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "seamark:type": "buoy_lateral",

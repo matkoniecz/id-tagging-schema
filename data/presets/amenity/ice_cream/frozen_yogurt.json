@@ -13,10 +13,16 @@
         "yogurt"
     ],
     "fields": [
-        "{amenity/ice_cream}"
-    ],
-    "moreFields": [
-        "{amenity/ice_cream}"
+        {
+            "type": "inherit",
+            "preset": "amenity/ice_cream",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/ice_cream",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "amenity": "ice_cream",

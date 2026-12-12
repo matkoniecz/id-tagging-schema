@@ -1,11 +1,21 @@
 {
     "icon": "fas-warehouse",
     "fields": [
-        "{building}",
-        "lockable"
-    ],
-    "moreFields": [
-        "{building}"
+        {
+            "type": "inherit",
+            "preset": "building",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lockable",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "building",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

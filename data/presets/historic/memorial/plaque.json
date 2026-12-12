@@ -1,12 +1,26 @@
 {
     "icon": "temaki-plaque",
     "fields": [
-        "{historic/memorial}",
-        "direction"
-    ],
-    "moreFields": [
-        "{historic/memorial}",
-        "support"
+        {
+            "type": "inherit",
+            "preset": "historic/memorial",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "direction",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "historic/memorial",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "support",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

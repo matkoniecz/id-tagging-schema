@@ -1,8 +1,16 @@
 {
     "icon": "iD-restriction",
     "fields": [
-        "restriction",
-        "except"
+        {
+            "type": "field",
+            "field": "restriction",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "except",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "relation"

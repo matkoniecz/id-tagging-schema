@@ -1,15 +1,41 @@
 {
     "icon": "temaki-cyclist_crosswalk",
     "fields": [
-        "crossing",
-        "{@templates/crossing/markings}",
-        "{@templates/crossing/defaults}",
-        "surface"
-    ],
-    "moreFields": [
-        "{@templates/crossing/geometry_way_more}",
-        "{@templates/crossing/bicycle_more}",
-        "flashing_lights"
+        {
+            "type": "field",
+            "field": "crossing",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/crossing/markings",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/crossing/defaults",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/crossing/geometry_way_more",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/crossing/bicycle_more",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "flashing_lights",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

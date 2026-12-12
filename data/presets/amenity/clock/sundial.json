@@ -1,13 +1,31 @@
 {
     "icon": "temaki-clock",
     "fields": [
-        "name",
-        "support",
-        "visibility",
-        "inscription"
-    ],
-    "moreFields": [
-        "{amenity/clock}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "support",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "visibility",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "inscription",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/clock",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

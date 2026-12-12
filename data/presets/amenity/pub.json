@@ -1,31 +1,121 @@
 {
     "icon": "maki-beer",
     "fields": [
-        "name",
-        "address",
-        "building_area_yes",
-        "opening_hours",
-        "smoking",
-        "brewery"
-    ],
-    "moreFields": [
-        "{@templates/internet_access}",
-        "{@templates/poi}",
-        "air_conditioning",
-        "cuisine",
-        "diet_multi",
-        "food",
-        "microbrewery",
-        "fhrs/id-GB",
-        "min_age",
-        "outdoor_seating",
-        "real_fire-GB-IE",
-        "self_service",
-        "sport/sport_pub",
-        "toilets",
-        "toilets/wheelchair",
-        "toilets/menstrual_products_poi",
-        "website/menu"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "smoking",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "brewery",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/internet_access",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/poi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "air_conditioning",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "cuisine",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "diet_multi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "food",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "microbrewery",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fhrs/id-GB",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "min_age",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "outdoor_seating",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "real_fire-GB-IE",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "self_service",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "sport/sport_pub",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toilets",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toilets/wheelchair",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toilets/menstrual_products_poi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "website/menu",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -1,15 +1,41 @@
 {
     "icon": "temaki-power_pole",
     "fields": [
-        "ref",
-        "operator"
-    ],
-    "moreFields": [
-        "height",
-        "line_attachment",
-        "line_management",
-        "manufacturer",
-        "material"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "line_attachment",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "line_management",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

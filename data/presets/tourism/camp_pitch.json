@@ -1,8 +1,16 @@
 {
     "icon": "maki-campsite",
     "fields": [
-        "name",
-        "ref"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

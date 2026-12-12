@@ -1,13 +1,31 @@
 {
     "icon": "roentgen-circle_with_dot",
     "fields": [
-        "name",
-        "material",
-        "inscription"
-    ],
-    "moreFields": [
-        "{historic}",
-        "description"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "inscription",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "historic",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "description",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

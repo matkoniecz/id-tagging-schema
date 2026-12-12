@@ -4,7 +4,11 @@
         "line"
     ],
     "fields": [
-        "{power/cable}"
+        {
+            "type": "inherit",
+            "preset": "power/cable",
+            "visibleWhenEmpty": true
+        }
     ],
     "tags": {
         "power": "cable",

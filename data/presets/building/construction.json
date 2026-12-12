@@ -1,14 +1,36 @@
 {
     "icon": "roentgen-building_construction",
     "fields": [
-        "name",
-        "construction",
-        "address",
-        "opening_date",
-        "check_date"
-    ],
-    "moreFields": [
-        "{building}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "construction",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_date",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "check_date",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "building",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

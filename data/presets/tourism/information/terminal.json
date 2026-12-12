@@ -1,10 +1,16 @@
 {
     "icon": "temaki-app_terminal",
     "fields": [
-        "operator"
-    ],
-    "moreFields": [
-        "{tourism/information}"
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "tourism/information",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

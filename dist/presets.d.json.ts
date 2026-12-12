@@ -31,17 +31,11 @@ export interface Preset {
     [k: string]: string
   }
   /**
-   * Default form fields that are displayed for the preset. A preset can reference the fields of another by using that preset's identifier contained in brackets as one of the entries, like {preset}.
+   * Form fields of the preset, in display order. Entries with `visibleWhenEmpty` are displayed even if the tag is missing, others are displayed if the tag is present or if manually added via the 'Add field' dropdown (unless `searchable` is false). A preset can include fields of another preset using an entry of type `inherit`.
    *
    * @minItems 1
    */
-  fields?: string[]
-  /**
-   * Additional form fields that can be attached with the 'Add field' dropdown. A preset can reference the "moreFields" of another by using that preset's identifier contained in brackets as one of the entries, like {preset}.
-   *
-   * @minItems 1
-   */
-  moreFields?: string[]
+  fields?: (PresetFieldEntry | PresetInheritEntry)[]
   /**
    * Name of preset icon which represents this preset
    */
@@ -115,9 +109,41 @@ export interface Preset {
    */
   relationCrossReference?: string
 }
+/**
+ * A single field of the preset
+ */
+export interface PresetFieldEntry {
+  type: "field"
+  /**
+   * Identifier of the field (path under data/fields without .json)
+   */
+  field: string
+  /**
+   * If true, the field is displayed even if the tag is not present yet (was `fields`). If false, the field is displayed only if the tag is present or if it was manually added (was `moreFields`).
+   */
+  visibleWhenEmpty: boolean
+  /**
+   * If false, the field is not offered in the 'Add field' dropdown. It is still displayed when the tag is present and the tag is not removed when switching to this preset. Only allowed when `visibleWhenEmpty` is false.
+   */
+  searchable?: boolean
+}
+/**
+ * Includes fields of another preset at this position. Fields of the referenced preset with matching `visibleWhenEmpty` value are included (with their `searchable` value).
+ */
+export interface PresetInheritEntry {
+  type: "inherit"
+  /**
+   * Identifier of the referenced preset
+   */
+  preset: string
+  /**
+   * Which fields of the referenced preset are included: these with visibleWhenEmpty true or these with visibleWhenEmpty false
+   */
+  visibleWhenEmpty: boolean
+}
 export interface RelationSchema {
   /**
-   * The “permanent relation type ID”, this should match the value of https://osm.wiki/Property:P41 in the OSM wiki’s wikibase system.
+   * The “permanent relation type ID”, this must match the value of https://osm.wiki/Property:P41 in the OSM wiki’s wikibase system.
    */
   reference: string
   /**

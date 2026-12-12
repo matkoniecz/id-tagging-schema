@@ -1,50 +1,216 @@
 {
     "icon": "iD-highway-primary",
     "fields": [
-        "name",
-        "oneway",
-        "maxspeed",
-        "lanes",
-        "surface",
-        "structure",
-        "tunnel/name",
-        "ref_road_number",
-        "access"
-    ],
-    "moreFields": [
-        "bridge/name",
-        "bridge/ref",
-        "charge_toll",
-        "covered_no",
-        "cycleway",
-        "destination_oneway",
-        "destination/ref_oneway",
-        "destination/symbol_oneway",
-        "sidewalk",
-        "expressway-US",
-        "flood_prone",
-        "hazard_highway",
-        "incline",
-        "junction_line",
-        "lane_markings",
-        "lit",
-        "maxaxleload_bridge",
-        "maxheight",
-        "maxlength",
-        "maxspeed/advisory",
-        "maxspeed/hgv",
-        "maxweight_bridge",
-        "maxweightrating",
-        "maxwidth",
-        "not/name",
-        "oneway/bicycle",
-        "parking/side/parking",
-        "parking/side/orientation",
-        "smoothness",
-        "toll",
-        "traffic_calming_road",
-        "trolley_wire",
-        "width"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "oneway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "maxspeed",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lanes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "structure",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "tunnel/name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref_road_number",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "bridge/name",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "bridge/ref",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "charge_toll",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "covered_no",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "cycleway",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "destination_oneway",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "destination/ref_oneway",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "destination/symbol_oneway",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "sidewalk",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "expressway-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "flood_prone",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "hazard_highway",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "incline",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "junction_line",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "lane_markings",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxaxleload_bridge",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxheight",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxlength",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxspeed/advisory",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxspeed/hgv",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxweight_bridge",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxweightrating",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxwidth",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "not/name",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "oneway/bicycle",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "parking/side/parking",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "parking/side/orientation",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "smoothness",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toll",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "traffic_calming_road",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "trolley_wire",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

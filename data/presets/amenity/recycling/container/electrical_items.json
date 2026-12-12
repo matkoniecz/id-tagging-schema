@@ -1,10 +1,16 @@
 {
     "icon": "maki-recycling",
     "fields": [
-        "{amenity/recycling_container}"
-    ],
-    "moreFields": [
-        "{amenity/recycling_container}"
+        {
+            "type": "inherit",
+            "preset": "amenity/recycling_container",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/recycling_container",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

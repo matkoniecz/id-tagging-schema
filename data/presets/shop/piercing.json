@@ -9,10 +9,20 @@
     ],
     "icon": "roentgen-circle_empty",
     "fields": [
-        "{shop}"
-    ],
-    "moreFields": [
-        "{shop}",
-        "min_age"
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "min_age",
+            "visibleWhenEmpty": false
+        }
     ]
 }

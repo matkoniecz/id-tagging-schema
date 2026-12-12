@@ -1,10 +1,26 @@
 {
     "icon": "fas-plane-departure",
     "fields": [
-        "ref_runway",
-        "surface",
-        "length",
-        "width"
+        {
+            "type": "field",
+            "field": "ref_runway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "length",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "line"

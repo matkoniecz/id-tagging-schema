@@ -5,10 +5,16 @@
         "area"
     ],
     "fields": [
-        "{office/lawyer}"
-    ],
-    "moreFields": [
-        "{office/lawyer}"
+        {
+            "type": "inherit",
+            "preset": "office/lawyer",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "office/lawyer",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "office": "lawyer",

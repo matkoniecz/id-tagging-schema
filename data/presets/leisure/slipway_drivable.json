@@ -1,11 +1,21 @@
 {
     "icon": "maki-slipway",
     "fields": [
-        "{leisure/slipway}",
-        "lanes"
-    ],
-    "moreFields": [
-        "{leisure/slipway}"
+        {
+            "type": "inherit",
+            "preset": "leisure/slipway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "lanes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "leisure/slipway",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

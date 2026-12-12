@@ -4,10 +4,16 @@
         "line"
     ],
     "fields": [
-        "{barrier}"
-    ],
-    "moreFields": [
-        "{barrier}"
+        {
+            "type": "inherit",
+            "preset": "barrier",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "barrier",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "barrier": "handrail"

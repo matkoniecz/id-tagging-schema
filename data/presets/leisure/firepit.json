@@ -1,13 +1,31 @@
 {
     "icon": "temaki-campfire",
     "fields": [
-        "access_simple",
-        "seasonal",
-        "width"
-    ],
-    "moreFields": [
-        "ref",
-        "wood_provided"
+        {
+            "type": "field",
+            "field": "access_simple",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "seasonal",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "wood_provided",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

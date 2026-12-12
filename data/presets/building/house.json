@@ -4,11 +4,21 @@
         "area"
     ],
     "fields": [
-        "house",
-        "{building}"
-    ],
-    "moreFields": [
-        "{building}"
+        {
+            "type": "field",
+            "field": "house",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "building",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "building",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "building": "house"

@@ -1,10 +1,30 @@
 {
-    "moreFields": [
-        "email",
-        "fax",
-        "mobile",
-        "phone",
-        "website"
+    "fields": [
+        {
+            "type": "field",
+            "field": "email",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fax",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "mobile",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "phone",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "website",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point"

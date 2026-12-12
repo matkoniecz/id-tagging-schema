@@ -5,10 +5,16 @@
         "area"
     ],
     "fields": [
-        "{office}"
-    ],
-    "moreFields": [
-        "{office}"
+        {
+            "type": "inherit",
+            "preset": "office",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "office",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "office": "political_party"

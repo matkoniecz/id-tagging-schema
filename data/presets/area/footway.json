@@ -1,6 +1,10 @@
 {
     "fields": [
-        "surface"
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "area"

@@ -5,10 +5,16 @@
         "area"
     ],
     "fields": [
-        "{tourism/zoo}"
-    ],
-    "moreFields": [
-        "{tourism/zoo}"
+        {
+            "type": "inherit",
+            "preset": "tourism/zoo",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "tourism/zoo",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "tourism": "zoo",

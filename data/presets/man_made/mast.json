@@ -1,15 +1,41 @@
 {
     "icon": "temaki-mast",
     "fields": [
-        "tower/type",
-        "tower/construction",
-        "height"
-    ],
-    "moreFields": [
-        "communication_multi",
-        "gnis/feature_id-US",
-        "manufacturer",
-        "material"
+        {
+            "type": "field",
+            "field": "tower/type",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "tower/construction",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "communication_multi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "manufacturer",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

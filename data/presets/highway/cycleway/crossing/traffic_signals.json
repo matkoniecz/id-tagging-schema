@@ -1,16 +1,46 @@
 {
     "icon": "fas-biking",
     "fields": [
-        "crossing",
-        "{@templates/crossing/traffic_signal}",
-        "{@templates/crossing/markings}",
-        "{@templates/crossing/defaults}",
-        "surface"
-    ],
-    "moreFields": [
-        "{@templates/crossing/traffic_signal_more}",
-        "{@templates/crossing/geometry_way_more}",
-        "{@templates/crossing/bicycle_more}"
+        {
+            "type": "field",
+            "field": "crossing",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/crossing/traffic_signal",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/crossing/markings",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/crossing/defaults",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/crossing/traffic_signal_more",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/crossing/geometry_way_more",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/crossing/bicycle_more",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

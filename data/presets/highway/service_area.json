@@ -1,25 +1,91 @@
 {
     "icon": "iD-highway-service",
     "fields": [
-        "name",
-        "service",
-        "maxspeed",
-        "surface",
-        "structure",
-        "access"
-    ],
-    "moreFields": [
-        "bridge/name",
-        "bridge/ref",
-        "covered_no",
-        "flood_prone",
-        "lit",
-        "maxheight",
-        "maxspeed/advisory",
-        "maxweight_bridge",
-        "maxweightrating",
-        "smoothness",
-        "trolley_wire"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "service",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "maxspeed",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "structure",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "bridge/name",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "bridge/ref",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "covered_no",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "flood_prone",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxheight",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxspeed/advisory",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxweight_bridge",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "maxweightrating",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "smoothness",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "trolley_wire",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

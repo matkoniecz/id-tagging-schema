@@ -1,20 +1,66 @@
 {
     "icon": "maki-information",
     "fields": [
-        "name",
-        "operator",
-        "address",
-        "building_area_yes",
-        "{@templates/internet_access}"
-    ],
-    "moreFields": [
-        "{@templates/internet_access}",
-        "{@templates/poi}",
-        "building/levels_building",
-        "height_building",
-        "toilets",
-        "toilets/wheelchair",
-        "toilets/menstrual_products_poi"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/internet_access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/internet_access",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/poi",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "building/levels_building",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "height_building",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toilets",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toilets/wheelchair",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "toilets/menstrual_products_poi",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

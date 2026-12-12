@@ -1,14 +1,36 @@
 {
     "icon": "temaki-manhole",
     "fields": [
-        "manhole",
-        "operator",
-        "inscription",
-        "ref"
-    ],
-    "moreFields": [
-        "label",
-        "{man_made}"
+        {
+            "type": "field",
+            "field": "manhole",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "inscription",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "label",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "man_made",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -1,10 +1,16 @@
 {
     "icon": "temaki-hangar",
     "fields": [
-        "name"
-    ],
-    "moreFields": [
-        "{building}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "building",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

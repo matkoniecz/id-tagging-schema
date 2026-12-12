@@ -1,10 +1,26 @@
 {
     "icon": "temaki-pedestrian",
     "fields": [
-        "level",
-        "name",
-        "ref",
-        "height"
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "area"

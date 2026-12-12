@@ -1,18 +1,56 @@
 {
     "icon": "maki-cemetery",
     "fields": [
-        "name",
-        "opening_hours",
-        "wheelchair",
-        "phone",
-        "website"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "address",
-        "gnis/feature_id-US",
-        "level",
-        "ref/FR/siret-FR"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "phone",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "website",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "ref/FR/siret-FR",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -1,11 +1,21 @@
 {
     "icon": "maki-residential-community",
     "fields": [
-        "name",
-        "residential"
-    ],
-    "moreFields": [
-        "address"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "residential",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

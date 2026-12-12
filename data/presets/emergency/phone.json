@@ -1,14 +1,36 @@
 {
     "icon": "maki-emergency-phone",
     "fields": [
-        "ref",
-        "operator",
-        "covered",
-        "indoor",
-        "booth"
-    ],
-    "moreFields": [
-        "level"
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "covered",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "indoor",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "booth",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -1,11 +1,21 @@
 {
     "icon": "fas-archway",
     "fields": [
-        "bridge/support",
-        "{bridge/support}"
-    ],
-    "moreFields": [
-        "{bridge/support}"
+        {
+            "type": "field",
+            "field": "bridge/support",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "bridge/support",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "bridge/support",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

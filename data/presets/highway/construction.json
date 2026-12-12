@@ -1,22 +1,76 @@
 {
     "icon": "maki-barrier",
     "fields": [
-        "name",
-        "construction_highway",
-        "opening_date",
-        "check_date",
-        "access",
-        "oneway",
-        "structure",
-        "tunnel/name",
-        "note"
-    ],
-    "moreFields": [
-        "bridge/name",
-        "bridge/ref",
-        "destination_oneway",
-        "destination/ref_oneway",
-        "destination/symbol_oneway"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "construction_highway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_date",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "check_date",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "oneway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "structure",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "tunnel/name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "note",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "bridge/name",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "bridge/ref",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "destination_oneway",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "destination/ref_oneway",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "destination/symbol_oneway",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

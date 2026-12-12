@@ -4,10 +4,16 @@
         "area"
     ],
     "fields": [
-        "{leisure/garden}"
-    ],
-    "moreFields": [
-        "{leisure/garden}"
+        {
+            "type": "inherit",
+            "preset": "leisure/garden",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "leisure/garden",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "leisure": "garden",

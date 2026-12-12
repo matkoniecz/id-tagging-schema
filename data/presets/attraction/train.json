@@ -1,12 +1,26 @@
 {
     "icon": "temaki-train_kids",
     "fields": [
-        "{attraction}",
-        "fee",
-        "charge_fee"
-    ],
-    "moreFields": [
-        "{attraction}"
+        {
+            "type": "inherit",
+            "preset": "attraction",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "charge_fee",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "attraction",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

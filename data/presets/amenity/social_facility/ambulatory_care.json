@@ -5,10 +5,16 @@
         "area"
     ],
     "fields": [
-        "{amenity/social_facility}"
-    ],
-    "moreFields": [
-        "{amenity/social_facility}"
+        {
+            "type": "inherit",
+            "preset": "amenity/social_facility",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/social_facility",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "amenity": "social_facility",

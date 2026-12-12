@@ -1,10 +1,16 @@
 {
     "icon": "maki-industry",
     "fields": [
-        "{landuse/industrial}"
-    ],
-    "moreFields": [
-        "{landuse/industrial}"
+        {
+            "type": "inherit",
+            "preset": "landuse/industrial",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "landuse/industrial",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point"

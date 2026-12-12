@@ -1,6 +1,10 @@
 {
     "fields": [
-        "disused/amenity"
+        {
+            "type": "field",
+            "field": "disused/amenity",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "point",

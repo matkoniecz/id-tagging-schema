@@ -1,25 +1,91 @@
 {
     "icon": "maki-shelter",
     "fields": [
-        "building",
-        "height",
-        "layer_1"
-    ],
-    "moreFields": [
-        "address",
-        "architect",
-        "building/colour",
-        "building/levels",
-        "building/levels/underground",
-        "building/material",
-        "building/prefabricated",
-        "ele",
-        "gnis/feature_id-US",
-        "not/name",
-        "operator",
-        "roof/colour",
-        "roof/shape",
-        "roof/height"
+        {
+            "type": "field",
+            "field": "building",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "layer_1",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "architect",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "building/colour",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "building/levels",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "building/levels/underground",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "building/material",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "building/prefabricated",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "ele",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "not/name",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "roof/colour",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "roof/shape",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "roof/height",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "area"

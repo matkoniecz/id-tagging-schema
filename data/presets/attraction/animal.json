@@ -1,13 +1,31 @@
 {
     "icon": "maki-zoo",
     "fields": [
-        "name",
-        "operator",
-        "species/wikidata"
-    ],
-    "moreFields": [
-        "{attraction}",
-        "opening_hours"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "species/wikidata",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "attraction",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -5,10 +5,16 @@
         "area"
     ],
     "fields": [
-        "{man_made}"
-    ],
-    "moreFields": [
-        "{man_made}"
+        {
+            "type": "inherit",
+            "preset": "man_made",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "man_made",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "man_made": "clarifier"

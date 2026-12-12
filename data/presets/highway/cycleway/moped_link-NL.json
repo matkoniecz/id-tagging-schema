@@ -6,17 +6,51 @@
     },
     "icon": "fas-motorcycle",
     "fields": [
-        "name",
-        "oneway",
-        "surface",
-        "smoothness",
-        "width",
-        "structure",
-        "access",
-        "incline"
-    ],
-    "moreFields": [
-        "{highway/cycleway}"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "oneway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "surface",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "smoothness",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "structure",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "access",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "incline",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "highway/cycleway",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

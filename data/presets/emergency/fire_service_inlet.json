@@ -1,15 +1,41 @@
 {
     "icon": "maki-water",
     "fields": [
-        "fire_mains",
-        "fire_sprinkler",
-        "couplings"
-    ],
-    "moreFields": [
-        "level",
-        "survey/date",
-        "fire_service_inlet",
-        "ref"
+        {
+            "type": "field",
+            "field": "fire_mains",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "fire_sprinkler",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "couplings",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "survey/date",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fire_service_inlet",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

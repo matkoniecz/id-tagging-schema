@@ -1,10 +1,16 @@
 {
     "icon": "fas-music",
     "fields": [
-        "{education/music_school}"
-    ],
-    "moreFields": [
-        "{education/music_school}"
+        {
+            "type": "inherit",
+            "preset": "education/music_school",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "education/music_school",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

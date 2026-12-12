@@ -1,11 +1,21 @@
 {
     "icon": "temaki-guard_rail",
     "fields": [
-        "material"
-    ],
-    "moreFields": [
-        "{barrier}",
-        "two_sided"
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "barrier",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "two_sided",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

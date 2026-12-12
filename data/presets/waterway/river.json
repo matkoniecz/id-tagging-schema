@@ -1,17 +1,51 @@
 {
     "icon": "iD-waterway-river",
     "fields": [
-        "name",
-        "structure_waterway",
-        "width",
-        "intermittent",
-        "tidal"
-    ],
-    "moreFields": [
-        "covered",
-        "fishing",
-        "gnis/feature_id-US",
-        "salt"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "structure_waterway",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "width",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "intermittent",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "tidal",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "covered",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fishing",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "salt",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "line"

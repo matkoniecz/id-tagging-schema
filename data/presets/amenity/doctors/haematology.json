@@ -13,10 +13,16 @@
         "lymphoma"
     ],
     "fields": [
-        "{amenity/doctors}"
-    ],
-    "moreFields": [
-        "{amenity/doctors}"
+        {
+            "type": "inherit",
+            "preset": "amenity/doctors",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/doctors",
+            "visibleWhenEmpty": false
+        }
     ],
     "tags": {
         "amenity": "doctors",

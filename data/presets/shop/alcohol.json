@@ -1,14 +1,36 @@
 {
     "icon": "fas-wine-bottle",
     "fields": [
-        "{shop}",
-        "drive_through",
-        "opening_hours/drive_through"
-    ],
-    "moreFields": [
-        "{shop}",
-        "fhrs/id-GB",
-        "min_age"
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "drive_through",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours/drive_through",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "shop",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "fhrs/id-GB",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "min_age",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

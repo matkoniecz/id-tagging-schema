@@ -1,9 +1,21 @@
 {
     "icon": "maki-cross",
     "fields": [
-        "crossing/barrier",
-        "crossing/bell",
-        "crossing/light"
+        {
+            "type": "field",
+            "field": "crossing/barrier",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "crossing/bell",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "crossing/light",
+            "visibleWhenEmpty": true
+        }
     ],
     "geometry": [
         "vertex"

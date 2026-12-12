@@ -5,12 +5,26 @@
         "area"
     ],
     "fields": [
-        "{man_made/storage_tank}"
-    ],
-    "moreFields": [
-        "{man_made/storage_tank}",
-        "covered",
-        "ref"
+        {
+            "type": "inherit",
+            "preset": "man_made/storage_tank",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "man_made/storage_tank",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "covered",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": false
+        }
     ],
     "terms": [
         "cistern",

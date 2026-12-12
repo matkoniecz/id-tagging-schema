@@ -1,30 +1,116 @@
 {
     "icon": "maki-suitcase",
     "fields": [
-        "name",
-        "office",
-        "address",
-        "building_area_yes",
-        "opening_hours",
-        "phone",
-        "website"
-    ],
-    "moreFields": [
-        "{@templates/contact}",
-        "{@templates/internet_access}",
-        "air_conditioning",
-        "baby_feeding",
-        "building/levels_building",
-        "ele",
-        "gnis/feature_id-US",
-        "height_building",
-        "level",
-        "not/name",
-        "operator",
-        "ref/vatin",
-        "ref/FR/siret-FR",
-        "smoking",
-        "wheelchair"
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "office",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "address",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "building_area_yes",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "opening_hours",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "phone",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "website",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/contact",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "inherit",
+            "preset": "@templates/internet_access",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "air_conditioning",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "baby_feeding",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "building/levels_building",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "ele",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "gnis/feature_id-US",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "height_building",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "level",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "not/name",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "ref/vatin",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "ref/FR/siret-FR",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "smoking",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "wheelchair",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

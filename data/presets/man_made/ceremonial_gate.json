@@ -1,18 +1,56 @@
 {
     "icon": "fas-archway",
     "fields": [
-        "ceremonial_gate",
-        "height",
-        "material",
-        "religion"
-    ],
-    "moreFields": [
-        "name",
-        "inscription",
-        "operator",
-        "access",
-        "ref",
-        "lit"
+        {
+            "type": "field",
+            "field": "ceremonial_gate",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "height",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "material",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "religion",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "name",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "inscription",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "operator",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "access",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "ref",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "lit",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

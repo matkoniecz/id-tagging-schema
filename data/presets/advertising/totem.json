@@ -1,11 +1,21 @@
 {
     "icon": "roentgen-advertising_totem",
     "fields": [
-        "{advertising}"
-    ],
-    "moreFields": [
-        "{advertising}",
-        "direction"
+        {
+            "type": "inherit",
+            "preset": "advertising",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "advertising",
+            "visibleWhenEmpty": false
+        },
+        {
+            "type": "field",
+            "field": "direction",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

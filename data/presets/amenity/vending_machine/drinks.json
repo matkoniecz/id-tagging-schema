@@ -1,12 +1,26 @@
 {
     "icon": "temaki-vending_cold_drink",
     "fields": [
-        "vending",
-        "drink_multi",
-        "{amenity/vending_machine}"
-    ],
-    "moreFields": [
-        "{amenity/vending_machine}"
+        {
+            "type": "field",
+            "field": "vending",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "field",
+            "field": "drink_multi",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/vending_machine",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/vending_machine",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",

@@ -2,11 +2,21 @@
     "icon": "maki-town-hall",
     "name": "Chitalishte",
     "fields": [
-        "community_centre",
-        "{amenity/community_centre}"
-    ],
-    "moreFields": [
-        "{amenity/community_centre}"
+        {
+            "type": "field",
+            "field": "community_centre",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/community_centre",
+            "visibleWhenEmpty": true
+        },
+        {
+            "type": "inherit",
+            "preset": "amenity/community_centre",
+            "visibleWhenEmpty": false
+        }
     ],
     "geometry": [
         "point",
