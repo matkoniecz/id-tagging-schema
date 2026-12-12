@@ -8,6 +8,9 @@
         "clothes",
         "service/bicycle"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "geometry": [
         "point",
         "area"

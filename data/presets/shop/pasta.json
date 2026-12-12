@@ -6,6 +6,9 @@
     "moreFields": [
         "{shop}"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "geometry": [
         "point",
         "area"

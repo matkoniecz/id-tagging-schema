@@ -30,6 +30,9 @@
         "toilets/wheelchair",
         "toilets/menstrual_products_poi"
     ],
+    "nonSearchableMoreFields": [
+        "ele"
+    ],
     "geometry": [
         "point",
         "area"

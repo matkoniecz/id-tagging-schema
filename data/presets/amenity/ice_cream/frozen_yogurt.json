@@ -18,6 +18,9 @@
     "moreFields": [
         "{amenity/ice_cream}"
     ],
+    "nonSearchableMoreFields": [
+        "{amenity/ice_cream}"
+    ],
     "tags": {
         "amenity": "ice_cream",
         "cuisine": "frozen_yogurt"

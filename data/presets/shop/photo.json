@@ -16,6 +16,9 @@
     "moreFields": [
         "{shop}"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "tags": {
         "shop": "photo"
     },

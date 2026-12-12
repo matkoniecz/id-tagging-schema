@@ -21,6 +21,9 @@
         "{shop}",
         "fhrs/id-GB"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "name": "Butcher",
     "aliases": [
         "Butcher Shop",

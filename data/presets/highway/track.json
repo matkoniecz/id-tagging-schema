@@ -18,13 +18,18 @@
         "flood_prone",
         "horse_scale",
         "maxweight_bridge",
-        "maxweightrating",
         "mtb/scale",
         "mtb/scale/imba",
         "mtb/scale/uphill",
         "oneway",
         "stroller",
         "wheelchair"
+    ],
+    "nonSearchableMoreFields": [
+        "informal",
+        "sac_scale",
+        "trail_visibility",
+        "maxweightrating"
     ],
     "geometry": [
         "line"

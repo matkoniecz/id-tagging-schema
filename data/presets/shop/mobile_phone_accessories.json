@@ -10,6 +10,9 @@
     "moreFields": [
         "{shop}"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "tags": {
         "shop": "mobile_phone_accessories"
     },

@@ -18,6 +18,9 @@
     "moreFields": [
         "{man_made/pier}"
     ],
+    "nonSearchableMoreFields": [
+        "{man_made/pier}"
+    ],
     "tags": {
         "man_made": "pier",
         "floating": "yes"

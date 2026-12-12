@@ -22,5 +22,8 @@
         "diet_multi",
         "fhrs/id-GB"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "name": "Pastry Shop"
 }

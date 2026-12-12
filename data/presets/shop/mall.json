@@ -7,6 +7,9 @@
         "{shop}",
         "baby_feeding"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "geometry": [
         "point",
         "area"

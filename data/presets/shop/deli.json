@@ -19,6 +19,9 @@
         "{shop}",
         "fhrs/id-GB"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "name": "Delicatessen",
     "aliases": [
         "Specialty Food Store",

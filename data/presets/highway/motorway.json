@@ -29,13 +29,15 @@
         "maxspeed/advisory",
         "maxspeed/hgv",
         "maxweight_bridge",
-        "maxweightrating",
         "maxwidth",
         "minspeed",
         "not/name",
         "smoothness",
         "toll",
         "width"
+    ],
+    "nonSearchableMoreFields": [
+        "maxweightrating"
     ],
     "geometry": [
         "line"

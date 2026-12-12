@@ -15,6 +15,9 @@
     "moreFields": [
         "{shop/erotic}"
     ],
+    "nonSearchableMoreFields": [
+        "{shop/erotic}"
+    ],
     "tags": {
         "shop": "erotic",
         "lgbtq": "primary"

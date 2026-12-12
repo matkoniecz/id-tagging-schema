@@ -27,6 +27,9 @@
     "moreFields": [
         "{shop}"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "tags": {
         "shop": "electronics"
     },

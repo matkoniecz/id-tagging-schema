@@ -8,6 +8,9 @@
         "bicycle_road",
         "cyclestreet-BE-NL"
     ],
+    "nonSearchableMoreFields": [
+        "{highway/primary}"
+    ],
     "geometry": [
         "line"
     ],

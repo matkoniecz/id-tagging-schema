@@ -8,6 +8,9 @@
         "fhrs/id-GB",
         "min_age"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "geometry": [
         "point",
         "area"

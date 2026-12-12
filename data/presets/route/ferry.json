@@ -20,7 +20,6 @@
         "interval",
         "maxheight",
         "maxweight",
-        "maxweightrating",
         "maxwidth",
         "network",
         "oneway",
@@ -32,6 +31,9 @@
         "via",
         "vhf",
         "wheelchair"
+    ],
+    "nonSearchableMoreFields": [
+        "maxweightrating"
     ],
     "tags": {
         "route": "ferry"

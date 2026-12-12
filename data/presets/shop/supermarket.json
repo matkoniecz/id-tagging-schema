@@ -10,6 +10,10 @@
         "fhrs/id-GB",
         "organic"
     ],
+    "nonSearchableMoreFields": [
+        "cuisine",
+        "{shop}"
+    ],
     "geometry": [
         "point",
         "area"

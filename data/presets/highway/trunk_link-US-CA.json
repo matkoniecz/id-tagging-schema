@@ -9,6 +9,9 @@
         "cycleway",
         "sidewalk"
     ],
+    "nonSearchableMoreFields": [
+        "{highway/motorway_link-US-CA}"
+    ],
     "geometry": [
         "line"
     ],

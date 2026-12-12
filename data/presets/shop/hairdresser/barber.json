@@ -21,6 +21,9 @@
     "moreFields": [
         "{shop/hairdresser}"
     ],
+    "nonSearchableMoreFields": [
+        "{shop/hairdresser}"
+    ],
     "tags": {
         "shop": "hairdresser",
         "hairdresser": "barber"

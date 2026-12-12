@@ -9,6 +9,9 @@
         "fhrs/id-GB",
         "self_service"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "geometry": [
         "point",
         "area"

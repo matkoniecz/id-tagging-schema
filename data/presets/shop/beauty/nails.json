@@ -15,6 +15,9 @@
     "moreFields": [
         "{shop/beauty}"
     ],
+    "nonSearchableMoreFields": [
+        "{shop/beauty}"
+    ],
     "tags": {
         "shop": "beauty",
         "beauty": "nails"

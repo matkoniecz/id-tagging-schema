@@ -15,6 +15,9 @@
         "gnis/feature_id-US",
         "incline"
     ],
+    "nonSearchableMoreFields": [
+        "{highway/footway}"
+    ],
     "geometry": [
         "line",
         "area"

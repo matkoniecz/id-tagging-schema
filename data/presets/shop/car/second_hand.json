@@ -14,6 +14,9 @@
     "moreFields": [
         "{shop/car}"
     ],
+    "nonSearchableMoreFields": [
+        "{shop/car}"
+    ],
     "tags": {
         "shop": "car",
         "second_hand": "only"

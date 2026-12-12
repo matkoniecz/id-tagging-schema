@@ -34,7 +34,6 @@
         "maxspeed/advisory",
         "maxspeed/hgv",
         "maxweight_bridge",
-        "maxweightrating",
         "maxwidth",
         "not/name",
         "oneway/bicycle",
@@ -45,6 +44,9 @@
         "traffic_calming_road",
         "trolley_wire",
         "width"
+    ],
+    "nonSearchableMoreFields": [
+        "maxweightrating"
     ],
     "geometry": [
         "line"

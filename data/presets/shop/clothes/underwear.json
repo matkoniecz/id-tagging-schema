@@ -10,6 +10,9 @@
     "moreFields": [
         "{shop/clothes}"
     ],
+    "nonSearchableMoreFields": [
+        "{shop/clothes}"
+    ],
     "tags": {
         "shop": "clothes",
         "clothes": "underwear"

@@ -24,6 +24,9 @@
         "fhrs/id-GB",
         "website/menu"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "geometry": [
         "point",
         "area"

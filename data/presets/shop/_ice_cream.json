@@ -10,6 +10,9 @@
     "moreFields": [
         "{amenity/ice_cream}"
     ],
+    "nonSearchableMoreFields": [
+        "{amenity/ice_cream}"
+    ],
     "tags": {
         "shop": "ice_cream"
     },

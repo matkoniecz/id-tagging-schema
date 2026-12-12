@@ -28,7 +28,6 @@
         "maxlength",
         "maxspeed",
         "maxweight_bridge",
-        "maxweightrating",
         "maxwidth",
         "oneway/bicycle",
         "ref_road_number",
@@ -36,6 +35,9 @@
         "toll",
         "trolley_wire",
         "width"
+    ],
+    "nonSearchableMoreFields": [
+        "maxweightrating"
     ],
     "geometry": [
         "line"

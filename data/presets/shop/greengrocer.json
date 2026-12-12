@@ -8,6 +8,9 @@
         "{shop}",
         "fhrs/id-GB"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "geometry": [
         "point",
         "area"

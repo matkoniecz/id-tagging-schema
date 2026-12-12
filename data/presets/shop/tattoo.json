@@ -8,6 +8,9 @@
         "{shop}",
         "min_age"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "geometry": [
         "point",
         "area"

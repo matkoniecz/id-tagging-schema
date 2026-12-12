@@ -25,6 +25,9 @@
     "moreFields": [
         "{shop}"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "tags": {
         "shop": "musical_instrument"
     },

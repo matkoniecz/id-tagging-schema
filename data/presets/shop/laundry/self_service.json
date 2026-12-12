@@ -10,6 +10,9 @@
     "moreFields": [
         "{shop/laundry}"
     ],
+    "nonSearchableMoreFields": [
+        "{shop/laundry}"
+    ],
     "tags": {
         "shop": "laundry",
         "self_service": "yes"

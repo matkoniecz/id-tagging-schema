@@ -24,5 +24,8 @@
         "outdoor_seating",
         "self_service"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "name": "Bakery"
 }

@@ -32,7 +32,6 @@
         "maxspeed/advisory",
         "maxspeed/hgv",
         "maxweight_bridge",
-        "maxweightrating",
         "maxwidth",
         "minspeed",
         "not/name",
@@ -42,6 +41,9 @@
         "toll",
         "trolley_wire",
         "width"
+    ],
+    "nonSearchableMoreFields": [
+        "maxweightrating"
     ],
     "geometry": [
         "line"

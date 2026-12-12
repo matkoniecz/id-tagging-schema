@@ -14,6 +14,9 @@
     "moreFields": [
         "{shop}"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "tags": {
         "shop": "car_parts"
     },

@@ -31,7 +31,6 @@
         "maxlength",
         "maxspeed/advisory",
         "maxweight_bridge",
-        "maxweightrating",
         "maxwidth",
         "oneway/bicycle",
         "parking/side/parking",
@@ -41,6 +40,9 @@
         "toll",
         "trolley_wire",
         "width"
+    ],
+    "nonSearchableMoreFields": [
+        "maxweightrating"
     ],
     "geometry": [
         "line"

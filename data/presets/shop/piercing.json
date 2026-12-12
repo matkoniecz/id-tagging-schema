@@ -14,5 +14,8 @@
     "moreFields": [
         "{shop}",
         "min_age"
+    ],
+    "nonSearchableMoreFields": [
+        "{shop}"
     ]
 }

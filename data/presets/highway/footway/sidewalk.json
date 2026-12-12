@@ -9,6 +9,9 @@
     "moreFields": [
         "{highway/footway}"
     ],
+    "nonSearchableMoreFields": [
+        "{highway/footway}"
+    ],
     "tags": {
         "footway": "sidewalk"
     },

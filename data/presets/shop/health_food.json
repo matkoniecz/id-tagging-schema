@@ -25,6 +25,9 @@
         "{shop}",
         "fhrs/id-GB"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "name": "Health Food Store",
     "aliases": [
         "Health Food Shop"

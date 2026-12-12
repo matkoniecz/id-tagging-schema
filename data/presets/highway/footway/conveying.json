@@ -11,6 +11,9 @@
     "moreFields": [
         "{highway/footway}"
     ],
+    "nonSearchableMoreFields": [
+        "{highway/footway}"
+    ],
     "geometry": [
         "line"
     ],

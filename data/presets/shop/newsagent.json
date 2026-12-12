@@ -11,6 +11,9 @@
         "{shop}",
         "fhrs/id-GB"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "tags": {
         "shop": "newsagent"
     },

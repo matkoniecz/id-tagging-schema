@@ -9,6 +9,9 @@
         "organic",
         "self_checkout"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "geometry": [
         "point",
         "area"

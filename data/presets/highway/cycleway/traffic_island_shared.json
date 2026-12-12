@@ -10,6 +10,9 @@
     "moreFields": [
         "{highway/cycleway}"
     ],
+    "nonSearchableMoreFields": [
+        "{highway/cycleway}"
+    ],
     "tags": {
         "highway": "cycleway",
         "cycleway": "traffic_island",

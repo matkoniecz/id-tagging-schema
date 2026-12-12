@@ -6,6 +6,9 @@
     "moreFields": [
         "{route/ferry}"
     ],
+    "nonSearchableMoreFields": [
+        "{route/ferry}"
+    ],
     "geometry": [
         "relation"
     ],

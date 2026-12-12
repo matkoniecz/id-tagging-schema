@@ -17,6 +17,9 @@
         "{shop}",
         "fhrs/id-GB"
     ],
+    "nonSearchableMoreFields": [
+        "{shop}"
+    ],
     "name": "Seafood Shop",
     "terms": [
         "fish"

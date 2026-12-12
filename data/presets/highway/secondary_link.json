@@ -7,6 +7,9 @@
     "moreFields": [
         "{highway/primary_link}"
     ],
+    "nonSearchableMoreFields": [
+        "{highway/primary_link}"
+    ],
     "geometry": [
         "line"
     ],
