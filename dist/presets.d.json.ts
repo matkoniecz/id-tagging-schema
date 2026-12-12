@@ -43,6 +43,12 @@ export interface Preset {
    */
   moreFields?: string[]
   /**
+   * Form fields that are displayed only if a matching tag is present. They are not offered in the 'Add field' dropdown, but their tags are not removed when changing to this preset. A preset can reference the "nonSearchableMoreFields" of another by using that preset's identifier contained in brackets as one of the entries, like {preset}.
+   *
+   * @minItems 1
+   */
+  nonSearchableMoreFields?: string[]
+  /**
    * Name of preset icon which represents this preset
    */
   icon?: string
@@ -117,7 +123,7 @@ export interface Preset {
 }
 export interface RelationSchema {
   /**
-   * The “permanent relation type ID”, this should match the value of https://osm.wiki/Property:P41 in the OSM wiki’s wikibase system.
+   * The “permanent relation type ID”, this must match the value of https://osm.wiki/Property:P41 in the OSM wiki’s wikibase system.
    */
   reference: string
   /**

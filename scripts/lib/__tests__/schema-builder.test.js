@@ -164,7 +164,9 @@ describe('schema-builder', () => {
           'color_water'
         ],
         moreFields: [
-          'salt',
+          'salt'
+        ],
+        nonSearchableMoreFields: [
           'swimming'
         ],
         tags: {

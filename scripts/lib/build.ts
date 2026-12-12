@@ -1025,7 +1025,7 @@ function validatePresetFields(presets: AllPresets, fields: AllFields) {
     }
 
     // the keys for properties that contain arrays of field ids
-    let fieldKeys = ['fields', 'moreFields'] as const;
+    let fieldKeys = ['fields', 'moreFields', 'nonSearchableMoreFields'] as const;
     for (let fieldsKeyIndex in fieldKeys) {
       let fieldsKey = fieldKeys[fieldsKeyIndex];
       if (!preset[fieldsKey]) continue; // no fields are referenced, okay
@@ -1063,6 +1063,16 @@ function validatePresetFields(presets: AllPresets, fields: AllFields) {
         }
 
 
+      }
+    }
+
+    // field listed in nonSearchableMoreFields must not be listed also in fields or moreFields
+    for (let fieldID of preset.nonSearchableMoreFields || []) {
+      if (isReference(fieldID)) continue;
+      if (preset.fields?.includes(fieldID) || preset.moreFields?.includes(fieldID)) {
+        process.stderr.write(`The preset "${presetID}" (${preset.name}) lists field "${fieldID}" in "nonSearchableMoreFields" and also in "fields" or "moreFields".\n`);
+        process.stdout.write('\n');
+        process.exit(1);
       }
     }
 

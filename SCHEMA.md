@@ -64,6 +64,11 @@ A basic preset is of the form:
     // appear if the corresponding tags are present.
     "moreFields": [
         "produce"
+    ],
+    // The names of fields that will appear only if the corresponding tags are present.
+    // They are not offered to the user to add manually.
+    "nonSearchableMoreFields": [
+        "origin"
     ]
 }
 ```
@@ -144,11 +149,17 @@ For example [`landuse=vineyard`](https://github.com/openstreetmap/id-tagging-sch
 
 Editors may additionally remove other tags such as tags of the old preset's fields.
 
-##### `fields`/`moreFields`
+##### `fields`/`moreFields`/`nonSearchableMoreFields`
 
-Both these properties are arrays of field paths (e.g. `description` or `generator/type`).
+These properties are arrays of field paths (e.g. `description` or `generator/type`).
 `fields` are shown by default and `moreFields` are shown if manually added by the
-user or if a matching tag is present. Note that some fields have a [`prerequisiteTag`](#prerequisitetag)
+user or if a matching tag is present. `nonSearchableMoreFields` are shown if a matching tag is present
+(and their tags are not removed when changing to this preset), but they are not offered in the
+"Add field" dropdown. This is useful for tags which are valid but rare or which should not be promoted
+(see [#2493](https://github.com/openstreetmap/id-tagging-schema/issues/2493)).
+A field must not be listed both in `nonSearchableMoreFields` and in `fields` or `moreFields` of the same preset,
+and a field listed explicitly in any of these properties takes precedence over the same field inherited via `{preset}` reference
+(so a field can be made non-searchable in one preset only). Note that some fields have a [`prerequisiteTag`](#prerequisitetag)
 property that limits when they will be shown.
 
 A preset can reference the fields of another by using that preset's identifier contained in
@@ -164,6 +175,9 @@ of `presets/shop.json`. When subfolders are used, the format is `{shop/books}` t
     "{shop}",
     "internet_access/fee",
     "internet_access/ssid"
+],
+"nonSearchableMoreFields": [
+    "{shop}"
 ],
 "tags": {
     "shop": "books"
