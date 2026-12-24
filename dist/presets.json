@@ -5047,6 +5047,9 @@
             "level",
             "lit"
         ],
+        "nonSearchableMoreFields": [
+            "inscription"
+        ],
         "geometry": [
             "point",
             "vertex"
@@ -5279,7 +5282,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -5288,6 +5290,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "geometry": [
             "point",
@@ -5347,7 +5352,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -5356,6 +5360,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "fast_food",
@@ -5416,7 +5423,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -5425,6 +5431,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "fast_food",
@@ -5494,7 +5503,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -5503,6 +5511,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ]
     },
     "amenity/fast_food/chicken": {
@@ -5555,7 +5566,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -5564,6 +5574,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "fast_food",
@@ -5624,7 +5637,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -5633,6 +5645,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "fast_food",
@@ -5693,7 +5708,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -5702,6 +5716,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "fast_food",
@@ -5762,7 +5779,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -5771,6 +5787,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "fast_food",
@@ -5831,7 +5850,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -5840,6 +5858,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "fast_food",
@@ -5900,7 +5921,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -5909,6 +5929,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "fast_food",
@@ -5970,7 +5993,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -5979,6 +6001,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "fast_food",
@@ -6039,7 +6064,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -6048,6 +6072,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "fast_food",
@@ -6108,7 +6135,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -6117,6 +6143,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "fast_food",
@@ -6177,7 +6206,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -6186,6 +6214,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "fast_food",
@@ -6246,7 +6277,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -6255,6 +6285,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "fast_food",
@@ -6315,7 +6348,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -6324,6 +6356,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "fast_food",
@@ -6384,7 +6419,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -6393,6 +6427,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "fast_food",
@@ -6453,7 +6490,6 @@
             "organic",
             "outdoor_seating",
             "smoking",
-            "self_service",
             "street_vendor",
             "stroller",
             "takeaway",
@@ -6462,6 +6498,9 @@
             "toilets/menstrual_products_poi",
             "fhrs/id-GB",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "fast_food",
@@ -9542,7 +9581,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -9552,6 +9590,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "geometry": [
             "point",
@@ -9614,7 +9655,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -9624,6 +9664,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -9687,7 +9730,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -9697,6 +9739,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -9760,7 +9805,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -9770,6 +9814,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -9833,7 +9880,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -9843,6 +9889,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -9906,7 +9955,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -9916,6 +9964,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -9979,7 +10030,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -9989,6 +10039,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -10052,7 +10105,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -10062,6 +10114,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -10125,7 +10180,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -10135,6 +10189,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -10198,7 +10255,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -10208,6 +10264,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -10271,7 +10330,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -10281,6 +10339,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -10344,7 +10405,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -10354,6 +10414,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -10417,7 +10480,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -10427,6 +10489,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -10490,7 +10555,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -10500,6 +10564,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -10563,7 +10630,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -10573,6 +10639,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -10636,7 +10705,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -10646,6 +10714,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -10709,7 +10780,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -10719,6 +10789,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -10782,7 +10855,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -10792,6 +10864,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -10855,7 +10930,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -10865,6 +10939,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -10928,7 +11005,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -10938,6 +11014,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -11001,7 +11080,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -11011,6 +11089,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -11074,7 +11155,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -11084,6 +11164,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -11147,7 +11230,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -11157,6 +11239,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -11220,7 +11305,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -11230,6 +11314,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -11293,7 +11380,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -11303,6 +11389,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -11366,7 +11455,6 @@
             "operator",
             "organic",
             "reservation",
-            "self_service",
             "smoking",
             "sport/sport_pub",
             "stroller",
@@ -11376,6 +11464,9 @@
             "toilets/wheelchair",
             "toilets/menstrual_products_poi",
             "website/menu"
+        ],
+        "nonSearchableMoreFields": [
+            "self_service"
         ],
         "tags": {
             "amenity": "restaurant",
@@ -23359,6 +23450,11 @@
             "stroller",
             "wheelchair"
         ],
+        "nonSearchableMoreFields": [
+            "destination_oneway",
+            "destination/ref_oneway",
+            "destination/symbol_oneway"
+        ],
         "geometry": [
             "line"
         ],
@@ -23403,6 +23499,11 @@
             "not/name",
             "stroller",
             "wheelchair"
+        ],
+        "nonSearchableMoreFields": [
+            "destination_oneway",
+            "destination/ref_oneway",
+            "destination/symbol_oneway"
         ],
         "geometry": [
             "line"
@@ -23688,6 +23789,11 @@
             "stroller",
             "wheelchair"
         ],
+        "nonSearchableMoreFields": [
+            "destination_oneway",
+            "destination/ref_oneway",
+            "destination/symbol_oneway"
+        ],
         "geometry": [
             "line"
         ],
@@ -23924,6 +24030,9 @@
             "stroller",
             "tactile_paving",
             "wheelchair"
+        ],
+        "nonSearchableMoreFields": [
+            "sac_scale"
         ],
         "geometry": [
             "line"
@@ -24414,10 +24523,6 @@
             "bicycle_road",
             "cyclestreet-BE-NL",
             "cycleway",
-            "destination_oneway",
-            "destination/ref_oneway",
-            "destination/symbol_oneway",
-            "incline",
             "sidewalk",
             "flood_prone",
             "hazard_highway",
@@ -24435,6 +24540,12 @@
             "smoothness",
             "trolley_wire",
             "width"
+        ],
+        "nonSearchableMoreFields": [
+            "destination_oneway",
+            "destination/ref_oneway",
+            "destination/symbol_oneway",
+            "incline"
         ],
         "geometry": [
             "line"
@@ -24470,10 +24581,6 @@
             "bicycle_road",
             "cyclestreet-BE-NL",
             "cycleway",
-            "destination_oneway",
-            "destination/ref_oneway",
-            "destination/symbol_oneway",
-            "incline",
             "sidewalk",
             "flood_prone",
             "hazard_highway",
@@ -24491,6 +24598,12 @@
             "smoothness",
             "trolley_wire",
             "width"
+        ],
+        "nonSearchableMoreFields": [
+            "destination_oneway",
+            "destination/ref_oneway",
+            "destination/symbol_oneway",
+            "incline"
         ],
         "geometry": [
             "line"
@@ -25525,9 +25638,6 @@
             "bridge/name",
             "covered_no",
             "cycleway",
-            "destination_oneway",
-            "destination/ref_oneway",
-            "destination/symbol_oneway",
             "sidewalk",
             "bicycle_road",
             "cyclestreet-BE-NL",
@@ -25552,6 +25662,11 @@
             "traffic_calming_road",
             "trolley_wire",
             "width"
+        ],
+        "nonSearchableMoreFields": [
+            "destination_oneway",
+            "destination/ref_oneway",
+            "destination/symbol_oneway"
         ],
         "geometry": [
             "line"
@@ -25611,9 +25726,6 @@
             "bridge/name",
             "covered_no",
             "cycleway",
-            "destination_oneway",
-            "destination/ref_oneway",
-            "destination/symbol_oneway",
             "sidewalk",
             "bicycle_road",
             "cyclestreet-BE-NL",
@@ -25638,6 +25750,11 @@
             "traffic_calming_road",
             "trolley_wire",
             "width"
+        ],
+        "nonSearchableMoreFields": [
+            "destination_oneway",
+            "destination/ref_oneway",
+            "destination/symbol_oneway"
         ],
         "geometry": [
             "line"
@@ -25664,9 +25781,6 @@
             "bridge/name",
             "covered_no",
             "cycleway",
-            "destination_oneway",
-            "destination/ref_oneway",
-            "destination/symbol_oneway",
             "sidewalk",
             "bicycle_road",
             "cyclestreet-BE-NL",
@@ -25691,6 +25805,11 @@
             "traffic_calming_road",
             "trolley_wire",
             "width"
+        ],
+        "nonSearchableMoreFields": [
+            "destination_oneway",
+            "destination/ref_oneway",
+            "destination/symbol_oneway"
         ],
         "geometry": [
             "line"
@@ -25830,9 +25949,6 @@
             "covered_no",
             "sidewalk",
             "cycleway",
-            "destination_oneway",
-            "destination/ref_oneway",
-            "destination/symbol_oneway",
             "flood_prone",
             "hazard_highway",
             "incline",
@@ -25851,6 +25967,11 @@
             "smoothness",
             "trolley_wire",
             "width"
+        ],
+        "nonSearchableMoreFields": [
+            "destination_oneway",
+            "destination/ref_oneway",
+            "destination/symbol_oneway"
         ],
         "geometry": [
             "line"
@@ -25880,9 +26001,6 @@
             "covered_no",
             "sidewalk",
             "cycleway",
-            "destination_oneway",
-            "destination/ref_oneway",
-            "destination/symbol_oneway",
             "flood_prone",
             "hazard_highway",
             "incline",
@@ -25901,6 +26019,11 @@
             "smoothness",
             "trolley_wire",
             "width"
+        ],
+        "nonSearchableMoreFields": [
+            "destination_oneway",
+            "destination/ref_oneway",
+            "destination/symbol_oneway"
         ],
         "tags": {
             "highway": "service",
@@ -25931,9 +26054,6 @@
             "covered_no",
             "sidewalk",
             "cycleway",
-            "destination_oneway",
-            "destination/ref_oneway",
-            "destination/symbol_oneway",
             "flood_prone",
             "hazard_highway",
             "incline",
@@ -25952,6 +26072,11 @@
             "smoothness",
             "trolley_wire",
             "width"
+        ],
+        "nonSearchableMoreFields": [
+            "destination_oneway",
+            "destination/ref_oneway",
+            "destination/symbol_oneway"
         ],
         "tags": {
             "highway": "service",
@@ -25982,9 +26107,6 @@
             "covered_no",
             "sidewalk",
             "cycleway",
-            "destination_oneway",
-            "destination/ref_oneway",
-            "destination/symbol_oneway",
             "flood_prone",
             "hazard_highway",
             "incline",
@@ -26003,6 +26125,11 @@
             "smoothness",
             "trolley_wire",
             "width"
+        ],
+        "nonSearchableMoreFields": [
+            "destination_oneway",
+            "destination/ref_oneway",
+            "destination/symbol_oneway"
         ],
         "tags": {
             "highway": "service",
@@ -26033,9 +26160,6 @@
             "covered_no",
             "sidewalk",
             "cycleway",
-            "destination_oneway",
-            "destination/ref_oneway",
-            "destination/symbol_oneway",
             "flood_prone",
             "hazard_highway",
             "incline",
@@ -26054,6 +26178,11 @@
             "smoothness",
             "trolley_wire",
             "width"
+        ],
+        "nonSearchableMoreFields": [
+            "destination_oneway",
+            "destination/ref_oneway",
+            "destination/symbol_oneway"
         ],
         "tags": {
             "highway": "service",
@@ -26084,9 +26213,6 @@
             "covered_no",
             "sidewalk",
             "cycleway",
-            "destination_oneway",
-            "destination/ref_oneway",
-            "destination/symbol_oneway",
             "flood_prone",
             "hazard_highway",
             "incline",
@@ -26105,6 +26231,11 @@
             "smoothness",
             "trolley_wire",
             "width"
+        ],
+        "nonSearchableMoreFields": [
+            "destination_oneway",
+            "destination/ref_oneway",
+            "destination/symbol_oneway"
         ],
         "tags": {
             "highway": "service",
@@ -26470,6 +26601,10 @@
             "stroller",
             "wheelchair"
         ],
+        "nonSearchableMoreFields": [
+            "informal",
+            "sac_scale"
+        ],
         "geometry": [
             "line"
         ],
@@ -26742,9 +26877,6 @@
             "bridge/name",
             "covered_no",
             "cycleway",
-            "destination_oneway",
-            "destination/ref_oneway",
-            "destination/symbol_oneway",
             "sidewalk",
             "bicycle_road",
             "cyclestreet-BE-NL",
@@ -26769,6 +26901,11 @@
             "traffic_calming_road",
             "trolley_wire",
             "width"
+        ],
+        "nonSearchableMoreFields": [
+            "destination_oneway",
+            "destination/ref_oneway",
+            "destination/symbol_oneway"
         ],
         "geometry": [
             "line"
@@ -26936,6 +27073,9 @@
             "gnis/feature_id-US",
             "address"
         ],
+        "nonSearchableMoreFields": [
+            "inscription"
+        ],
         "geometry": [
             "point",
             "area"
@@ -26955,6 +27095,9 @@
         "moreFields": [
             "gnis/feature_id-US",
             "address"
+        ],
+        "nonSearchableMoreFields": [
+            "inscription"
         ],
         "geometry": [
             "point",
@@ -26986,6 +27129,9 @@
             "gnis/feature_id-US",
             "address"
         ],
+        "nonSearchableMoreFields": [
+            "inscription"
+        ],
         "geometry": [
             "point",
             "area"
@@ -27010,6 +27156,9 @@
         "moreFields": [
             "gnis/feature_id-US",
             "address"
+        ],
+        "nonSearchableMoreFields": [
+            "inscription"
         ],
         "geometry": [
             "point",
@@ -30222,6 +30371,9 @@
             "manufacturer",
             "operator"
         ],
+        "nonSearchableMoreFields": [
+            "inscription"
+        ],
         "geometry": [
             "point"
         ],
@@ -30246,6 +30398,9 @@
             "level",
             "manufacturer",
             "operator"
+        ],
+        "nonSearchableMoreFields": [
+            "inscription"
         ],
         "tags": {
             "leisure": "picnic_table",
@@ -52674,6 +52829,9 @@
             "fhrs/id-GB",
             "organic"
         ],
+        "nonSearchableMoreFields": [
+            "cuisine"
+        ],
         "geometry": [
             "point",
             "area"
@@ -52732,6 +52890,9 @@
             "self_checkout",
             "diet_multi",
             "fhrs/id-GB"
+        ],
+        "nonSearchableMoreFields": [
+            "cuisine"
         ],
         "tags": {
             "shop": "supermarket",
@@ -55156,7 +55317,9 @@
             "activity"
         ],
         "moreFields": [
-            "material",
+            "material"
+        ],
+        "nonSearchableMoreFields": [
             "support"
         ],
         "geometry": [
