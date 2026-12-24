@@ -16075,6 +16075,9 @@
                         "transportation"
                     ]
                 },
+                "highway/living_street-BG": {
+                    "name": "Living Street"
+                },
                 "highway/raceway_unspecific": {
                     "name": "Motorsport Racetrack",
                     "terms": [
@@ -16085,6 +16088,9 @@
                         "raceway",
                         "track"
                     ]
+                },
+                "highway/service_area": {
+                    "name": "Paved Service Area"
                 },
                 "highway/traffic_sign": {
                     "name": "Traffic Sign",
@@ -16430,9 +16436,6 @@
                         "road",
                         "street"
                     ]
-                },
-                "highway/service_area": {
-                    "name": "Paved Service Area"
                 },
                 "highway/services": {
                     "name": "Service Area",
@@ -19132,7 +19135,10 @@
                         "arts centre",
                         "community arts",
                         "cultural center",
+                        "cultural centre",
                         "performance venue",
+                        "performing arts center",
+                        "performing arts centre",
                         "theater space",
                         "theatre space"
                     ]
@@ -22118,6 +22124,22 @@
                         "table"
                     ]
                 },
+                "amenity/doctors/podiatry": {
+                    "name": "Podiatrist",
+                    "aliases": [
+                        "Chiropodist",
+                        "Podiatric Surgeon"
+                    ],
+                    "terms": [
+                        "ankle",
+                        "feet",
+                        "foot",
+                        "leg",
+                        "legs",
+                        "nails",
+                        "podiatry"
+                    ]
+                },
                 "amenity/doctors/allergology": {
                     "name": "Allergologist",
                     "terms": [
@@ -22335,22 +22357,6 @@
                         "craniofacial surgery",
                         "plastic surgery",
                         "reconstructive surgery"
-                    ]
-                },
-                "amenity/doctors/podiatry": {
-                    "name": "Podiatrist",
-                    "aliases": [
-                        "Chiropodist",
-                        "Podiatric Surgeon"
-                    ],
-                    "terms": [
-                        "ankle",
-                        "feet",
-                        "foot",
-                        "leg",
-                        "legs",
-                        "nails",
-                        "podiatry"
                     ]
                 },
                 "amenity/doctors/proctology": {

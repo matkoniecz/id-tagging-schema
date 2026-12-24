@@ -7,7 +7,7 @@ export interface PresetCategory {
    */
   name: string
   /**
-   * Name of preset icon which represents this category
+   * Name of the icon that represents this category, or a reference `{presets/<preset-id>}`.
    */
   icon: string
   /**

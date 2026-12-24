@@ -19515,7 +19515,7 @@
         }
     },
     "craft/locksmith": {
-        "icon": "maki-marker-stroked",
+        "icon": "fas-key",
         "geometry": [
             "point",
             "area"
@@ -24441,6 +24441,68 @@
         ],
         "tags": {
             "highway": "living_street"
+        },
+        "locationSet": {
+            "exclude": [
+                "BG"
+            ],
+            "include": [
+                "Planet"
+            ]
+        }
+    },
+    "highway/living_street-BG": {
+        "icon": "iD-highway-living-street",
+        "fields": [
+            "name",
+            "oneway",
+            "maxspeed",
+            "lanes",
+            "surface",
+            "structure",
+            "tunnel/name",
+            "access"
+        ],
+        "moreFields": [
+            "bridge/name",
+            "bridge/ref",
+            "covered_no",
+            "bicycle_road",
+            "cyclestreet-BE-NL",
+            "cycleway",
+            "destination_oneway",
+            "destination/ref_oneway",
+            "destination/symbol_oneway",
+            "incline",
+            "sidewalk",
+            "flood_prone",
+            "hazard_highway",
+            "junction_line",
+            "lit",
+            "maxaxleload_bridge",
+            "maxheight",
+            "maxlength",
+            "maxweight_bridge",
+            "maxweightrating",
+            "maxwidth",
+            "oneway/bicycle",
+            "parking/side/parking",
+            "parking/side/orientation",
+            "smoothness",
+            "trolley_wire",
+            "width"
+        ],
+        "geometry": [
+            "line"
+        ],
+        "tags": {
+            "highway": "living_street"
+        },
+        "searchable": false,
+        "locationSet": {
+            "include": [
+                "BG"
+            ]
         }
     },
     "highway/milestone": {
@@ -26905,6 +26967,11 @@
         "tags": {
             "historic": "castle",
             "castle_type": "fortress"
+        },
+        "related": {
+            "expectedVertices": [
+                "barrier/sally_port"
+            ]
         }
     },
     "historic/castle/palace": {
@@ -26975,6 +27042,11 @@
         ],
         "tags": {
             "historic": "city_gate"
+        },
+        "related": {
+            "expectedVertices": [
+                "barrier/sally_port"
+            ]
         }
     },
     "historic/fort": {
@@ -26994,6 +27066,11 @@
         ],
         "tags": {
             "historic": "fort"
+        },
+        "related": {
+            "expectedVertices": [
+                "barrier/sally_port"
+            ]
         }
     },
     "historic/manor": {
@@ -34759,6 +34836,11 @@
         "reference": {
             "key": "tower:type",
             "value": "defensive"
+        },
+        "related": {
+            "expectedVertices": [
+                "barrier/sally_port"
+            ]
         }
     },
     "man_made/tower/diving": {
@@ -38089,7 +38171,7 @@
         }
     },
     "office/lawyer/notary": {
-        "icon": "maki-suitcase",
+        "icon": "fas-stamp",
         "geometry": [
             "point",
             "area"
@@ -38803,7 +38885,7 @@
         }
     },
     "office/travel_agent": {
-        "icon": "maki-suitcase",
+        "icon": "fas-suitcase",
         "geometry": [
             "point",
             "area"
@@ -43068,7 +43150,14 @@
         "tags": {
             "railway": "abandoned"
         },
-        "matchScore": 0.85
+        "matchScore": 0.85,
+        "related": {
+            "expectedVertices": [
+                "barrier",
+                "barrier/block",
+                "barrier/gate"
+            ]
+        }
     },
     "railway/buffer_stop": {
         "icon": "temaki-buffer_stop",
@@ -43119,7 +43208,9 @@
                 "railway/switch",
                 "railway/railway_crossing",
                 "railway/signal",
-                "railway/milestone"
+                "railway/milestone",
+                "barrier",
+                "barrier/gate"
             ]
         }
     },
@@ -43183,7 +43274,14 @@
         "tags": {
             "railway": "disused"
         },
-        "matchScore": 0.95
+        "matchScore": 0.95,
+        "related": {
+            "expectedVertices": [
+                "barrier",
+                "barrier/block",
+                "barrier/gate"
+            ]
+        }
     },
     "railway/funicular": {
         "icon": "temaki-railway_cable_track",
@@ -43299,7 +43397,9 @@
                 "railway/switch",
                 "railway/railway_crossing",
                 "railway/signal",
-                "railway/milestone"
+                "railway/milestone",
+                "barrier",
+                "barrier/gate"
             ]
         }
     },
@@ -43356,7 +43456,9 @@
                 "railway/switch",
                 "railway/railway_crossing",
                 "railway/signal",
-                "railway/milestone"
+                "railway/milestone",
+                "barrier",
+                "barrier/gate"
             ]
         }
     },
@@ -43459,7 +43561,9 @@
                 "railway/switch",
                 "railway/railway_crossing",
                 "railway/signal",
-                "railway/milestone"
+                "railway/milestone",
+                "barrier",
+                "barrier/gate"
             ]
         }
     },
@@ -43549,7 +43653,9 @@
                 "railway/switch",
                 "railway/railway_crossing",
                 "railway/signal",
-                "railway/milestone"
+                "railway/milestone",
+                "barrier",
+                "barrier/gate"
             ]
         }
     },
@@ -43591,7 +43697,9 @@
                 "railway/switch",
                 "railway/railway_crossing",
                 "railway/signal",
-                "railway/milestone"
+                "railway/milestone",
+                "barrier",
+                "barrier/gate"
             ]
         }
     },
@@ -43770,7 +43878,9 @@
                 "railway/milestone",
                 "railway/buffer_stop",
                 "railway/crossing",
-                "railway/level_crossing"
+                "railway/level_crossing",
+                "barrier",
+                "barrier/gate"
             ]
         }
     },

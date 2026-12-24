@@ -43,7 +43,7 @@ export interface Preset {
    */
   moreFields?: string[]
   /**
-   * Name of preset icon which represents this preset
+   * Name of the icon that represents this preset, or a reference `{presets/<preset-id>}`.
    */
   icon?: string
   /**

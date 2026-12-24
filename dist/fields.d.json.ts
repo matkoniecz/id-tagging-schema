@@ -172,13 +172,13 @@ export interface Field {
    */
   usage?: ("preset" | "changeset" | "manual" | "group")
   /**
-   * For combo and radio fields: Name of icons which represents different values of this field
+   * For combo and radio fields: icons that represent different values of this field. Values may be icon ids or `{presets/<preset-id>}` referencing their icons.
    */
   icons?: {
     [k: string]: string
   }
   /**
-   * A field can reference icons of another by using that field's identifier contained in brackets, like {field}.
+   * A field can reference icons of another field by using that field's identifier contained in brackets, like {field}. Unlike icon references, no `presets/` or `fields/` prefix is used and only other fields can be referenced.
    */
   iconsCrossReference?: string
 }

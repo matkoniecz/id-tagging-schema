@@ -5265,7 +5265,7 @@
                 "node",
                 "area"
             ],
-            "icon_url": "https://cdn.jsdelivr.net/gh/mapbox/maki/icons/marker-stroked.svg",
+            "icon_url": "https://cdn.jsdelivr.net/gh/openstreetmap/iD@develop/svg/fontawesome/fas-key.svg",
             "description": "🄿 Locksmith (unsearchable), 🄵🅅 Type: Locksmith"
         },
         {
@@ -6822,7 +6822,7 @@
                 "way"
             ],
             "icon_url": "https://cdn.jsdelivr.net/gh/openstreetmap/iD@develop/svg/iD-sprite/presets/highway-living-street.svg",
-            "description": "🄿 Living Street"
+            "description": "🄿 Living Street, 🄿 Living Street (unsearchable)"
         },
         {
             "key": "highway",
@@ -11361,7 +11361,7 @@
                 "node",
                 "area"
             ],
-            "icon_url": "https://cdn.jsdelivr.net/gh/mapbox/maki/icons/suitcase.svg",
+            "icon_url": "https://cdn.jsdelivr.net/gh/openstreetmap/iD@develop/svg/fontawesome/fas-stamp.svg",
             "description": "🄿 Notary Office (unsearchable), 🄳 (deprecated tag) ➜ office=notary"
         },
         {
@@ -11541,7 +11541,7 @@
                 "node",
                 "area"
             ],
-            "icon_url": "https://cdn.jsdelivr.net/gh/mapbox/maki/icons/suitcase.svg",
+            "icon_url": "https://cdn.jsdelivr.net/gh/openstreetmap/iD@develop/svg/fontawesome/fas-suitcase.svg",
             "description": "🄿 Travel Agency (unsearchable), 🄵🅅 Type: Travel Agency"
         },
         {
