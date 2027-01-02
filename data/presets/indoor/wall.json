@@ -15,5 +15,10 @@
         "room divider",
         "room partition"
     ],
-    "name": "Indoor Wall"
+    "name": "Indoor Wall",
+    "related": {
+        "expectedVertices": [
+            "indoor/door"
+        ]
+    }
 }

@@ -26,5 +26,10 @@
         "vestibule"
     ],
     "matchScore": 0.8,
-    "name": "Room"
+    "name": "Room",
+    "related": {
+        "expectedVertices": [
+            "indoor/door"
+        ]
+    }
 }
